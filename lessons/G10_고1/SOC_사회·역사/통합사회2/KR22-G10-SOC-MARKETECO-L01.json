@@ -28,7 +28,19 @@
     ],
     "standard_code": null,
     "link_status": "부분 확인",
-    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다."
+    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다.",
+    "standards": [
+      {
+        "code": "10통사2-03-01",
+        "text": "자본주의의 역사적 전개 과정과 그 특징을 조사하고, 시장과 정부의 관계를 중심으로 다양한 삶의 방식을 비교 평가한다.",
+        "fit": "핵심"
+      },
+      {
+        "code": "10통사2-03-02",
+        "text": "합리적 선택의 의미와 그 한계를 파악하고, 지속가능발전을 위해 요청되는 정부, 기업가, 노동자, 소비자의 바람직한 역할과 책임에 관해 탐구한다.",
+        "fit": "일부"
+      }
+    ]
   },
   "prerequisites": [
     {
@@ -1042,5 +1054,12 @@
     ]
   },
   "break_after": "S08",
-  "split_default": true
+  "split_default": true,
+  "sources": [
+    {
+      "title": "국제 통화 기금(IMF): 자본주의란 무엇인가(영문)",
+      "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/capitalism",
+      "note": "시장·사유 재산의 원리와 대공황 이후 정부 역할에 대한 논의"
+    }
+  ]
 }
