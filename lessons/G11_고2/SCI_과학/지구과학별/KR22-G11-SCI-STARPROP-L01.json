@@ -23,7 +23,14 @@
     ],
     "standard_code": null,
     "link_status": "부분 확인",
-    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다."
+    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다.",
+    "standards": [
+      {
+        "code": "12지구03-02",
+        "text": "별의 분광형 결정 및 별의 분류 과정을 이해하고, 흑체복사 법칙을 이용하여 별의 물리량을 추론할 수 있다.",
+        "fit": "핵심"
+      }
+    ]
   },
   "prerequisites": [
     {
@@ -2874,5 +2881,12 @@
   },
   "break_after": "S08",
   "status": "제작 완료",
-  "split_default": true
+  "split_default": true,
+  "sources": [
+    {
+      "title": "NASA 과학: 별의 종류(영문)",
+      "url": "https://science.nasa.gov/universe/stars/types/",
+      "note": "주계열성·거성·백색 왜성 등 별의 종류와 특징을 소개합니다(영어)."
+    }
+  ]
 }
