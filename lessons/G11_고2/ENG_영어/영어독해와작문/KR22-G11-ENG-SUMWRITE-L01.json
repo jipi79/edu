@@ -23,7 +23,24 @@
     ],
     "standard_code": null,
     "link_status": "부분 확인",
-    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다."
+    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다.",
+    "standards": [
+      {
+        "code": "12영Ⅰ-02-04",
+        "text": "듣거나 읽은 내용을 말이나 글로 요약한다.",
+        "fit": "핵심"
+      },
+      {
+        "code": "12영Ⅱ-02-04",
+        "text": "다양한 주제에 대해 듣거나 읽은 내용을 재구성하여 요약한다.",
+        "fit": "핵심"
+      },
+      {
+        "code": "12영Ⅰ-02-06",
+        "text": "글의 구조나 내용 및 표현을 점검하고 쓰기 윤리를 준수하여 고쳐 쓴다.",
+        "fit": "일부"
+      }
+    ]
   },
   "prerequisites": [
     {
@@ -79,6 +96,11 @@
       "id": "M4",
       "text": "낱말만 비슷한 말로 하나씩 바꾸고 문장 짜임은 원문 그대로 둔다(어색하거나 여전히 베낀 글).",
       "response": "S04에서 품사 바꾸기와 문장 짜임 바꾸기를 함께 보여 주고, S05 ②③과 활동지 1에서 연습한다."
+    },
+    {
+      "id": "M5",
+      "text": "원문의 조건이나 한정하는 말(can, may, some, many, often)을 빼고 요약해 원문보다 강하게 단정한다(this habit can hurt their scores → Staying up late ruins scores. / Many volunteers say they feel happier → All volunteers become happier).",
+      "response": "요약문을 쓴 뒤 원문의 can·may·some·many·often에 밑줄을 긋고, 요약문에도 같은 세기의 말이 남았는지 견주게 한다. 원문보다 강하게 말하면 점검표 넷째 항목(원문과 같은 뜻)을 어긴 것으로 본다(S03, S11)."
     }
   ],
   "checks": [],
@@ -221,7 +243,8 @@
           "카드마다 “이걸 안 지키면 어떻게 될까?”라고 물어 까닭을 말하게 합니다."
         ],
         "주의": [
-          "세 낱말 규칙은 집에서 확인하기 쉬운 기준입니다. 요약문과 원문을 나란히 놓고 같은 낱말 세 개가 이어진 곳이 있는지 손가락으로 찾아봅니다."
+          "세 낱말 규칙은 집에서 확인하기 쉬운 기준입니다. 요약문과 원문을 나란히 놓고 같은 낱말 세 개가 이어진 곳이 있는지 손가락으로 찾아봅니다.",
+          "‘같은 뜻’에는 말의 세기도 들어갑니다. 원문이 can, may, some, many, often으로 조심스럽게 말했는데 요약에서 이 말을 빼면 원문보다 강한 주장이 됩니다(오해 M5). 예: this habit can hurt their scores → Staying up late ruins scores.(지나치게 단정함)"
         ]
       }
     },
@@ -574,7 +597,8 @@
         ],
         "주의": [
           "본보기 요약의 뜻: 남을 위해 대가 없이 하는 일은 돕는 사람에게도 이롭다. 쓸모 있는 능력을 얻고, 새 친구를 사귀고, 자기 자신을 더 좋게 느끼는 경우가 많다.",
-          "글의 뜻: 사람들은 봉사 활동을 생각하면 보통 남을 돕는 것을 떠올려요. 맞는 말이지만, 봉사하는 사람도 스스로 얻는 것이 많아요. 첫째, 봉사는 새 기술을 배우는 좋은 방법이에요. 예를 들어 동물 보호소에서 돕는 학생은 동물을 돌보는 법과 어른들과 함께 일하는 법을 배워요. 둘째, 봉사하는 사람은 학교에서는 결코 만나지 못할 사람들, 예를 들어 나이 든 이웃이나 다른 동네 아이들을 만나요. 많은 봉사자가 돕고 나면 더 행복하고 자신감이 생긴다고도 말해요. 한마디로 봉사는 남에게 주는 선물일 뿐 아니라 나에게 주는 선물이기도 해요. (volunteer: 봉사하다·봉사자, gain: 얻다, animal shelter: 동물 보호소, confident: 자신감 있는, in short: 한마디로)"
+          "글의 뜻: 사람들은 봉사 활동을 생각하면 보통 남을 돕는 것을 떠올려요. 맞는 말이지만, 봉사하는 사람도 스스로 얻는 것이 많아요. 첫째, 봉사는 새 기술을 배우는 좋은 방법이에요. 예를 들어 동물 보호소에서 돕는 학생은 동물을 돌보는 법과 어른들과 함께 일하는 법을 배워요. 둘째, 봉사하는 사람은 학교에서는 결코 만나지 못할 사람들, 예를 들어 나이 든 이웃이나 다른 동네 아이들을 만나요. 많은 봉사자가 돕고 나면 더 행복하고 자신감이 생긴다고도 말해요. 한마디로 봉사는 남에게 주는 선물일 뿐 아니라 나에게 주는 선물이기도 해요. (volunteer: 봉사하다·봉사자, gain: 얻다, animal shelter: 동물 보호소, confident: 자신감 있는, in short: 한마디로)",
+          "Many volunteers also say that they feel happier를 Volunteers always become happier처럼 쓰면 원문보다 강하게 단정한 것입니다(오해 M5). 본보기처럼 often을 남기거나 many volunteers로 쓰게 합니다."
         ]
       }
     },
@@ -910,7 +934,7 @@
           "trace": [],
           "blank": 3
         },
-        "answer": "본보기: Playing table games together helps relatives connect face to face and builds social abilities like patience, fairness, and teamwork. So families should play regularly, perhaps every week. (본보기와 원문 사이에 세 낱말 이상 연달아 겹치는 곳이 없음을 확인했습니다.) 점검표 다섯 항목 가운데 네 개 이상이면 통과. 낱말 뜻: old-fashioned 구식의, offer 주다, social skill 사회성 기술, turn 차례, accept 받아들이다, require 필요로 하다, plan ahead 미리 계획하다. 글의 뜻: 보드게임은 스마트폰이 가득한 세상에서 구식으로 보일지 모르지만 가족에게 특별한 것을 줘요. 가족이 탁자에 둘러앉아 게임을 하면 화면 대신 서로를 보고, 함께 이야기하고 웃어요. 보드게임은 중요한 사회성 기술도 가르쳐 줘요. 차례를 기다리고, 규칙을 지키고, 화내지 않고 지는 것을 받아들여야 하지요. 어떤 게임은 미리 계획하거나 팀으로 협력해야 해요. 이런 기술은 학교와 나중에 직장에서도 쓸모 있으니, 가족은 적어도 일주일에 한 번 게임하는 밤을 만들어야 해요."
+        "answer": "본보기: Playing table games together helps relatives connect face to face and builds social abilities like patience, fairness, and losing gracefully. So families should play regularly, perhaps every week. (본보기와 원문 사이에 세 낱말 이상 연달아 겹치는 곳이 없음을 확인했습니다. 팀으로 협력하는 것은 원문에서 ‘어떤 게임(Some games)’에만 해당하므로 본보기에 넣지 않았습니다.) 점검표 다섯 항목 가운데 네 개 이상이면 통과. 낱말 뜻: old-fashioned 구식의, offer 주다, social skill 사회성 기술, turn 차례, accept 받아들이다, require 필요로 하다, plan ahead 미리 계획하다. 글의 뜻: 보드게임은 스마트폰이 가득한 세상에서 구식으로 보일지 모르지만 가족에게 특별한 것을 줘요. 가족이 탁자에 둘러앉아 게임을 하면 화면 대신 서로를 보고, 함께 이야기하고 웃어요. 보드게임은 중요한 사회성 기술도 가르쳐 줘요. 차례를 기다리고, 규칙을 지키고, 화내지 않고 지는 것을 받아들여야 하지요. 어떤 게임은 미리 계획하거나 팀으로 협력해야 해요. 이런 기술은 학교와 나중에 직장에서도 쓸모 있으니, 가족은 적어도 일주일에 한 번 게임하는 밤을 만들어야 해요."
       },
       {
         "no": 6,
