@@ -25,7 +25,19 @@
     ],
     "standard_code": null,
     "link_status": "부분 확인",
-    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다."
+    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다.",
+    "standards": [
+      {
+        "code": "6과09-01",
+        "text": "여러 가지 용액에 지시약을 넣었을 때의 변화를 관찰하여 용액을 산성 용액과 염기성 용액으로 분류할 수 있다.",
+        "fit": "핵심"
+      },
+      {
+        "code": "6과09-02",
+        "text": "산성 용액과 염기성 용액의 성질을 관찰하고, 산성 용액과 염기성 용액을 섞을 때 용액의 성질 변화를 실험을 통해 추론할 수 있다.",
+        "fit": "일부"
+      }
+    ]
   },
   "prerequisites": [
     {
@@ -1321,5 +1333,12 @@
     "표백제·락스·세제 원액·변기나 하수구 세정제 같은 청소용 약품은 쓰지 않습니다. 섞으면 위험한 기체가 생길 수 있습니다.",
     "실험이 끝나면 용액은 물과 함께 싱크대에 버리고, 컵을 씻고, 손을 씻습니다."
   ],
-  "break_after": "S08"
+  "break_after": "S08",
+  "sources": [
+    {
+      "title": "미국화학회 Inquiry in Action: 화학 반응과 색 변화(영문)",
+      "url": "https://www.acs.org/education/resources/k-8/inquiryinaction/fifth-grade/chapter-3/chemical-reactions-and-color-change.html",
+      "note": "붉은 양배추 지시약으로 산성·염기성 용액의 색 변화를 보는 초등 수업 자료와 안전 안내가 있습니다."
+    }
+  ]
 }
