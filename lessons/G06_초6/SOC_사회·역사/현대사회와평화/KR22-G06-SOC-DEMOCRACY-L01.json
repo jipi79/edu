@@ -25,7 +25,14 @@
     ],
     "standard_code": null,
     "link_status": "부분 확인",
-    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다."
+    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다.",
+    "standards": [
+      {
+        "code": "6사07-02",
+        "text": "민주화와 산업화로 인해 달라진 생활 문화를 사례를 들어 이해한다.",
+        "fit": "일부"
+      }
+    ]
   },
   "prerequisites": [
     {
@@ -1217,5 +1224,22 @@
       "S10 5·18의 의미를 근거와 함께 말함: 함 □  아직 □ / S09 세 사건 정리표: 섞지 않고 채움 □  도움 □"
     ]
   },
-  "break_after": "S09"
+  "break_after": "S09",
+  "sources": [
+    {
+      "title": "국사편찬위원회: 민주주의의 발전",
+      "url": "https://contents.history.go.kr/mobile/ta/view.do?levelId=ta_h71_0040_0050_0040_0040",
+      "note": "4·19 혁명을 비롯한 민주화 과정의 배경과 흐름을 확인할 수 있습니다."
+    },
+    {
+      "title": "국가기록원: 5·18 민주화운동",
+      "url": "https://theme.archives.go.kr/next/518/paper1.do",
+      "note": "1980년 5·18 민주화 운동의 기록물과 시민들의 요구를 볼 수 있습니다."
+    },
+    {
+      "title": "국가기록원: 6월 민주 항쟁",
+      "url": "https://theme.archives.go.kr/next/anniversary/anniversary.do?anniversaryId=9841000000",
+      "note": "1987년 6월 민주 항쟁과 대통령 직선제 개헌의 과정을 볼 수 있습니다."
+    }
+  ]
 }
