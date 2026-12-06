@@ -26,7 +26,14 @@
     ],
     "standard_code": null,
     "link_status": "부분 확인",
-    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다."
+    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다.",
+    "standards": [
+      {
+        "code": "6사06-02",
+        "text": "8⋅15 광복과 6⋅25 전쟁이 사회와 생활에 미친 영향을 파악한다.",
+        "fit": "핵심"
+      }
+    ]
   },
   "prerequisites": [
     {
@@ -1184,5 +1191,22 @@
       "S06 광복의 까닭: 두 가지 모두 □  한 가지 □  아직 □ / S11 정전과 종전 구별: 함 □  아직 □"
     ]
   },
-  "break_after": "S06"
+  "break_after": "S06",
+  "sources": [
+    {
+      "title": "국사편찬위원회 우리역사넷: 독립운동과 광복",
+      "url": "https://contents.history.go.kr/front/ta/print.do?levelId=ta_h52_0050&whereStr=",
+      "note": "1945년 광복에 이르는 과정과 연표를 확인할 수 있습니다(S03·S04)."
+    },
+    {
+      "title": "국가기록원: 6·25 전쟁의 진행 과정",
+      "url": "https://theme.archives.go.kr/next/625/fourStep.do",
+      "note": "북한군의 남침으로 시작된 6·25 전쟁의 진행 과정을 기록물로 볼 수 있습니다(S07)."
+    },
+    {
+      "title": "국가기록원: 휴전 협정 체결",
+      "url": "https://theme.archives.go.kr/next/unKorea/ceasefire.do",
+      "note": "1953년 정전 협정 체결 기록과 설명을 볼 수 있습니다(S07·S11)."
+    }
+  ]
 }
