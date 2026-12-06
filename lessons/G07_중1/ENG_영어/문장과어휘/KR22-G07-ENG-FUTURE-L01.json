@@ -24,7 +24,14 @@
     ],
     "standard_code": null,
     "link_status": "부분 확인",
-    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다."
+    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다.",
+    "standards": [
+      {
+        "code": "9영02-04",
+        "text": "친숙한 주제에 관해 경험이나 계획을 설명한다.",
+        "fit": "일부"
+      }
+    ]
   },
   "prerequisites": [
     {
@@ -62,7 +69,7 @@
   "misconceptions": [
     {
       "id": "M1",
-      "text": "will·going to 뒤에 동사원형이 아닌 모양을 쓴다(He will plays. I'm going to played. I will going to the park.).",
+      "text": "will·going to 뒤에 동사원형이 아닌 모양을 쓴다(He will plays. I'm going to played. I will going to the park.). will 뒤에 to를 넣기도 한다(I will to go.).",
       "response": "S03에서 ‘주어가 누구든 will 뒤는 동사원형’을 보여 주고, S06에서 He will plays와 He will play를 나란히 비교한다. S05 ①④⑥과 활동지 1에서 확인한다."
     },
     {
@@ -240,7 +247,8 @@
         ],
         "주의": [
           "She wills, She will helps처럼 -s를 붙이는 실수가 흔합니다(오해 M1). will 뒤에는 늘 동사원형입니다.",
-          "tomorrow(내일), tonight(오늘 밤), soon(곧), next week(다음 주) 같은 말과 함께 자주 씁니다."
+          "tomorrow(내일), tonight(오늘 밤), soon(곧), next week(다음 주) 같은 말과 함께 자주 씁니다.",
+          "I will to go.처럼 will 뒤에 to를 넣는 실수도 있습니다(want to와 헷갈림, 오해 M1). will 바로 뒤에 동사원형이 옵니다."
         ]
       }
     },
@@ -797,7 +805,8 @@
           "①이 막히면 “I'm going to 다음에 할 일을 말해 봐.”라고 시작을 알려 줍니다."
         ],
         "주의": [
-          "②에 Yes, I am.이나 ③에 Yes, I will.로 대답하면 기록표에 적어 두고, 다음 수업 첫 5분에 다시 연습합니다."
+          "②에 Yes, I am.이나 ③에 Yes, I will.로 대답하면 기록표에 적어 두고, 다음 수업 첫 5분에 다시 연습합니다.",
+          "정해진 계획이 없으면 하고 싶은 일을 지어서 말해도 됩니다. 계획의 내용이 아니라 문장의 모양을 봅니다."
         ]
       }
     },
