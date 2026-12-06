@@ -25,7 +25,19 @@
     ],
     "standard_code": null,
     "link_status": "부분 확인",
-    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다."
+    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다.",
+    "standards": [
+      {
+        "code": "12정03-01",
+        "text": "복잡한 문제를 해결 가능한 작은 문제로 분해하고 모델링한다.",
+        "fit": "일부"
+      },
+      {
+        "code": "12정03-10",
+        "text": "문제 해결을 위한 프로그램의 성능을 평가하고 공유한다.",
+        "fit": "일부"
+      }
+    ]
   },
   "prerequisites": [
     {
@@ -3047,5 +3059,12 @@
     "코드나 테스트에 실제 이름·전화번호 같은 개인정보를 넣지 않습니다."
   ],
   "break_after": "S05",
-  "split_default": true
+  "split_default": true,
+  "sources": [
+    {
+      "title": "파이썬 공식 튜토리얼: 제어 흐름",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html",
+      "note": "‘함수 정의하기’ 절에 def·return과 return이 없을 때 None이 돌아오는 것의 공식 설명과 예제가 있습니다(영어)."
+    }
+  ]
 }
