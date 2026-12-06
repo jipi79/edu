@@ -25,7 +25,14 @@
     ],
     "standard_code": null,
     "link_status": "부분 확인",
-    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다."
+    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다.",
+    "standards": [
+      {
+        "code": "10한사2-02-03",
+        "text": "4⋅19 혁명에서 6월 민주 항쟁에 이르는 민주화 과정을 탐구한다.",
+        "fit": "핵심"
+      }
+    ]
   },
   "prerequisites": [
     {
@@ -1026,5 +1033,12 @@
     ]
   },
   "break_after": "S08",
-  "split_default": true
+  "split_default": true,
+  "sources": [
+    {
+      "title": "국사편찬위원회 우리역사넷: 현행 대한민국 헌법(1987.10)",
+      "url": "https://contents.history.go.kr/front/hm/view.do?levelId=hm_151_0060",
+      "note": "6월 민주 항쟁의 결과로 이루어진 대통령 직선제 개헌의 내용"
+    }
+  ]
 }
