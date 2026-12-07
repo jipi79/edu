@@ -25,7 +25,14 @@
     ],
     "standard_code": null,
     "link_status": "부분 확인",
-    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다."
+    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다.",
+    "standards": [
+      {
+        "code": "4과14-02",
+        "text": "생물 요소들의 먹고 먹히는 관계를 조사하여 먹이그물로 표현할 수 있다.",
+        "fit": "일부"
+      }
+    ]
   },
   "prerequisites": [
     {
@@ -968,5 +975,12 @@
   "safety": [
     "쓰레기통과 음식물 쓰레기를 손으로 뒤지지 않습니다. 쓸 때 표시만 합니다."
   ],
-  "break_after": "S06"
+  "break_after": "S06",
+  "sources": [
+    {
+      "title": "NOAA 수생 먹이 그물(영어 자료)",
+      "url": "https://www.noaa.gov/education/resource-collections/marine-life/aquatic-food-webs",
+      "note": "생산자·소비자·분해자의 역할과, 먹히는 생물에서 먹는 생물로 향하는 화살표 약속을 그림과 함께 설명합니다."
+    }
+  ]
 }
