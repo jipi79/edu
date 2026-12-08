@@ -16,6 +16,8 @@
 - DISCOURSE | 담화와 언어 예절 | 담화의 상황과 듣는 이를 고려해 높임 표현과 배려하는 말을 골라 대화를 고쳐 말한다. | pre! G05-KOR-AGREEMENT, G02-KOR-POLITE
 - WORKCTX | 작품의 사회·문화적 맥락 | 작품이 쓰인 시대의 사회·문화적 배경을 바탕으로 인물과 사건의 의미를 해석하고 근거를 들어 설명한다. | pre! G08-KOR-NOVELEXP
 - MEDIAMEAN | 매체의 의미 해석 | 사진·영상·누리 소통망 게시물의 구성과 편집이 만드는 의미를 맥락 속에서 해석하고 설명한다. | pre! G08-KOR-NEWSSRC, G07-KOR-ADINTENT
+- POEMSPEAKER | 시의 화자와 정서·태도 | 시의 화자를 시인과 구별해 찾고 시어와 표현을 근거로 화자의 상황과 정서·태도를 해석한다. | pre! G08-KOR-POEMEXP, G07-KOR-SYMBOL
+- CONFLICT | 소설의 갈등과 해결 | 소설의 내적·외적 갈등을 찾아 갈등이 생기고 깊어지고 풀리는 과정을 정리하고 해결 방식이 주는 의미를 설명한다. | pre! G08-KOR-NOVELEXP, G05-KOR-STORYELEM
 @ MAT-I01 | 실수와그계산 | 2.1.3
 - SQRT | 제곱근의 뜻 | 제곱하여 a가 되는 수를 찾아 양의 제곱근과 음의 제곱근을 근호를 써서 나타낸다. | pre G07-MAT-PRIMEFACT, G07-MAT-INTMUL
 - SQRTPROP | 제곱근의 성질과 대소 | 제곱근의 성질을 이용해 근호를 없애고 두 제곱근의 대소를 비교한다. | pre G07-MAT-ABSVAL

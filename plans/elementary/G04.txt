@@ -40,6 +40,7 @@
 - FAMILY | 가족 소개하기 | This is my ~. He/She is ~. 로 가족을 소개한다. | pre G04-ENG-ILIKE
 - WHERE | 물건 위치 묻고 답하기 | Where is ~? It's on/in/under ~. 로 묻고 답한다.
 - WHATTIME | 시각 묻고 답하기 | What time is it? It's ~ o'clock. 으로 묻고 답한다.
+- CANYOU | 할 수 있는 일 묻고 답하기 | Can you ~? Yes, I can. / No, I can't. 로 할 수 있는 일을 묻고 답한다. | pre! G04-ENG-ILIKE
 @ ENG-I03 | 표현과문화 | 3.3.1 3.5.1
 - DESCRIBE | 사물 묘사하기 | 크기·색깔·모양으로 친숙한 사물을 묘사한다. | pre G03-ENG-PICWORDS
 - MANNERS | 생활 예절 비교 | 나라마다 다른 식사·생활 예절을 비교한다.

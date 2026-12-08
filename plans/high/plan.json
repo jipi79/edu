@@ -109,6 +109,33 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G10-KOR-VOICEWRITE-L01",
+  "concept_id": "KOR-VOICEWRITE",
+  "grade": "G10",
+  "grade_label": "고1",
+  "band": "H",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G10-KOR-I01",
+  "folder": "공통국어논증",
+  "sequence": 5,
+  "units": [
+   "1.3.3",
+   "1.4.3"
+  ],
+  "title": "독자에 맞추면서 나답게 쓰기",
+  "objective": "같은 경험을 서로 다른 언어 공동체의 독자에 맞게 쓰고 구체적 장면과 자기 관점으로 필자의 개성을 드러낸다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G07-KOR-PLANWRITE-L01",
+   "KR22-G10-KOR-ARGWRITE-L01"
+  ],
+  "file_stem": "고1_국어_공통국어논증_05_독자에맞추면서나답게쓰기",
+  "source": "lessons/G10_고1/KOR_국어/공통국어논증/KR22-G10-KOR-VOICEWRITE-L01.json",
+  "status": "계획"
+ },
+ {
   "id": "KR22-G10-KOR-PHONEND-L01",
   "concept_id": "KOR-PHONEND",
   "grade": "G10",
@@ -474,6 +501,33 @@
   "file_stem": "고1_국어_공통국어토론매체_04_복합매체자료만들기",
   "source": "lessons/G10_고1/KOR_국어/공통국어토론매체/KR22-G10-KOR-MEDIAMAKE-L01.json",
   "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G10-KOR-CONVPRIN-L01",
+  "concept_id": "KOR-CONVPRIN",
+  "grade": "G10",
+  "grade_label": "고1",
+  "band": "H",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G10-KOR-I03",
+  "folder": "공통국어토론매체",
+  "sequence": 5,
+  "units": [
+   "1.2.4",
+   "1.7.3",
+   "1.7.4"
+  ],
+  "title": "대화의 원리와 책임 있는 말",
+  "objective": "협력의 원리와 공손성의 원리를 어긴 말을 찾아 고쳐 말하고 여럿이 보는 말을 사실과 요청이 드러나게 책임 있게 고쳐 쓴다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G09-KOR-DISCOURSE-L01"
+  ],
+  "file_stem": "고1_국어_공통국어토론매체_05_대화의원리와책임있는말",
+  "source": "lessons/G10_고1/KOR_국어/공통국어토론매체/KR22-G10-KOR-CONVPRIN-L01.json",
+  "status": "계획"
  },
  {
   "id": "KR22-G10-MAT-POLYADD-L01",
@@ -4967,6 +5021,84 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G11-KOR-COOPTALK-L01",
+  "concept_id": "KOR-COOPTALK",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G11-KOR-I01",
+  "folder": "화법과언어토론협상",
+  "sequence": 3,
+  "units": [
+   "1.2.4"
+  ],
+  "title": "협력적 대화와 관점 확인",
+  "objective": "자아 개념이 말하기 방식에 미치는 영향을 대화에서 찾아 설명하고 관점 확인과 나-전달법으로 갈등 대화를 협력적으로 고쳐 말한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G10-KOR-CONVPRIN-L01",
+   "KR22-G10-KOR-NEGOT-L01"
+  ],
+  "file_stem": "고2_국어_화법과언어토론협상_03_협력적대화와관점확인",
+  "source": "lessons/G11_고2/KOR_국어/화법과언어토론협상/KR22-G11-KOR-COOPTALK-L01.json",
+  "status": "계획"
+ },
+ {
+  "id": "KR22-G11-KOR-DATADISC-L01",
+  "concept_id": "KOR-DATADISC",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G11-KOR-I01",
+  "folder": "화법과언어토론협상",
+  "sequence": 4,
+  "units": [
+   "1.2.4"
+  ],
+  "title": "자료 기반 토의",
+  "objective": "공동체 문제에 대한 여러 자료를 분석해 원인과 쟁점을 정리하고 기준표로 해결안을 비교해 실행 계획을 정한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G08-KOR-COOPDISC-L01",
+   "KR22-G11-KOR-TOPICREAD-L01"
+  ],
+  "file_stem": "고2_국어_화법과언어토론협상_04_자료기반토의",
+  "source": "lessons/G11_고2/KOR_국어/화법과언어토론협상/KR22-G11-KOR-DATADISC-L01.json",
+  "status": "계획"
+ },
+ {
+  "id": "KR22-G11-KOR-SPEECH-L01",
+  "concept_id": "KOR-SPEECH",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G11-KOR-I01",
+  "folder": "화법과언어토론협상",
+  "sequence": 5,
+  "units": [
+   "1.2.4"
+  ],
+  "title": "설득 발표와 전달 전략",
+  "objective": "준언어·비언어 표현 전략과 화자의 공신력, 이성·감성·인성 설득 전략을 활용해 연설 원고를 쓰고 연설한 뒤 점검해 고친다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G07-KOR-KEYPRES-L01",
+   "KR22-G10-KOR-ARGWRITE-L01"
+  ],
+  "file_stem": "고2_국어_화법과언어토론협상_05_설득발표와전달전략",
+  "source": "lessons/G11_고2/KOR_국어/화법과언어토론협상/KR22-G11-KOR-SPEECH-L01.json",
+  "status": "계획"
+ },
+ {
   "id": "KR22-G11-KOR-READSTRAT-L01",
   "concept_id": "KOR-READSTRAT",
   "grade": "G11",
@@ -5073,6 +5205,60 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G11-KOR-FIELDREAD-L01",
+  "concept_id": "KOR-FIELDREAD",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G11-KOR-I02",
+  "folder": "독서와작문",
+  "sequence": 5,
+  "units": [
+   "1.3.4",
+   "1.4.4"
+  ],
+  "title": "분야별 글의 설명 방식",
+  "objective": "같은 화제를 다룬 인문·사회·과학 글의 근거와 설명 방식을 비교하고 과학·기술 개념을 설명하는 글을 쓴다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G08-KOR-DEFEX-L01",
+   "KR22-G11-KOR-READSTRAT-L01"
+  ],
+  "file_stem": "고2_국어_독서와작문_05_분야별글의설명방식",
+  "source": "lessons/G11_고2/KOR_국어/독서와작문/KR22-G11-KOR-FIELDREAD-L01.json",
+  "status": "계획"
+ },
+ {
+  "id": "KR22-G11-KOR-REFLWRITE-L01",
+  "concept_id": "KOR-REFLWRITE",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G11-KOR-I02",
+  "folder": "독서와작문",
+  "sequence": 6,
+  "units": [
+   "1.3.4",
+   "1.4.4"
+  ],
+  "title": "성찰하는 글과 쓰기 윤리",
+  "objective": "성찰하는 글에서 경험과 생각의 변화를 찾고 자기 경험을 성찰하는 글을 쓴 뒤 사생활·출처·사실 꾸미기에 관한 쓰기 윤리를 점검한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G07-KOR-EXPWRITE-L01",
+   "KR22-G11-KOR-INQWRITE-L01"
+  ],
+  "file_stem": "고2_국어_독서와작문_06_성찰하는글과쓰기윤리",
+  "source": "lessons/G11_고2/KOR_국어/독서와작문/KR22-G11-KOR-REFLWRITE-L01.json",
+  "status": "계획"
+ },
+ {
   "id": "KR22-G11-KOR-GENRECMP-L01",
   "concept_id": "KOR-GENRECMP",
   "grade": "G11",
@@ -5173,6 +5359,57 @@
   "file_stem": "고2_국어_문학맥락비교_04_해석근거세워비평하기",
   "source": "lessons/G11_고2/KOR_국어/문학맥락비교/KR22-G11-KOR-INTERPCRIT-L01.json",
   "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G11-KOR-WORLDLIT-L01",
+  "concept_id": "KOR-WORLDLIT",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G11-KOR-I03",
+  "folder": "문학맥락비교",
+  "sequence": 5,
+  "units": [
+   "1.6.4"
+  ],
+  "title": "한국 문학과 세계 문학의 비교",
+  "objective": "같은 주제를 다룬 한국 작품과 외국 작품을 같은 기준으로 비교해 보편성과 특수성을 작품 근거와 함께 설명한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G11-KOR-ERACTX-L01",
+   "KR22-G10-KOR-CLASSPROSE-L01"
+  ],
+  "file_stem": "고2_국어_문학맥락비교_05_한국문학과세계문학의비교",
+  "source": "lessons/G11_고2/KOR_국어/문학맥락비교/KR22-G11-KOR-WORLDLIT-L01.json",
+  "status": "계획"
+ },
+ {
+  "id": "KR22-G11-KOR-MEDIALIT-L01",
+  "concept_id": "KOR-MEDIALIT",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G11-KOR-I03",
+  "folder": "문학맥락비교",
+  "sequence": 6,
+  "units": [
+   "1.6.4"
+  ],
+  "title": "문학 재창작과 매체",
+  "objective": "문학 작품이 영상이나 만화로 옮겨질 때 더해지고 빠지는 것과 그 효과를 비교하고 작품 속 공동체 문제를 오늘과 이어 생각을 쓴다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G11-KOR-GENRECMP-L01"
+  ],
+  "file_stem": "고2_국어_문학맥락비교_06_문학재창작과매체",
+  "source": "lessons/G11_고2/KOR_국어/문학맥락비교/KR22-G11-KOR-MEDIALIT-L01.json",
+  "status": "계획"
  },
  {
   "id": "KR22-G11-MAT-ROOTN-L01",
@@ -5848,6 +6085,33 @@
   "file_stem": "고2_수학_미적분1미분_03_접선의방정식",
   "source": "lessons/G11_고2/MAT_수학/미적분1미분/KR22-G11-MAT-TANLINE-L01.json",
   "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G11-MAT-MVT-L01",
+  "concept_id": "MAT-MVT",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "MAT",
+  "strand_label": "수학",
+  "grade_item": "KR22-G11-MAT-I02",
+  "folder": "미적분1미분",
+  "sequence": 4,
+  "units": [
+   "2.6.2"
+  ],
+  "title": "롤의 정리와 평균값 정리",
+  "objective": "롤의 정리와 평균값 정리를 그래프로 설명하고 다항함수에서 정리를 만족하는 c의 값을 구한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G11-MAT-TANLINE-L01",
+   "KR22-G11-MAT-CONTIN-L01",
+   "KR22-G11-MAT-DIFFCOEF-L01"
+  ],
+  "file_stem": "고2_수학_미적분1미분_04_롤의정리와평균값정리",
+  "source": "lessons/G11_고2/MAT_수학/미적분1미분/KR22-G11-MAT-MVT-L01.json",
+  "status": "계획"
  },
  {
   "id": "KR22-G11-MAT-INCDEC-L01",
@@ -6565,6 +6829,34 @@
   "file_stem": "고2_수학_기하벡터_01_벡터와연산",
   "source": "lessons/G11_고2/MAT_수학/기하벡터/KR22-G11-MAT-VECTOR-L01.json",
   "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G11-MAT-POSVEC-L01",
+  "concept_id": "MAT-POSVEC",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "MAT",
+  "strand_label": "수학",
+  "grade_item": "KR22-G11-MAT-I04",
+  "folder": "기하벡터",
+  "sequence": 2,
+  "units": [
+   "2.4.7"
+  ],
+  "title": "위치벡터와 직선의 방정식",
+  "objective": "위치벡터로 두 점 사이의 벡터와 내분점을 나타내고 한 점과 방향벡터로 직선의 방정식을 구한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G11-MAT-VECTOR-L01",
+   "KR22-G10-MAT-COORDDIST-L01",
+   "KR22-G10-MAT-LINEEQ-L01",
+   "KR22-G11-MAT-SPACECOORD-L01"
+  ],
+  "file_stem": "고2_수학_기하벡터_02_위치벡터와직선의방정식",
+  "source": "lessons/G11_고2/MAT_수학/기하벡터/KR22-G11-MAT-POSVEC-L01.json",
+  "status": "계획"
  },
  {
   "id": "KR22-G11-ENG-SUBJPP-L01",
@@ -10717,6 +11009,35 @@
   "file_stem": "고3_수학_기하심화_03_벡터의내적활용",
   "source": "lessons/G12_고3/MAT_수학/기하심화/KR22-G12-MAT-VECDOT-L01.json",
   "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G12-MAT-PLANEEQ-L01",
+  "concept_id": "MAT-PLANEEQ",
+  "grade": "G12",
+  "grade_label": "고3",
+  "band": "H",
+  "strand": "MAT",
+  "strand_label": "수학",
+  "grade_item": "KR22-G12-MAT-I02",
+  "folder": "기하심화",
+  "sequence": 4,
+  "units": [
+   "2.4.5",
+   "2.4.6",
+   "2.4.7"
+  ],
+  "title": "법선벡터와 평면의 방정식",
+  "objective": "공간벡터의 내적으로 수직을 판단하고 한 점과 법선벡터로 평면의 방정식을, 중심과 반지름으로 구의 방정식을 벡터로 나타낸다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G12-MAT-VECDOT-L01",
+   "KR22-G11-MAT-POSVEC-L01",
+   "KR22-G11-MAT-SPACECOORD-L01"
+  ],
+  "file_stem": "고3_수학_기하심화_04_법선벡터와평면의방정식",
+  "source": "lessons/G12_고3/MAT_수학/기하심화/KR22-G12-MAT-PLANEEQ-L01.json",
+  "status": "계획"
  },
  {
   "id": "KR22-G12-MAT-SURVEY-L01",

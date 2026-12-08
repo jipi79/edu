@@ -240,6 +240,34 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G07-KOR-EXPWRITE-L01",
+  "concept_id": "KOR-EXPWRITE",
+  "grade": "G07",
+  "grade_label": "중1",
+  "band": "M",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G07-KOR-I02",
+  "folder": "말하기와쓰기",
+  "sequence": 4,
+  "units": [
+   "1.2.3",
+   "1.4.2"
+  ],
+  "title": "경험을 담은 글 쓰기",
+  "objective": "겪은 일 하나를 장면이 보이게 쓰고 그 일로 달라진 생각과 마음을 진솔하게 이어 쓴 뒤 독자의 반응을 듣고 고쳐 쓴다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G07-KOR-REWRITE-L01",
+   "KR22-G07-KOR-PLANWRITE-L01",
+   "KR22-G07-KOR-GENRE-L01"
+  ],
+  "file_stem": "중1_국어_말하기와쓰기_04_경험을담은글쓰기",
+  "source": "lessons/G07_중1/KOR_국어/말하기와쓰기/KR22-G07-KOR-EXPWRITE-L01.json",
+  "status": "계획"
+ },
+ {
   "id": "KR22-G07-KOR-POS-L01",
   "concept_id": "KOR-POS",
   "grade": "G07",
@@ -3476,6 +3504,32 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G08-KOR-INFERREAD-L01",
+  "concept_id": "KOR-INFERREAD",
+  "grade": "G08",
+  "grade_label": "중2",
+  "band": "M",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G08-KOR-I01",
+  "folder": "추론과비판",
+  "sequence": 6,
+  "units": [
+   "1.3.2"
+  ],
+  "title": "단서로 숨은 의미 추론하기",
+  "objective": "글의 단서와 배경지식을 이어 드러나지 않은 의도나 관점을 추론하고 글에 쓰인 사실과 근거 없는 짐작을 구별한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G05-KOR-INFER-L01",
+   "KR22-G08-KOR-VIEWCOMP-L01"
+  ],
+  "file_stem": "중2_국어_추론과비판_06_단서로숨은의미추론하기",
+  "source": "lessons/G08_중2/KOR_국어/추론과비판/KR22-G08-KOR-INFERREAD-L01.json",
+  "status": "계획"
+ },
+ {
   "id": "KR22-G08-KOR-INTERVIEW-L01",
   "concept_id": "KOR-INTERVIEW",
   "grade": "G08",
@@ -6016,6 +6070,33 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G08-SCI-STATIC-L01",
+  "concept_id": "SCI-STATIC",
+  "grade": "G08",
+  "grade_label": "중2",
+  "band": "M",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G08-SCI-I04",
+  "folder": "전기와자기",
+  "sequence": 4,
+  "units": [
+   "6.2.5",
+   "6.2.6"
+  ],
+  "title": "마찰 전기와 정전기 유도",
+  "objective": "마찰할 때 전자가 이동해 물체가 대전되는 과정과 정전기 유도를 원자 모형과 전기력으로 설명한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G08-SCI-ATOM-L01",
+   "KR22-G08-SCI-ION-L01"
+  ],
+  "file_stem": "중2_과학_전기와자기_04_마찰전기와정전기유도",
+  "source": "lessons/G08_중2/SCI_과학/전기와자기/KR22-G08-SCI-STATIC-L01.json",
+  "status": "계획"
+ },
+ {
   "id": "KR22-G08-TEC-MEALCOOK-L01",
   "concept_id": "TEC-MEALCOOK",
   "grade": "G08",
@@ -7104,6 +7185,62 @@
   "file_stem": "중3_국어_문장문학매체_07_매체의의미해석",
   "source": "lessons/G09_중3/KOR_국어/문장문학매체/KR22-G09-KOR-MEDIAMEAN-L01.json",
   "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G09-KOR-POEMSPEAKER-L01",
+  "concept_id": "KOR-POEMSPEAKER",
+  "grade": "G09",
+  "grade_label": "중3",
+  "band": "M",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G09-KOR-I03",
+  "folder": "문장문학매체",
+  "sequence": 8,
+  "units": [
+   "1.5.3",
+   "1.6.2",
+   "1.7.2"
+  ],
+  "title": "시의 화자와 정서·태도",
+  "objective": "시의 화자를 시인과 구별해 찾고 시어와 표현을 근거로 화자의 상황과 정서·태도를 해석한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G08-KOR-POEMEXP-L01",
+   "KR22-G07-KOR-SYMBOL-L01"
+  ],
+  "file_stem": "중3_국어_문장문학매체_08_시의화자와정서·태도",
+  "source": "lessons/G09_중3/KOR_국어/문장문학매체/KR22-G09-KOR-POEMSPEAKER-L01.json",
+  "status": "계획"
+ },
+ {
+  "id": "KR22-G09-KOR-CONFLICT-L01",
+  "concept_id": "KOR-CONFLICT",
+  "grade": "G09",
+  "grade_label": "중3",
+  "band": "M",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G09-KOR-I03",
+  "folder": "문장문학매체",
+  "sequence": 9,
+  "units": [
+   "1.5.3",
+   "1.6.2",
+   "1.7.2"
+  ],
+  "title": "소설의 갈등과 해결",
+  "objective": "소설의 내적·외적 갈등을 찾아 갈등이 생기고 깊어지고 풀리는 과정을 정리하고 해결 방식이 주는 의미를 설명한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G08-KOR-NOVELEXP-L01",
+   "KR22-G05-KOR-STORYELEM-L01"
+  ],
+  "file_stem": "중3_국어_문장문학매체_09_소설의갈등과해결",
+  "source": "lessons/G09_중3/KOR_국어/문장문학매체/KR22-G09-KOR-CONFLICT-L01.json",
+  "status": "계획"
  },
  {
   "id": "KR22-G09-MAT-SQRT-L01",

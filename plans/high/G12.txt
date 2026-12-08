@@ -40,6 +40,7 @@
 - CONICTAN | 이차곡선의 접선 | 판별식과 접선 공식으로 이차곡선의 접선의 방정식을 구하고 도형 문제에 활용한다. | pre G11-MAT-HYPERBOLA, G10-MAT-CIRCLELINE
 - PROJECT | 정사영과 공간 문제 | 정사영의 길이와 넓이를 구하고 공간도형에 좌표를 잡아 거리를 계산하는 방법으로 공간 문제를 해결한다. | pre! G11-MAT-SPACEPOS, G11-MAT-SPACECOORD, G09-MAT-TRIGVAL
 - VECDOT | 벡터의 내적 활용 | 벡터의 내적을 성분으로 계산하고 두 벡터가 이루는 각과 수직 조건을 이용해 도형 문제를 해결한다. | pre! G11-MAT-VECTOR, G09-MAT-TRIGVAL
+- PLANEEQ | 법선벡터와 평면의 방정식 | 공간벡터의 내적으로 수직을 판단하고 한 점과 법선벡터로 평면의 방정식을, 중심과 반지름으로 구의 방정식을 벡터로 나타낸다. | pre G11-MAT-POSVEC, G11-MAT-SPACECOORD
 @ MAT-I03 | 통계와모델링 | 2.5.7 2.7.4
 - SURVEY | 표본조사와 편향 | 실제 조사 자료의 표본 추출 방법과 크기를 검토해 편향이 생기는 까닭과 줄이는 방법을 설명한다. | pre G11-MAT-SAMPLE
 - ESTREAD | 추정 결과 해석 | 여론조사·실험 보고서의 신뢰구간과 표본 크기를 해석해 추정의 오차와 한계를 설명한다. | pre G11-MAT-ESTIMATE

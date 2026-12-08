@@ -11,6 +11,7 @@
 - STORYELEM | 인물·사건·배경 | 이야기의 인물·사건·배경을 파악하고 서로의 관계를 설명한다. | pre G03-KOR-CHARACTER
 - SOURCE | 자료 출처 확인 | 자료의 출처와 만든 때를 확인하고 믿을 만한지 판단한다. | pre G04-KOR-MEDIACOMP
 - AGREEMENT | 문장 표현 점검 | 높임 표현과 시간 표현이 알맞게 이어졌는지 점검한다. | pre G02-KOR-POLITE, G04-KOR-SENTFORM
+- CHARCHANGE | 인물의 변화와 감상 나누기 | 인물의 처음과 끝의 말·행동을 견주어 변화와 그 계기가 된 사건을 말하고 인상 깊은 장면을 근거를 들어 나눈다. | pre! G05-KOR-STORYELEM
 @ MAT-I01 | 자연수의계산 | 2.1.1 2.2.1
 - MIXCALC | 자연수의 혼합 계산 | 덧셈·뺄셈·곱셈·나눗셈과 ( )가 섞인 식을 계산 순서에 맞게 계산한다. | pre G04-MAT-DIV3X2
 - FACTOR | 약수와 배수 | 약수와 배수의 뜻을 알고 둘의 관계를 설명한다. | pre G03-MAT-DIV2X1
