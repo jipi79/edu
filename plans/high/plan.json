@@ -2326,6 +2326,84 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G10-SOC-FACTION-L01",
+  "concept_id": "SOC-FACTION",
+  "grade": "G10",
+  "grade_label": "고1",
+  "band": "H",
+  "strand": "SOC",
+  "strand_label": "사회·역사",
+  "grade_item": "KR22-G10-SOC-I01",
+  "folder": "한국사1",
+  "sequence": 8,
+  "units": [
+   "4.1.6"
+  ],
+  "title": "붕당 정치와 탕평",
+  "objective": "붕당 정치의 운영과 변질, 영조·정조의 탕평책, 세도 정치로 이어진 정치 운영의 변화를 원인과 결과로 연결해 설명한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G10-SOC-JOSEONRULE-L01",
+   "KR22-G09-SOC-LATEJOSEON-L01"
+  ],
+  "file_stem": "고1_사회·역사_한국사1_08_붕당정치와탕평",
+  "source": "lessons/G10_고1/SOC_사회·역사/한국사1/KR22-G10-SOC-FACTION-L01.json",
+  "status": "계획"
+ },
+ {
+  "id": "KR22-G10-SOC-OPENINTL-L01",
+  "concept_id": "SOC-OPENINTL",
+  "grade": "G10",
+  "grade_label": "고1",
+  "band": "H",
+  "strand": "SOC",
+  "strand_label": "사회·역사",
+  "grade_item": "KR22-G10-SOC-I01",
+  "folder": "한국사1",
+  "sequence": 9,
+  "units": [
+   "4.1.6"
+  ],
+  "title": "개항과 국제 질서의 변동",
+  "objective": "19세기 청·일본·서양 열강의 변화를 연표로 정리하고 강화도 조약 등의 조항을 읽어 조선의 개항을 국제 질서의 변동과 연관해 분석한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G10-SOC-JOSEONCHG-L01",
+   "KR22-G09-SOC-OPENPORT-L01"
+  ],
+  "file_stem": "고1_사회·역사_한국사1_09_개항과국제질서의변동",
+  "source": "lessons/G10_고1/SOC_사회·역사/한국사1/KR22-G10-SOC-OPENINTL-L01.json",
+  "status": "계획"
+ },
+ {
+  "id": "KR22-G10-SOC-MODLIFE-L01",
+  "concept_id": "SOC-MODLIFE",
+  "grade": "G10",
+  "grade_label": "고1",
+  "band": "H",
+  "strand": "SOC",
+  "strand_label": "사회·역사",
+  "grade_item": "KR22-G10-SOC-I01",
+  "folder": "한국사1",
+  "sequence": 10,
+  "units": [
+   "4.1.6"
+  ],
+  "title": "개항 이후 경제와 문화의 변화",
+  "objective": "개항장 무역이 경제에 준 영향과 근대 시설·교육·언론이 생활을 바꾼 모습을 사례로 설명하고 그 혜택이 고르지 않았던 까닭을 근거로 말한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G10-SOC-MODREFORM-L01",
+   "KR22-G10-SOC-OPENINTL-L01"
+  ],
+  "file_stem": "고1_사회·역사_한국사1_10_개항이후경제와문화의변화",
+  "source": "lessons/G10_고1/SOC_사회·역사/한국사1/KR22-G10-SOC-MODLIFE-L01.json",
+  "status": "계획"
+ },
+ {
   "id": "KR22-G10-SOC-COLONRULE-L01",
   "concept_id": "SOC-COLONRULE",
   "grade": "G10",
@@ -3181,6 +3259,33 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G10-SCI-DIGITAL-L01",
+  "concept_id": "SCI-DIGITAL",
+  "grade": "G10",
+  "grade_label": "고1",
+  "band": "H",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G10-SCI-I01",
+  "folder": "통합과학기초",
+  "sequence": 3,
+  "units": [
+   "6.6.3",
+   "6.1.3"
+  ],
+  "title": "측정값과 디지털 정보",
+  "objective": "자연의 변화를 측정한 값이 표본화와 양자화를 거쳐 디지털 정보가 되는 과정을 그래프로 설명하고 디지털 정보가 정보 통신에 준 영향을 말한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G10-SCI-UNITS-L01",
+   "KR22-G07-INF-BINARY-L01"
+  ],
+  "file_stem": "고1_과학_통합과학기초_03_측정값과디지털정보",
+  "source": "lessons/G10_고1/SCI_과학/통합과학기초/KR22-G10-SCI-DIGITAL-L01.json",
+  "status": "계획"
+ },
+ {
   "id": "KR22-G10-SCI-ELEMORIGIN-L01",
   "concept_id": "SCI-ELEMORIGIN",
   "grade": "G10",
@@ -3872,6 +3977,59 @@
   "file_stem": "고1_과학_과학탐구실험_03_결과해석과발표",
   "source": "lessons/G10_고1/SCI_과학/과학탐구실험/KR22-G10-SCI-INQREPORT-L01.json",
   "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G10-SCI-INDUCT-L01",
+  "concept_id": "SCI-INDUCT",
+  "grade": "G10",
+  "grade_label": "고1",
+  "band": "H",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G10-SCI-I04",
+  "folder": "과학탐구실험",
+  "sequence": 4,
+  "units": [
+   "6.1.3",
+   "6.6.2"
+  ],
+  "title": "관찰로 규칙 찾기",
+  "objective": "주변의 잎을 관찰해 관찰 사실과 추론을 구별해 기록하고 분류 결과에서 규칙을 만든 뒤 표본 수와 예외로 귀납적 결론의 한계를 설명한다.",
+  "format": "act",
+  "priority": 2,
+  "pre": [
+   "KR22-G10-SCI-INQDESIGN-L01"
+  ],
+  "file_stem": "고1_과학_과학탐구실험_04_관찰로규칙찾기",
+  "source": "lessons/G10_고1/SCI_과학/과학탐구실험/KR22-G10-SCI-INDUCT-L01.json",
+  "status": "계획"
+ },
+ {
+  "id": "KR22-G10-SCI-SCIMODEL-L01",
+  "concept_id": "SCI-SCIMODEL",
+  "grade": "G10",
+  "grade_label": "고1",
+  "band": "H",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G10-SCI-I04",
+  "folder": "과학탐구실험",
+  "sequence": 5,
+  "units": [
+   "6.1.3",
+   "6.6.2"
+  ],
+  "title": "과학 모형의 수정",
+  "objective": "원자 모형과 천동설·지동설의 역사에서 새 증거가 모형을 바꾼 과정을 ‘옛 모형 → 새 증거 → 새 모형’으로 정리하고 과학 지식이 증거에 따라 고쳐질 수 있음을 설명한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G10-SCI-VALENCE-L01",
+   "KR22-G08-SCI-ATOM-L01"
+  ],
+  "file_stem": "고1_과학_과학탐구실험_05_과학모형의수정",
+  "source": "lessons/G10_고1/SCI_과학/과학탐구실험/KR22-G10-SCI-SCIMODEL-L01.json",
+  "status": "계획"
  },
  {
   "id": "KR22-G10-TEC-LIFEPLAN-L01",
@@ -8279,6 +8437,33 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G11-SCI-TORQUE-L01",
+  "concept_id": "SCI-TORQUE",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G11-SCI-I01",
+  "folder": "물리힘과에너지",
+  "sequence": 7,
+  "units": [
+   "6.2.3",
+   "6.2.4"
+  ],
+  "title": "돌림힘과 평형",
+  "objective": "지레와 시소에서 돌림힘을 구하고 알짜힘과 돌림힘이 모두 0일 때 평형을 이룸을 이용해 구조물의 안정성을 분석한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G11-SCI-NEWTON-L01",
+   "KR22-G07-SCI-FORCEBAL-L01"
+  ],
+  "file_stem": "고2_과학_물리힘과에너지_07_돌림힘과평형",
+  "source": "lessons/G11_고2/SCI_과학/물리힘과에너지/KR22-G11-SCI-TORQUE-L01.json",
+  "status": "계획"
+ },
+ {
   "id": "KR22-G11-SCI-EFIELD-L01",
   "concept_id": "SCI-EFIELD",
   "grade": "G11",
@@ -8409,6 +8594,32 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G11-SCI-ENERGYLV-L01",
+  "concept_id": "SCI-ENERGYLV",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G11-SCI-I01",
+  "folder": "물리파동과빛",
+  "sequence": 3,
+  "units": [
+   "6.2.7"
+  ],
+  "title": "에너지 준위와 선 스펙트럼",
+  "objective": "선 스펙트럼을 근거로 원자 속 전자의 에너지 준위가 양자화되어 있음을 논증하고 준위 사이의 전이에서 나오는 빛의 에너지와 파장을 비교한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G11-SCI-WAVE-L01",
+   "KR22-G10-SCI-ELEMORIGIN-L01"
+  ],
+  "file_stem": "고2_과학_물리파동과빛_03_에너지준위와선스펙트럼",
+  "source": "lessons/G11_고2/SCI_과학/물리파동과빛/KR22-G11-SCI-ENERGYLV-L01.json",
+  "status": "계획"
+ },
+ {
   "id": "KR22-G11-SCI-MOLE-L01",
   "concept_id": "SCI-MOLE",
   "grade": "G11",
@@ -8486,6 +8697,31 @@
   "file_stem": "고2_과학_화학몰과양적관계_03_몰농도",
   "source": "lessons/G11_고2/SCI_과학/화학몰과양적관계/KR22-G11-SCI-MOLARITY-L01.json",
   "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G11-SCI-CHEMSOC-L01",
+  "concept_id": "SCI-CHEMSOC",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G11-SCI-I02",
+  "folder": "화학몰과양적관계",
+  "sequence": 4,
+  "units": [
+   "6.3.6"
+  ],
+  "title": "화학이 바꾼 생활",
+  "objective": "화학이 과학·기술·사회의 발전에 기여한 사례 하나를 골라 해결한 문제와 새로 생긴 문제를 조사해 보고서와 발표로 정리한다.",
+  "format": "act",
+  "priority": 2,
+  "pre": [
+   "KR22-G09-SCI-RXNEQ-L01"
+  ],
+  "file_stem": "고2_과학_화학몰과양적관계_04_화학이바꾼생활",
+  "source": "lessons/G11_고2/SCI_과학/화학몰과양적관계/KR22-G11-SCI-CHEMSOC-L01.json",
+  "status": "계획"
  },
  {
   "id": "KR22-G11-SCI-ORBITAL-L01",
@@ -8806,6 +9042,60 @@
   "file_stem": "고2_과학_생명과학대사와항상성_05_질병과방어작용",
   "source": "lessons/G11_고2/SCI_과학/생명과학대사와항상성/KR22-G11-SCI-IMMUNE-L01.json",
   "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G11-SCI-BLOODTYPE-L01",
+  "concept_id": "SCI-BLOODTYPE",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G11-SCI-I03",
+  "folder": "생명과학대사와항상성",
+  "sequence": 6,
+  "units": [
+   "6.4.3",
+   "6.4.4"
+  ],
+  "title": "항원 항체 반응과 혈액형",
+  "objective": "항원 항체 반응의 특이성을 알고 응집 반응 결과로 ABO식·Rh식 혈액형을 판정한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G11-SCI-IMMUNE-L01",
+   "KR22-G09-SCI-HUMANHERED-L01"
+  ],
+  "file_stem": "고2_과학_생명과학대사와항상성_06_항원항체반응과혈액형",
+  "source": "lessons/G11_고2/SCI_과학/생명과학대사와항상성/KR22-G11-SCI-BLOODTYPE-L01.json",
+  "status": "계획"
+ },
+ {
+  "id": "KR22-G11-SCI-METABDIS-L01",
+  "concept_id": "SCI-METABDIS",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G11-SCI-I03",
+  "folder": "생명과학대사와항상성",
+  "sequence": 7,
+  "units": [
+   "6.4.3",
+   "6.4.4"
+  ],
+  "title": "대사성 질환과 생활 습관",
+  "objective": "에너지 섭취와 소비의 불균형으로 생기는 대사성 질환을 설명하고 가상 자료에서 상관과 인과를 구별해 조사 방법과 예방 습관을 제안한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G11-SCI-CELLRESP-L01",
+   "KR22-G11-SCI-HOMEOSTA-L01"
+  ],
+  "file_stem": "고2_과학_생명과학대사와항상성_07_대사성질환과생활습관",
+  "source": "lessons/G11_고2/SCI_과학/생명과학대사와항상성/KR22-G11-SCI-METABDIS-L01.json",
+  "status": "계획"
  },
  {
   "id": "KR22-G11-SCI-CHROMO-L01",
@@ -10394,6 +10684,33 @@
   "file_stem": "고3_국어_문학과언어_04_언어규범탐구",
   "source": "lessons/G12_고3/KOR_국어/문학과언어/KR22-G12-KOR-NORMINQ-L01.json",
   "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G12-KOR-FILMLIT-L01",
+  "concept_id": "KOR-FILMLIT",
+  "grade": "G12",
+  "grade_label": "고3",
+  "band": "H",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G12-KOR-I02",
+  "folder": "문학과언어",
+  "sequence": 5,
+  "units": [
+   "1.6.4",
+   "1.5.4"
+  ],
+  "title": "문학과 영상의 형상화",
+  "objective": "소설 한 장면을 영상 장면 계획으로 옮기며 서술과 묘사가 화면·소리·편집으로 바뀌는 방식을 비교하고 원작의 의미가 어떻게 살거나 달라지는지 설명한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G12-KOR-LITREWRITE-L01",
+   "KR22-G11-KOR-MEDIALIT-L01"
+  ],
+  "file_stem": "고3_국어_문학과언어_05_문학과영상의형상화",
+  "source": "lessons/G12_고3/KOR_국어/문학과언어/KR22-G12-KOR-FILMLIT-L01.json",
+  "status": "계획"
  },
  {
   "id": "KR22-G12-KOR-MEDIAPROD-L01",
@@ -12044,6 +12361,34 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G12-ETH-CIVDISOB-L01",
+  "concept_id": "ETH-CIVDISOB",
+  "grade": "G12",
+  "grade_label": "고3",
+  "band": "H",
+  "strand": "ETH",
+  "strand_label": "도덕·윤리",
+  "grade_item": "KR22-G12-ETH-I02",
+  "folder": "노동문화의윤리",
+  "sequence": 3,
+  "units": [
+   "5.6.3",
+   "5.6.4",
+   "5.3.3"
+  ],
+  "title": "시민 참여와 시민 불복종",
+  "objective": "개인선과 공동선의 조화가 필요한 까닭을 설명하고 시민 불복종의 조건을 사례에 적용해 그 정당성을 판단한다.",
+  "format": "ppt",
+  "priority": 3,
+  "pre": [
+   "KR22-G10-ETH-LIBCOMM-L01",
+   "KR22-G07-SOC-POLITICS-L01"
+  ],
+  "file_stem": "고3_도덕·윤리_노동문화의윤리_03_시민참여와시민불복종",
+  "source": "lessons/G12_고3/ETH_도덕·윤리/노동문화의윤리/KR22-G12-ETH-CIVDISOB-L01.json",
+  "status": "계획"
+ },
+ {
   "id": "KR22-G12-ETH-FUTUREDUTY-L01",
   "concept_id": "ETH-FUTUREDUTY",
   "grade": "G12",
@@ -12205,6 +12550,34 @@
   "file_stem": "고3_과학_물리심화_05_광전효과와이중성",
   "source": "lessons/G12_고3/SCI_과학/물리심화/KR22-G12-SCI-PHOTOELEC-L01.json",
   "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G12-SCI-RELATIV-L01",
+  "concept_id": "SCI-RELATIV",
+  "grade": "G12",
+  "grade_label": "고3",
+  "band": "H",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G12-SCI-I01",
+  "folder": "물리심화",
+  "sequence": 6,
+  "units": [
+   "6.2.3",
+   "6.2.5",
+   "6.2.8"
+  ],
+  "title": "특수 상대성 이론",
+  "objective": "광속 불변 원리와 빛 시계 사고 실험으로 시간 팽창과 길이 수축을 설명하고 관찰자에 따라 달라지는 시간과 길이를 구한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G11-SCI-ACCEL-L01",
+   "KR22-G11-SCI-WAVE-L01"
+  ],
+  "file_stem": "고3_과학_물리심화_06_특수상대성이론",
+  "source": "lessons/G12_고3/SCI_과학/물리심화/KR22-G12-SCI-RELATIV-L01.json",
+  "status": "계획"
  },
  {
   "id": "KR22-G12-SCI-ENTHALPY-L01",
@@ -12480,6 +12853,34 @@
   "file_stem": "고3_과학_생명과학심화_05_생명공학의쟁점",
   "source": "lessons/G12_고3/SCI_과학/생명과학심화/KR22-G12-SCI-BIOETHIC-L01.json",
   "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G12-SCI-PHYLO-L01",
+  "concept_id": "SCI-PHYLO",
+  "grade": "G12",
+  "grade_label": "고3",
+  "band": "H",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G12-SCI-I03",
+  "folder": "생명과학심화",
+  "sequence": 6,
+  "units": [
+   "6.4.6",
+   "6.4.7",
+   "6.4.9"
+  ],
+  "title": "분류군과 계통수",
+  "objective": "동물과 식물 분류군의 특징을 문 수준에서 비교하고 형질 자료로 계통수를 그려 생물의 유연관계를 읽는다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G07-SCI-CLASSIFY-L01",
+   "KR22-G12-SCI-EVOEVID-L01"
+  ],
+  "file_stem": "고3_과학_생명과학심화_06_분류군과계통수",
+  "source": "lessons/G12_고3/SCI_과학/생명과학심화/KR22-G12-SCI-PHYLO-L01.json",
+  "status": "계획"
  },
  {
   "id": "KR22-G12-SCI-PALEOCLIM-L01",
