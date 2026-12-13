@@ -133,7 +133,7 @@
   ],
   "file_stem": "고1_국어_공통국어논증_05_독자에맞추면서나답게쓰기",
   "source": "lessons/G10_고1/KOR_국어/공통국어논증/KR22-G10-KOR-VOICEWRITE-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G10-KOR-PHONEND-L01",
@@ -527,7 +527,7 @@
   ],
   "file_stem": "고1_국어_공통국어토론매체_05_대화의원리와책임있는말",
   "source": "lessons/G10_고1/KOR_국어/공통국어토론매체/KR22-G10-KOR-CONVPRIN-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G10-MAT-POLYADD-L01",
@@ -5044,7 +5044,7 @@
   ],
   "file_stem": "고2_국어_화법과언어토론협상_03_협력적대화와관점확인",
   "source": "lessons/G11_고2/KOR_국어/화법과언어토론협상/KR22-G11-KOR-COOPTALK-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G11-KOR-DATADISC-L01",
@@ -5070,7 +5070,7 @@
   ],
   "file_stem": "고2_국어_화법과언어토론협상_04_자료기반토의",
   "source": "lessons/G11_고2/KOR_국어/화법과언어토론협상/KR22-G11-KOR-DATADISC-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G11-KOR-SPEECH-L01",
@@ -5096,7 +5096,7 @@
   ],
   "file_stem": "고2_국어_화법과언어토론협상_05_설득발표와전달전략",
   "source": "lessons/G11_고2/KOR_국어/화법과언어토론협상/KR22-G11-KOR-SPEECH-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G11-KOR-READSTRAT-L01",
@@ -5229,7 +5229,7 @@
   ],
   "file_stem": "고2_국어_독서와작문_05_분야별글의설명방식",
   "source": "lessons/G11_고2/KOR_국어/독서와작문/KR22-G11-KOR-FIELDREAD-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G11-KOR-REFLWRITE-L01",
@@ -5256,7 +5256,7 @@
   ],
   "file_stem": "고2_국어_독서와작문_06_성찰하는글과쓰기윤리",
   "source": "lessons/G11_고2/KOR_국어/독서와작문/KR22-G11-KOR-REFLWRITE-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G11-KOR-GENRECMP-L01",
@@ -5384,7 +5384,7 @@
   ],
   "file_stem": "고2_국어_문학맥락비교_05_한국문학과세계문학의비교",
   "source": "lessons/G11_고2/KOR_국어/문학맥락비교/KR22-G11-KOR-WORLDLIT-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G11-KOR-MEDIALIT-L01",
@@ -5409,7 +5409,7 @@
   ],
   "file_stem": "고2_국어_문학맥락비교_06_문학재창작과매체",
   "source": "lessons/G11_고2/KOR_국어/문학맥락비교/KR22-G11-KOR-MEDIALIT-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G11-MAT-ROOTN-L01",
@@ -6111,7 +6111,7 @@
   ],
   "file_stem": "고2_수학_미적분1미분_04_롤의정리와평균값정리",
   "source": "lessons/G11_고2/MAT_수학/미적분1미분/KR22-G11-MAT-MVT-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G11-MAT-INCDEC-L01",
@@ -6856,7 +6856,7 @@
   ],
   "file_stem": "고2_수학_기하벡터_02_위치벡터와직선의방정식",
   "source": "lessons/G11_고2/MAT_수학/기하벡터/KR22-G11-MAT-POSVEC-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G11-ENG-SUBJPP-L01",
@@ -11037,7 +11037,7 @@
   ],
   "file_stem": "고3_수학_기하심화_04_법선벡터와평면의방정식",
   "source": "lessons/G12_고3/MAT_수학/기하심화/KR22-G12-MAT-PLANEEQ-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G12-MAT-SURVEY-L01",
