@@ -1802,7 +1802,7 @@
   ],
   "file_stem": "중1_사회·역사_지역과공간_07_유럽의통합과분리",
   "source": "lessons/G07_중1/SOC_사회·역사/지역과공간/KR22-G07-SOC-EUROPE-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G07-SOC-AMERICA-L01",
@@ -1829,7 +1829,7 @@
   ],
   "file_stem": "중1_사회·역사_지역과공간_08_아메리카의인구와문화",
   "source": "lessons/G07_중1/SOC_사회·역사/지역과공간/KR22-G07-SOC-AMERICA-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G07-SOC-PACIFIC-L01",
@@ -1856,7 +1856,7 @@
   ],
   "file_stem": "중1_사회·역사_지역과공간_09_태평양섬과극지의환경",
   "source": "lessons/G07_중1/SOC_사회·역사/지역과공간/KR22-G07-SOC-PACIFIC-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G07-SOC-SOCIALIZE-L01",
@@ -2701,7 +2701,7 @@
   ],
   "file_stem": "중1_과학_힘과기체_06_합력과힘의평형",
   "source": "lessons/G07_중1/SCI_과학/힘과기체/KR22-G07-SCI-FORCEBAL-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G07-SCI-MOON-L01",
@@ -5303,7 +5303,7 @@
   ],
   "file_stem": "중2_사회·역사_세계사_10_서아시아와지중해세계",
   "source": "lessons/G08_중2/SOC_사회·역사/세계사/KR22-G08-SOC-GREEKROME-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G08-SOC-QINHAN-L01",
@@ -5328,7 +5328,7 @@
   ],
   "file_stem": "중2_사회·역사_세계사_11_진·한제국과불교의성립",
   "source": "lessons/G08_중2/SOC_사회·역사/세계사/KR22-G08-SOC-QINHAN-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G08-SOC-SUITANG-L01",
@@ -5354,7 +5354,7 @@
   ],
   "file_stem": "중2_사회·역사_세계사_12_수·당과동아시아문화권",
   "source": "lessons/G08_중2/SOC_사회·역사/세계사/KR22-G08-SOC-SUITANG-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G08-SOC-MONGOL-L01",
@@ -5380,7 +5380,7 @@
   ],
   "file_stem": "중2_사회·역사_세계사_13_송·몽골제국과교역",
   "source": "lessons/G08_중2/SOC_사회·역사/세계사/KR22-G08-SOC-MONGOL-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G08-SOC-POPULATION-L01",
@@ -9371,7 +9371,7 @@
   ],
   "file_stem": "중3_과학_우주와화학_07_기체반응법칙",
   "source": "lessons/G09_중3/SCI_과학/우주와화학/KR22-G09-SCI-GASRXN-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G09-SCI-HUMIDITY-L01",
@@ -9506,7 +9506,7 @@
   ],
   "file_stem": "중3_과학_날씨와기후_05_대기권의층상구조",
   "source": "lessons/G09_중3/SCI_과학/날씨와기후/KR22-G09-SCI-ATMOS-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G09-SCI-GLOBCIRC-L01",
@@ -9533,7 +9533,7 @@
   ],
   "file_stem": "중3_과학_날씨와기후_06_대기대순환과표층해류",
   "source": "lessons/G09_중3/SCI_과학/날씨와기후/KR22-G09-SCI-GLOBCIRC-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G09-SCI-MOTION-L01",

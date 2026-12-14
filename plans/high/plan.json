@@ -2349,7 +2349,7 @@
   ],
   "file_stem": "고1_사회·역사_한국사1_08_붕당정치와탕평",
   "source": "lessons/G10_고1/SOC_사회·역사/한국사1/KR22-G10-SOC-FACTION-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G10-SOC-OPENINTL-L01",
@@ -2375,7 +2375,7 @@
   ],
   "file_stem": "고1_사회·역사_한국사1_09_개항과국제질서의변동",
   "source": "lessons/G10_고1/SOC_사회·역사/한국사1/KR22-G10-SOC-OPENINTL-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G10-SOC-MODLIFE-L01",
@@ -2401,7 +2401,7 @@
   ],
   "file_stem": "고1_사회·역사_한국사1_10_개항이후경제와문화의변화",
   "source": "lessons/G10_고1/SOC_사회·역사/한국사1/KR22-G10-SOC-MODLIFE-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G10-SOC-COLONRULE-L01",
@@ -3283,7 +3283,7 @@
   ],
   "file_stem": "고1_과학_통합과학기초_03_측정값과디지털정보",
   "source": "lessons/G10_고1/SCI_과학/통합과학기초/KR22-G10-SCI-DIGITAL-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G10-SCI-ELEMORIGIN-L01",
@@ -4002,7 +4002,7 @@
   ],
   "file_stem": "고1_과학_과학탐구실험_04_관찰로규칙찾기",
   "source": "lessons/G10_고1/SCI_과학/과학탐구실험/KR22-G10-SCI-INDUCT-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G10-SCI-SCIMODEL-L01",
@@ -4029,7 +4029,7 @@
   ],
   "file_stem": "고1_과학_과학탐구실험_05_과학모형의수정",
   "source": "lessons/G10_고1/SCI_과학/과학탐구실험/KR22-G10-SCI-SCIMODEL-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G10-TEC-LIFEPLAN-L01",
@@ -8461,7 +8461,7 @@
   ],
   "file_stem": "고2_과학_물리힘과에너지_07_돌림힘과평형",
   "source": "lessons/G11_고2/SCI_과학/물리힘과에너지/KR22-G11-SCI-TORQUE-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G11-SCI-EFIELD-L01",
@@ -8617,7 +8617,7 @@
   ],
   "file_stem": "고2_과학_물리파동과빛_03_에너지준위와선스펙트럼",
   "source": "lessons/G11_고2/SCI_과학/물리파동과빛/KR22-G11-SCI-ENERGYLV-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G11-SCI-MOLE-L01",
@@ -8721,7 +8721,7 @@
   ],
   "file_stem": "고2_과학_화학몰과양적관계_04_화학이바꾼생활",
   "source": "lessons/G11_고2/SCI_과학/화학몰과양적관계/KR22-G11-SCI-CHEMSOC-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G11-SCI-ORBITAL-L01",
@@ -9068,7 +9068,7 @@
   ],
   "file_stem": "고2_과학_생명과학대사와항상성_06_항원항체반응과혈액형",
   "source": "lessons/G11_고2/SCI_과학/생명과학대사와항상성/KR22-G11-SCI-BLOODTYPE-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G11-SCI-METABDIS-L01",
@@ -9095,7 +9095,7 @@
   ],
   "file_stem": "고2_과학_생명과학대사와항상성_07_대사성질환과생활습관",
   "source": "lessons/G11_고2/SCI_과학/생명과학대사와항상성/KR22-G11-SCI-METABDIS-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G11-SCI-CHROMO-L01",
@@ -10710,7 +10710,7 @@
   ],
   "file_stem": "고3_국어_문학과언어_05_문학과영상의형상화",
   "source": "lessons/G12_고3/KOR_국어/문학과언어/KR22-G12-KOR-FILMLIT-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G12-KOR-MEDIAPROD-L01",
@@ -12386,7 +12386,7 @@
   ],
   "file_stem": "고3_도덕·윤리_노동문화의윤리_03_시민참여와시민불복종",
   "source": "lessons/G12_고3/ETH_도덕·윤리/노동문화의윤리/KR22-G12-ETH-CIVDISOB-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G12-ETH-FUTUREDUTY-L01",
@@ -12577,7 +12577,7 @@
   ],
   "file_stem": "고3_과학_물리심화_06_특수상대성이론",
   "source": "lessons/G12_고3/SCI_과학/물리심화/KR22-G12-SCI-RELATIV-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G12-SCI-ENTHALPY-L01",
@@ -12880,7 +12880,7 @@
   ],
   "file_stem": "고3_과학_생명과학심화_06_분류군과계통수",
   "source": "lessons/G12_고3/SCI_과학/생명과학심화/KR22-G12-SCI-PHYLO-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G12-SCI-PALEOCLIM-L01",
