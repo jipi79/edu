@@ -109,6 +109,33 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G10-KOR-VOICEWRITE-L01",
+  "concept_id": "KOR-VOICEWRITE",
+  "grade": "G10",
+  "grade_label": "고1",
+  "band": "H",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G10-KOR-I01",
+  "folder": "공통국어논증",
+  "sequence": 5,
+  "units": [
+   "1.3.3",
+   "1.4.3"
+  ],
+  "title": "독자에 맞추면서 나답게 쓰기",
+  "objective": "같은 경험을 서로 다른 언어 공동체의 독자에 맞게 쓰고 구체적 장면과 자기 관점으로 필자의 개성을 드러낸다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G07-KOR-PLANWRITE-L01",
+   "KR22-G10-KOR-ARGWRITE-L01"
+  ],
+  "file_stem": "고1_국어_공통국어논증_05_독자에맞추면서나답게쓰기",
+  "source": "lessons/G10_고1/KOR_국어/공통국어논증/KR22-G10-KOR-VOICEWRITE-L01.json",
+  "status": "제작 완료"
+ },
+ {
   "id": "KR22-G10-KOR-PHONEND-L01",
   "concept_id": "KOR-PHONEND",
   "grade": "G10",
@@ -473,6 +500,33 @@
   ],
   "file_stem": "고1_국어_공통국어토론매체_04_복합매체자료만들기",
   "source": "lessons/G10_고1/KOR_국어/공통국어토론매체/KR22-G10-KOR-MEDIAMAKE-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G10-KOR-CONVPRIN-L01",
+  "concept_id": "KOR-CONVPRIN",
+  "grade": "G10",
+  "grade_label": "고1",
+  "band": "H",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G10-KOR-I03",
+  "folder": "공통국어토론매체",
+  "sequence": 5,
+  "units": [
+   "1.2.4",
+   "1.7.3",
+   "1.7.4"
+  ],
+  "title": "대화의 원리와 책임 있는 말",
+  "objective": "협력의 원리와 공손성의 원리를 어긴 말을 찾아 고쳐 말하고 여럿이 보는 말을 사실과 요청이 드러나게 책임 있게 고쳐 쓴다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G09-KOR-DISCOURSE-L01"
+  ],
+  "file_stem": "고1_국어_공통국어토론매체_05_대화의원리와책임있는말",
+  "source": "lessons/G10_고1/KOR_국어/공통국어토론매체/KR22-G10-KOR-CONVPRIN-L01.json",
   "status": "제작 완료"
  },
  {
@@ -2272,6 +2326,84 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G10-SOC-FACTION-L01",
+  "concept_id": "SOC-FACTION",
+  "grade": "G10",
+  "grade_label": "고1",
+  "band": "H",
+  "strand": "SOC",
+  "strand_label": "사회·역사",
+  "grade_item": "KR22-G10-SOC-I01",
+  "folder": "한국사1",
+  "sequence": 8,
+  "units": [
+   "4.1.6"
+  ],
+  "title": "붕당 정치와 탕평",
+  "objective": "붕당 정치의 운영과 변질, 영조·정조의 탕평책, 세도 정치로 이어진 정치 운영의 변화를 원인과 결과로 연결해 설명한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G10-SOC-JOSEONRULE-L01",
+   "KR22-G09-SOC-LATEJOSEON-L01"
+  ],
+  "file_stem": "고1_사회·역사_한국사1_08_붕당정치와탕평",
+  "source": "lessons/G10_고1/SOC_사회·역사/한국사1/KR22-G10-SOC-FACTION-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G10-SOC-OPENINTL-L01",
+  "concept_id": "SOC-OPENINTL",
+  "grade": "G10",
+  "grade_label": "고1",
+  "band": "H",
+  "strand": "SOC",
+  "strand_label": "사회·역사",
+  "grade_item": "KR22-G10-SOC-I01",
+  "folder": "한국사1",
+  "sequence": 9,
+  "units": [
+   "4.1.6"
+  ],
+  "title": "개항과 국제 질서의 변동",
+  "objective": "19세기 청·일본·서양 열강의 변화를 연표로 정리하고 강화도 조약 등의 조항을 읽어 조선의 개항을 국제 질서의 변동과 연관해 분석한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G10-SOC-JOSEONCHG-L01",
+   "KR22-G09-SOC-OPENPORT-L01"
+  ],
+  "file_stem": "고1_사회·역사_한국사1_09_개항과국제질서의변동",
+  "source": "lessons/G10_고1/SOC_사회·역사/한국사1/KR22-G10-SOC-OPENINTL-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G10-SOC-MODLIFE-L01",
+  "concept_id": "SOC-MODLIFE",
+  "grade": "G10",
+  "grade_label": "고1",
+  "band": "H",
+  "strand": "SOC",
+  "strand_label": "사회·역사",
+  "grade_item": "KR22-G10-SOC-I01",
+  "folder": "한국사1",
+  "sequence": 10,
+  "units": [
+   "4.1.6"
+  ],
+  "title": "개항 이후 경제와 문화의 변화",
+  "objective": "개항장 무역이 경제에 준 영향과 근대 시설·교육·언론이 생활을 바꾼 모습을 사례로 설명하고 그 혜택이 고르지 않았던 까닭을 근거로 말한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G10-SOC-MODREFORM-L01",
+   "KR22-G10-SOC-OPENINTL-L01"
+  ],
+  "file_stem": "고1_사회·역사_한국사1_10_개항이후경제와문화의변화",
+  "source": "lessons/G10_고1/SOC_사회·역사/한국사1/KR22-G10-SOC-MODLIFE-L01.json",
+  "status": "제작 완료"
+ },
+ {
   "id": "KR22-G10-SOC-COLONRULE-L01",
   "concept_id": "SOC-COLONRULE",
   "grade": "G10",
@@ -3127,6 +3259,33 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G10-SCI-DIGITAL-L01",
+  "concept_id": "SCI-DIGITAL",
+  "grade": "G10",
+  "grade_label": "고1",
+  "band": "H",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G10-SCI-I01",
+  "folder": "통합과학기초",
+  "sequence": 3,
+  "units": [
+   "6.6.3",
+   "6.1.3"
+  ],
+  "title": "측정값과 디지털 정보",
+  "objective": "자연의 변화를 측정한 값이 표본화와 양자화를 거쳐 디지털 정보가 되는 과정을 그래프로 설명하고 디지털 정보가 정보 통신에 준 영향을 말한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G10-SCI-UNITS-L01",
+   "KR22-G07-INF-BINARY-L01"
+  ],
+  "file_stem": "고1_과학_통합과학기초_03_측정값과디지털정보",
+  "source": "lessons/G10_고1/SCI_과학/통합과학기초/KR22-G10-SCI-DIGITAL-L01.json",
+  "status": "제작 완료"
+ },
+ {
   "id": "KR22-G10-SCI-ELEMORIGIN-L01",
   "concept_id": "SCI-ELEMORIGIN",
   "grade": "G10",
@@ -3820,6 +3979,86 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G10-SCI-INDUCT-L01",
+  "concept_id": "SCI-INDUCT",
+  "grade": "G10",
+  "grade_label": "고1",
+  "band": "H",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G10-SCI-I04",
+  "folder": "과학탐구실험",
+  "sequence": 4,
+  "units": [
+   "6.1.3",
+   "6.6.2"
+  ],
+  "title": "관찰로 규칙 찾기",
+  "objective": "주변의 잎을 관찰해 관찰 사실과 추론을 구별해 기록하고 분류 결과에서 규칙을 만든 뒤 표본 수와 예외로 귀납적 결론의 한계를 설명한다.",
+  "format": "act",
+  "priority": 2,
+  "pre": [
+   "KR22-G10-SCI-INQDESIGN-L01"
+  ],
+  "file_stem": "고1_과학_과학탐구실험_04_관찰로규칙찾기",
+  "source": "lessons/G10_고1/SCI_과학/과학탐구실험/KR22-G10-SCI-INDUCT-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G10-SCI-SCIMODEL-L01",
+  "concept_id": "SCI-SCIMODEL",
+  "grade": "G10",
+  "grade_label": "고1",
+  "band": "H",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G10-SCI-I04",
+  "folder": "과학탐구실험",
+  "sequence": 5,
+  "units": [
+   "6.1.3",
+   "6.6.2"
+  ],
+  "title": "과학 모형의 수정",
+  "objective": "원자 모형과 천동설·지동설의 역사에서 새 증거가 모형을 바꾼 과정을 ‘옛 모형 → 새 증거 → 새 모형’으로 정리하고 과학 지식이 증거에 따라 고쳐질 수 있음을 설명한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G10-SCI-VALENCE-L01",
+   "KR22-G08-SCI-ATOM-L01"
+  ],
+  "file_stem": "고1_과학_과학탐구실험_05_과학모형의수정",
+  "source": "lessons/G10_고1/SCI_과학/과학탐구실험/KR22-G10-SCI-SCIMODEL-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G10-SCI-ICEKEEP-L01",
+  "concept_id": "SCI-ICEKEEP",
+  "grade": "G10",
+  "grade_label": "고1",
+  "band": "H",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G10-SCI-I04",
+  "folder": "과학탐구실험",
+  "sequence": 6,
+  "units": [
+   "6.1.3",
+   "6.6.2"
+  ],
+  "title": "얼음 오래 지키기와 열 이동",
+  "objective": "얼음을 감싸는 재료만 달리해 녹은 정도를 공정하게 비교하는 놀이 실험을 하고 결과를 전도·대류·복사로 설명해 보냉·보온 제품의 원리를 말한다.",
+  "format": "act",
+  "priority": 2,
+  "pre": [
+   "KR22-G07-SCI-HEATFLOW-L01",
+   "KR22-G10-SCI-INQREPORT-L01"
+  ],
+  "file_stem": "고1_과학_과학탐구실험_06_얼음오래지키기와열이동",
+  "source": "lessons/G10_고1/SCI_과학/과학탐구실험/KR22-G10-SCI-ICEKEEP-L01.json",
+  "status": "제작 완료"
+ },
+ {
   "id": "KR22-G10-TEC-LIFEPLAN-L01",
   "concept_id": "TEC-LIFEPLAN",
   "grade": "G10",
@@ -4187,6 +4426,33 @@
   ],
   "file_stem": "고1_음악·미술_미술주제와표현_02_의도를담은작품제작",
   "source": "lessons/G10_고1/ART_음악·미술/미술주제와표현/KR22-G10-ART-INTENTWORK-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G10-ART-VISCOMM-L01",
+  "concept_id": "ART-VISCOMM",
+  "grade": "G10",
+  "grade_label": "고1",
+  "band": "H",
+  "strand": "ART",
+  "strand_label": "음악·미술",
+  "grade_item": "KR22-G10-ART-I02",
+  "folder": "미술주제와표현",
+  "sequence": 3,
+  "units": [
+   "9.2.4"
+  ],
+  "title": "시각 전달 디자인",
+  "objective": "행사 안내문의 정보를 중요도로 나누어 크기·굵기·위치·여백·대비로 읽는 차례를 설계하고 가족의 정보 찾기 시험 결과로 한 곳을 고쳐 그 까닭을 설명한다.",
+  "format": "act",
+  "priority": 3,
+  "pre": [
+   "KR22-G04-ART-POSTER-L01",
+   "KR22-G06-ART-PRINCIPLE-L01",
+   "KR22-G09-ART-CRITIQUE-L01"
+  ],
+  "file_stem": "고1_음악·미술_미술주제와표현_03_시각전달디자인",
+  "source": "lessons/G10_고1/ART_음악·미술/미술주제와표현/KR22-G10-ART-VISCOMM-L01.json",
   "status": "제작 완료"
  },
  {
@@ -4967,6 +5233,84 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G11-KOR-COOPTALK-L01",
+  "concept_id": "KOR-COOPTALK",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G11-KOR-I01",
+  "folder": "화법과언어토론협상",
+  "sequence": 3,
+  "units": [
+   "1.2.4"
+  ],
+  "title": "협력적 대화와 관점 확인",
+  "objective": "자아 개념이 말하기 방식에 미치는 영향을 대화에서 찾아 설명하고 관점 확인과 나-전달법으로 갈등 대화를 협력적으로 고쳐 말한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G10-KOR-CONVPRIN-L01",
+   "KR22-G10-KOR-NEGOT-L01"
+  ],
+  "file_stem": "고2_국어_화법과언어토론협상_03_협력적대화와관점확인",
+  "source": "lessons/G11_고2/KOR_국어/화법과언어토론협상/KR22-G11-KOR-COOPTALK-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G11-KOR-DATADISC-L01",
+  "concept_id": "KOR-DATADISC",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G11-KOR-I01",
+  "folder": "화법과언어토론협상",
+  "sequence": 4,
+  "units": [
+   "1.2.4"
+  ],
+  "title": "자료 기반 토의",
+  "objective": "공동체 문제에 대한 여러 자료를 분석해 원인과 쟁점을 정리하고 기준표로 해결안을 비교해 실행 계획을 정한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G08-KOR-COOPDISC-L01",
+   "KR22-G11-KOR-TOPICREAD-L01"
+  ],
+  "file_stem": "고2_국어_화법과언어토론협상_04_자료기반토의",
+  "source": "lessons/G11_고2/KOR_국어/화법과언어토론협상/KR22-G11-KOR-DATADISC-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G11-KOR-SPEECH-L01",
+  "concept_id": "KOR-SPEECH",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G11-KOR-I01",
+  "folder": "화법과언어토론협상",
+  "sequence": 5,
+  "units": [
+   "1.2.4"
+  ],
+  "title": "설득 발표와 전달 전략",
+  "objective": "준언어·비언어 표현 전략과 화자의 공신력, 이성·감성·인성 설득 전략을 활용해 연설 원고를 쓰고 연설한 뒤 점검해 고친다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G07-KOR-KEYPRES-L01",
+   "KR22-G10-KOR-ARGWRITE-L01"
+  ],
+  "file_stem": "고2_국어_화법과언어토론협상_05_설득발표와전달전략",
+  "source": "lessons/G11_고2/KOR_국어/화법과언어토론협상/KR22-G11-KOR-SPEECH-L01.json",
+  "status": "제작 완료"
+ },
+ {
   "id": "KR22-G11-KOR-READSTRAT-L01",
   "concept_id": "KOR-READSTRAT",
   "grade": "G11",
@@ -5073,6 +5417,60 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G11-KOR-FIELDREAD-L01",
+  "concept_id": "KOR-FIELDREAD",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G11-KOR-I02",
+  "folder": "독서와작문",
+  "sequence": 5,
+  "units": [
+   "1.3.4",
+   "1.4.4"
+  ],
+  "title": "분야별 글의 설명 방식",
+  "objective": "같은 화제를 다룬 인문·사회·과학 글의 근거와 설명 방식을 비교하고 과학·기술 개념을 설명하는 글을 쓴다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G08-KOR-DEFEX-L01",
+   "KR22-G11-KOR-READSTRAT-L01"
+  ],
+  "file_stem": "고2_국어_독서와작문_05_분야별글의설명방식",
+  "source": "lessons/G11_고2/KOR_국어/독서와작문/KR22-G11-KOR-FIELDREAD-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G11-KOR-REFLWRITE-L01",
+  "concept_id": "KOR-REFLWRITE",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G11-KOR-I02",
+  "folder": "독서와작문",
+  "sequence": 6,
+  "units": [
+   "1.3.4",
+   "1.4.4"
+  ],
+  "title": "성찰하는 글과 쓰기 윤리",
+  "objective": "성찰하는 글에서 경험과 생각의 변화를 찾고 자기 경험을 성찰하는 글을 쓴 뒤 사생활·출처·사실 꾸미기에 관한 쓰기 윤리를 점검한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G07-KOR-EXPWRITE-L01",
+   "KR22-G11-KOR-INQWRITE-L01"
+  ],
+  "file_stem": "고2_국어_독서와작문_06_성찰하는글과쓰기윤리",
+  "source": "lessons/G11_고2/KOR_국어/독서와작문/KR22-G11-KOR-REFLWRITE-L01.json",
+  "status": "제작 완료"
+ },
+ {
   "id": "KR22-G11-KOR-GENRECMP-L01",
   "concept_id": "KOR-GENRECMP",
   "grade": "G11",
@@ -5172,6 +5570,57 @@
   ],
   "file_stem": "고2_국어_문학맥락비교_04_해석근거세워비평하기",
   "source": "lessons/G11_고2/KOR_국어/문학맥락비교/KR22-G11-KOR-INTERPCRIT-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G11-KOR-WORLDLIT-L01",
+  "concept_id": "KOR-WORLDLIT",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G11-KOR-I03",
+  "folder": "문학맥락비교",
+  "sequence": 5,
+  "units": [
+   "1.6.4"
+  ],
+  "title": "한국 문학과 세계 문학의 비교",
+  "objective": "같은 주제를 다룬 한국 작품과 외국 작품을 같은 기준으로 비교해 보편성과 특수성을 작품 근거와 함께 설명한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G11-KOR-ERACTX-L01",
+   "KR22-G10-KOR-CLASSPROSE-L01"
+  ],
+  "file_stem": "고2_국어_문학맥락비교_05_한국문학과세계문학의비교",
+  "source": "lessons/G11_고2/KOR_국어/문학맥락비교/KR22-G11-KOR-WORLDLIT-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G11-KOR-MEDIALIT-L01",
+  "concept_id": "KOR-MEDIALIT",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G11-KOR-I03",
+  "folder": "문학맥락비교",
+  "sequence": 6,
+  "units": [
+   "1.6.4"
+  ],
+  "title": "문학 재창작과 매체",
+  "objective": "문학 작품이 영상이나 만화로 옮겨질 때 더해지고 빠지는 것과 그 효과를 비교하고 작품 속 공동체 문제를 오늘과 이어 생각을 쓴다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G11-KOR-GENRECMP-L01"
+  ],
+  "file_stem": "고2_국어_문학맥락비교_06_문학재창작과매체",
+  "source": "lessons/G11_고2/KOR_국어/문학맥락비교/KR22-G11-KOR-MEDIALIT-L01.json",
   "status": "제작 완료"
  },
  {
@@ -5847,6 +6296,33 @@
   ],
   "file_stem": "고2_수학_미적분1미분_03_접선의방정식",
   "source": "lessons/G11_고2/MAT_수학/미적분1미분/KR22-G11-MAT-TANLINE-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G11-MAT-MVT-L01",
+  "concept_id": "MAT-MVT",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "MAT",
+  "strand_label": "수학",
+  "grade_item": "KR22-G11-MAT-I02",
+  "folder": "미적분1미분",
+  "sequence": 4,
+  "units": [
+   "2.6.2"
+  ],
+  "title": "롤의 정리와 평균값 정리",
+  "objective": "롤의 정리와 평균값 정리를 그래프로 설명하고 다항함수에서 정리를 만족하는 c의 값을 구한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G11-MAT-TANLINE-L01",
+   "KR22-G11-MAT-CONTIN-L01",
+   "KR22-G11-MAT-DIFFCOEF-L01"
+  ],
+  "file_stem": "고2_수학_미적분1미분_04_롤의정리와평균값정리",
+  "source": "lessons/G11_고2/MAT_수학/미적분1미분/KR22-G11-MAT-MVT-L01.json",
   "status": "제작 완료"
  },
  {
@@ -6564,6 +7040,34 @@
   ],
   "file_stem": "고2_수학_기하벡터_01_벡터와연산",
   "source": "lessons/G11_고2/MAT_수학/기하벡터/KR22-G11-MAT-VECTOR-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G11-MAT-POSVEC-L01",
+  "concept_id": "MAT-POSVEC",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "MAT",
+  "strand_label": "수학",
+  "grade_item": "KR22-G11-MAT-I04",
+  "folder": "기하벡터",
+  "sequence": 2,
+  "units": [
+   "2.4.7"
+  ],
+  "title": "위치벡터와 직선의 방정식",
+  "objective": "위치벡터로 두 점 사이의 벡터와 내분점을 나타내고 한 점과 방향벡터로 직선의 방정식을 구한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G11-MAT-VECTOR-L01",
+   "KR22-G10-MAT-COORDDIST-L01",
+   "KR22-G10-MAT-LINEEQ-L01",
+   "KR22-G11-MAT-SPACECOORD-L01"
+  ],
+  "file_stem": "고2_수학_기하벡터_02_위치벡터와직선의방정식",
+  "source": "lessons/G11_고2/MAT_수학/기하벡터/KR22-G11-MAT-POSVEC-L01.json",
   "status": "제작 완료"
  },
  {
@@ -7987,6 +8491,33 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G11-SCI-TORQUE-L01",
+  "concept_id": "SCI-TORQUE",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G11-SCI-I01",
+  "folder": "물리힘과에너지",
+  "sequence": 7,
+  "units": [
+   "6.2.3",
+   "6.2.4"
+  ],
+  "title": "돌림힘과 평형",
+  "objective": "지레와 시소에서 돌림힘을 구하고 알짜힘과 돌림힘이 모두 0일 때 평형을 이룸을 이용해 구조물의 안정성을 분석한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G11-SCI-NEWTON-L01",
+   "KR22-G07-SCI-FORCEBAL-L01"
+  ],
+  "file_stem": "고2_과학_물리힘과에너지_07_돌림힘과평형",
+  "source": "lessons/G11_고2/SCI_과학/물리힘과에너지/KR22-G11-SCI-TORQUE-L01.json",
+  "status": "제작 완료"
+ },
+ {
   "id": "KR22-G11-SCI-EFIELD-L01",
   "concept_id": "SCI-EFIELD",
   "grade": "G11",
@@ -8117,6 +8648,32 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G11-SCI-ENERGYLV-L01",
+  "concept_id": "SCI-ENERGYLV",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G11-SCI-I01",
+  "folder": "물리파동과빛",
+  "sequence": 3,
+  "units": [
+   "6.2.7"
+  ],
+  "title": "에너지 준위와 선 스펙트럼",
+  "objective": "선 스펙트럼을 근거로 원자 속 전자의 에너지 준위가 양자화되어 있음을 논증하고 준위 사이의 전이에서 나오는 빛의 에너지와 파장을 비교한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G11-SCI-WAVE-L01",
+   "KR22-G10-SCI-ELEMORIGIN-L01"
+  ],
+  "file_stem": "고2_과학_물리파동과빛_03_에너지준위와선스펙트럼",
+  "source": "lessons/G11_고2/SCI_과학/물리파동과빛/KR22-G11-SCI-ENERGYLV-L01.json",
+  "status": "제작 완료"
+ },
+ {
   "id": "KR22-G11-SCI-MOLE-L01",
   "concept_id": "SCI-MOLE",
   "grade": "G11",
@@ -8193,6 +8750,31 @@
   ],
   "file_stem": "고2_과학_화학몰과양적관계_03_몰농도",
   "source": "lessons/G11_고2/SCI_과학/화학몰과양적관계/KR22-G11-SCI-MOLARITY-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G11-SCI-CHEMSOC-L01",
+  "concept_id": "SCI-CHEMSOC",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G11-SCI-I02",
+  "folder": "화학몰과양적관계",
+  "sequence": 4,
+  "units": [
+   "6.3.6"
+  ],
+  "title": "화학이 바꾼 생활",
+  "objective": "화학이 과학·기술·사회의 발전에 기여한 사례 하나를 골라 해결한 문제와 새로 생긴 문제를 조사해 보고서와 발표로 정리한다.",
+  "format": "act",
+  "priority": 2,
+  "pre": [
+   "KR22-G09-SCI-RXNEQ-L01"
+  ],
+  "file_stem": "고2_과학_화학몰과양적관계_04_화학이바꾼생활",
+  "source": "lessons/G11_고2/SCI_과학/화학몰과양적관계/KR22-G11-SCI-CHEMSOC-L01.json",
   "status": "제작 완료"
  },
  {
@@ -8513,6 +9095,60 @@
   ],
   "file_stem": "고2_과학_생명과학대사와항상성_05_질병과방어작용",
   "source": "lessons/G11_고2/SCI_과학/생명과학대사와항상성/KR22-G11-SCI-IMMUNE-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G11-SCI-BLOODTYPE-L01",
+  "concept_id": "SCI-BLOODTYPE",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G11-SCI-I03",
+  "folder": "생명과학대사와항상성",
+  "sequence": 6,
+  "units": [
+   "6.4.3",
+   "6.4.4"
+  ],
+  "title": "항원 항체 반응과 혈액형",
+  "objective": "항원 항체 반응의 특이성을 알고 응집 반응 결과로 ABO식·Rh식 혈액형을 판정한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G11-SCI-IMMUNE-L01",
+   "KR22-G09-SCI-HUMANHERED-L01"
+  ],
+  "file_stem": "고2_과학_생명과학대사와항상성_06_항원항체반응과혈액형",
+  "source": "lessons/G11_고2/SCI_과학/생명과학대사와항상성/KR22-G11-SCI-BLOODTYPE-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G11-SCI-METABDIS-L01",
+  "concept_id": "SCI-METABDIS",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G11-SCI-I03",
+  "folder": "생명과학대사와항상성",
+  "sequence": 7,
+  "units": [
+   "6.4.3",
+   "6.4.4"
+  ],
+  "title": "대사성 질환과 생활 습관",
+  "objective": "에너지 섭취와 소비의 불균형으로 생기는 대사성 질환을 설명하고 가상 자료에서 상관과 인과를 구별해 조사 방법과 예방 습관을 제안한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G11-SCI-CELLRESP-L01",
+   "KR22-G11-SCI-HOMEOSTA-L01"
+  ],
+  "file_stem": "고2_과학_생명과학대사와항상성_07_대사성질환과생활습관",
+  "source": "lessons/G11_고2/SCI_과학/생명과학대사와항상성/KR22-G11-SCI-METABDIS-L01.json",
   "status": "제작 완료"
  },
  {
@@ -9036,6 +9672,35 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G11-TEC-SUSTCLOTH-L01",
+  "concept_id": "TEC-SUSTCLOTH",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "TEC",
+  "strand_label": "기술·가정",
+  "grade_item": "KR22-G11-TEC-I02",
+  "folder": "생활과학탐구",
+  "sequence": 3,
+  "units": [
+   "7.2.4",
+   "7.3.4"
+  ],
+  "title": "지속가능한 의생활",
+  "objective": "옷 한 벌의 생애에서 환경·비용 부담이 생기는 곳을 찾고 빠른 패션·수선·중고 거래·대여 같은 의생활의 변화를 기준에 따라 비교해 나의 옷 한 벌 구매·관리·재사용 계획을 세운다.",
+  "format": "act",
+  "priority": 3,
+  "pre": [
+   "KR22-G07-ENV-LIFECYCLE-L01",
+   "KR22-G07-TEC-SMARTUSE-L01",
+   "KR22-G08-TEC-HOMECARE-L01",
+   "KR22-G10-TEC-MONEYPLAN-L01"
+  ],
+  "file_stem": "고2_기술·가정_생활과학탐구_03_지속가능한의생활",
+  "source": "lessons/G11_고2/TEC_기술·가정/생활과학탐구/KR22-G11-TEC-SUSTCLOTH-L01.json",
+  "status": "제작 완료"
+ },
+ {
   "id": "KR22-G11-TEC-ROBOTPROTO-L01",
   "concept_id": "TEC-ROBOTPROTO",
   "grade": "G11",
@@ -9060,6 +9725,34 @@
   ],
   "file_stem": "고2_기술·가정_로봇과공학세계_01_제약조건과로봇시제품",
   "source": "lessons/G11_고2/TEC_기술·가정/로봇과공학세계/KR22-G11-TEC-ROBOTPROTO-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G11-TEC-QUALITY-L01",
+  "concept_id": "TEC-QUALITY",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "TEC",
+  "strand_label": "기술·가정",
+  "grade_item": "KR22-G11-TEC-I03",
+  "folder": "로봇과공학세계",
+  "sequence": 2,
+  "units": [
+   "7.6.2",
+   "7.4.4",
+   "7.6.4"
+  ],
+  "title": "제조 공정과 품질 관리",
+  "objective": "허용 오차 기준으로 직접 만든 부품을 검사해 합격·불합격을 판정하고 기준 밖 부품의 원인을 설계·가공·측정 단계에서 찾아 고친 뒤 다시 만들어 비교한다.",
+  "format": "act",
+  "priority": 3,
+  "pre": [
+   "KR22-G11-TEC-ROBOTPROTO-L01",
+   "KR22-G09-TEC-PROTOTEST-L01"
+  ],
+  "file_stem": "고2_기술·가정_로봇과공학세계_02_제조공정과품질관리",
+  "source": "lessons/G11_고2/TEC_기술·가정/로봇과공학세계/KR22-G11-TEC-QUALITY-L01.json",
   "status": "제작 완료"
  },
  {
@@ -9249,6 +9942,33 @@
   ],
   "file_stem": "고2_음악·미술_음악연주와비평_02_음악비평문과발표",
   "source": "lessons/G11_고2/ART_음악·미술/음악연주와비평/KR22-G11-ART-MUSICREVIEW-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G11-ART-HARMONY-L01",
+  "concept_id": "ART-HARMONY",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "ART",
+  "strand_label": "음악·미술",
+  "grade_item": "KR22-G11-ART-I01",
+  "folder": "음악연주와비평",
+  "sequence": 3,
+  "units": [
+   "9.1.5",
+   "9.1.4"
+  ],
+  "title": "주요 3화음과 가락 짓기",
+  "objective": "다장조 주요 3화음의 구성음을 쓰고 딸림화음에서 으뜸화음으로 갈 때의 종지감을 들어 말하며 C–G–C 반주 위에 4마디 가락을 지어 화음과 맞는 음·긴장과 해결을 설명한다.",
+  "format": "act",
+  "priority": 3,
+  "pre": [
+   "KR22-G10-ART-ARRANGEPLAY-L01",
+   "KR22-G04-ART-NOTES-L01"
+  ],
+  "file_stem": "고2_음악·미술_음악연주와비평_03_주요3화음과가락짓기",
+  "source": "lessons/G11_고2/ART_음악·미술/음악연주와비평/KR22-G11-ART-HARMONY-L01.json",
   "status": "제작 완료"
  },
  {
@@ -9515,6 +10235,60 @@
   ],
   "file_stem": "고2_철학·논리·심리·교육·종교_논리학연역귀납_02_귀납논증의강도",
   "source": "lessons/G11_고2/HUM_철학·논리·심리·교육·종교/논리학연역귀납/KR22-G11-HUM-INDUCT-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G11-HUM-KNOWJUST-L01",
+  "concept_id": "HUM-KNOWJUST",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "HUM",
+  "strand_label": "철학·논리·심리·교육·종교",
+  "grade_item": "KR22-G11-HUM-I01",
+  "folder": "논리학연역귀납",
+  "sequence": 3,
+  "units": [
+   "11.2.3",
+   "11.1.3"
+  ],
+  "title": "지식과 정당화",
+  "objective": "믿음·참·정당화를 구별해 지식의 조건과 우연히 맞은 믿음의 한계를 예로 설명하고 정당화 점검 물음으로 게시물을 믿을 정도를 정한다.",
+  "format": "ppt",
+  "priority": 3,
+  "pre": [
+   "KR22-G11-HUM-INDUCT-L01",
+   "KR22-G10-HUM-COUNTEREX-L01"
+  ],
+  "file_stem": "고2_철학·논리·심리·교육·종교_논리학연역귀납_03_지식과정당화",
+  "source": "lessons/G11_고2/HUM_철학·논리·심리·교육·종교/논리학연역귀납/KR22-G11-HUM-KNOWJUST-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G11-HUM-SELFFREE-L01",
+  "concept_id": "HUM-SELFFREE",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "HUM",
+  "strand_label": "철학·논리·심리·교육·종교",
+  "grade_item": "KR22-G11-HUM-I01",
+  "folder": "논리학연역귀납",
+  "sequence": 4,
+  "units": [
+   "11.2.3",
+   "11.1.3"
+  ],
+  "title": "자아와 자유·책임",
+  "objective": "같은 사람인지를 기억·신체·성격·관계의 연속성 기준으로 검토해 반례를 들고 선택 가능성·강제·앎의 정도에 따라 책임이 달라짐을 사례로 설명한다.",
+  "format": "ppt",
+  "priority": 3,
+  "pre": [
+   "KR22-G11-HUM-DEDUCT-L01",
+   "KR22-G10-HUM-VIEWCOEX-L01"
+  ],
+  "file_stem": "고2_철학·논리·심리·교육·종교_논리학연역귀납_04_자아와자유·책임",
+  "source": "lessons/G11_고2/HUM_철학·논리·심리·교육·종교/논리학연역귀납/KR22-G11-HUM-SELFFREE-L01.json",
   "status": "제작 완료"
  },
  {
@@ -9785,6 +10559,34 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G11-ENV-LCACOMP-L01",
+  "concept_id": "ENV-LCACOMP",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "ENV",
+  "strand_label": "환경·생태",
+  "grade_item": "KR22-G11-ENV-I01",
+  "folder": "생태와환경체계",
+  "sequence": 3,
+  "units": [
+   "13.2.4",
+   "13.2.3"
+  ],
+  "title": "전 과정으로 제품 견주기",
+  "objective": "같은 기능 단위로 일회용·다회용 제품의 누적 부담을 식과 표로 세워 다회용이 유리해지는 최소 사용 횟수를 구하고 가정을 바꾸면 달라지는 결론을 조건부로 쓴다.",
+  "format": "act",
+  "priority": 3,
+  "pre": [
+   "KR22-G07-ENV-LIFECYCLE-L01",
+   "KR22-G08-MAT-INEQAPP-L01",
+   "KR22-G11-ENV-SYSMODEL-L01"
+  ],
+  "file_stem": "고2_환경·생태_생태와환경체계_03_전과정으로제품견주기",
+  "source": "lessons/G11_고2/ENV_환경·생태/생태와환경체계/KR22-G11-ENV-LCACOMP-L01.json",
+  "status": "제작 완료"
+ },
+ {
   "id": "KR22-G11-ENV-ENVJUSTICE-L01",
   "concept_id": "ENV-ENVJUSTICE",
   "grade": "G11",
@@ -9835,6 +10637,34 @@
   ],
   "file_stem": "고2_환경·생태_환경정의와정책_02_기후정책과공정한전환",
   "source": "lessons/G11_고2/ENV_환경·생태/환경정의와정책/KR22-G11-ENV-JUSTTRANS-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G11-ENV-CLIMSCEN-L01",
+  "concept_id": "ENV-CLIMSCEN",
+  "grade": "G11",
+  "grade_label": "고2",
+  "band": "H",
+  "strand": "ENV",
+  "strand_label": "환경·생태",
+  "grade_item": "KR22-G11-ENV-I02",
+  "folder": "환경정의와정책",
+  "sequence": 3,
+  "units": [
+   "13.1.4",
+   "13.4.4"
+  ],
+  "title": "기후 미래 시나리오와 경로 선택",
+  "objective": "가정을 달리한 기후 미래 시나리오 세 개를 표로 만들어 시나리오가 예언이 아닌 가능한 경로임을 설명하고 여러 시나리오에서 두루 통하는 대응 경로를 근거와 지켜볼 지표와 함께 고른다.",
+  "format": "act",
+  "priority": 3,
+  "pre": [
+   "KR22-G11-ENV-JUSTTRANS-L01",
+   "KR22-G11-ENV-SYSMODEL-L01",
+   "KR22-G10-SOC-FUTURE-L01"
+  ],
+  "file_stem": "고2_환경·생태_환경정의와정책_03_기후미래시나리오와경로선택",
+  "source": "lessons/G11_고2/ENV_환경·생태/환경정의와정책/KR22-G11-ENV-CLIMSCEN-L01.json",
   "status": "제작 완료"
  },
  {
@@ -10101,6 +10931,33 @@
   ],
   "file_stem": "고3_국어_문학과언어_04_언어규범탐구",
   "source": "lessons/G12_고3/KOR_국어/문학과언어/KR22-G12-KOR-NORMINQ-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G12-KOR-FILMLIT-L01",
+  "concept_id": "KOR-FILMLIT",
+  "grade": "G12",
+  "grade_label": "고3",
+  "band": "H",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G12-KOR-I02",
+  "folder": "문학과언어",
+  "sequence": 5,
+  "units": [
+   "1.6.4",
+   "1.5.4"
+  ],
+  "title": "문학과 영상의 형상화",
+  "objective": "소설 한 장면을 영상 장면 계획으로 옮기며 서술과 묘사가 화면·소리·편집으로 바뀌는 방식을 비교하고 원작의 의미가 어떻게 살거나 달라지는지 설명한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G12-KOR-LITREWRITE-L01",
+   "KR22-G11-KOR-MEDIALIT-L01"
+  ],
+  "file_stem": "고3_국어_문학과언어_05_문학과영상의형상화",
+  "source": "lessons/G12_고3/KOR_국어/문학과언어/KR22-G12-KOR-FILMLIT-L01.json",
   "status": "제작 완료"
  },
  {
@@ -10716,6 +11573,35 @@
   ],
   "file_stem": "고3_수학_기하심화_03_벡터의내적활용",
   "source": "lessons/G12_고3/MAT_수학/기하심화/KR22-G12-MAT-VECDOT-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G12-MAT-PLANEEQ-L01",
+  "concept_id": "MAT-PLANEEQ",
+  "grade": "G12",
+  "grade_label": "고3",
+  "band": "H",
+  "strand": "MAT",
+  "strand_label": "수학",
+  "grade_item": "KR22-G12-MAT-I02",
+  "folder": "기하심화",
+  "sequence": 4,
+  "units": [
+   "2.4.5",
+   "2.4.6",
+   "2.4.7"
+  ],
+  "title": "법선벡터와 평면의 방정식",
+  "objective": "공간벡터의 내적으로 수직을 판단하고 한 점과 법선벡터로 평면의 방정식을, 중심과 반지름으로 구의 방정식을 벡터로 나타낸다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G12-MAT-VECDOT-L01",
+   "KR22-G11-MAT-POSVEC-L01",
+   "KR22-G11-MAT-SPACECOORD-L01"
+  ],
+  "file_stem": "고3_수학_기하심화_04_법선벡터와평면의방정식",
+  "source": "lessons/G12_고3/MAT_수학/기하심화/KR22-G12-MAT-PLANEEQ-L01.json",
   "status": "제작 완료"
  },
  {
@@ -11723,6 +12609,34 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G12-ETH-CIVDISOB-L01",
+  "concept_id": "ETH-CIVDISOB",
+  "grade": "G12",
+  "grade_label": "고3",
+  "band": "H",
+  "strand": "ETH",
+  "strand_label": "도덕·윤리",
+  "grade_item": "KR22-G12-ETH-I02",
+  "folder": "노동문화의윤리",
+  "sequence": 3,
+  "units": [
+   "5.6.3",
+   "5.6.4",
+   "5.3.3"
+  ],
+  "title": "시민 참여와 시민 불복종",
+  "objective": "개인선과 공동선의 조화가 필요한 까닭을 설명하고 시민 불복종의 조건을 사례에 적용해 그 정당성을 판단한다.",
+  "format": "ppt",
+  "priority": 3,
+  "pre": [
+   "KR22-G10-ETH-LIBCOMM-L01",
+   "KR22-G07-SOC-POLITICS-L01"
+  ],
+  "file_stem": "고3_도덕·윤리_노동문화의윤리_03_시민참여와시민불복종",
+  "source": "lessons/G12_고3/ETH_도덕·윤리/노동문화의윤리/KR22-G12-ETH-CIVDISOB-L01.json",
+  "status": "제작 완료"
+ },
+ {
   "id": "KR22-G12-ETH-FUTUREDUTY-L01",
   "concept_id": "ETH-FUTUREDUTY",
   "grade": "G12",
@@ -11883,6 +12797,34 @@
   ],
   "file_stem": "고3_과학_물리심화_05_광전효과와이중성",
   "source": "lessons/G12_고3/SCI_과학/물리심화/KR22-G12-SCI-PHOTOELEC-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G12-SCI-RELATIV-L01",
+  "concept_id": "SCI-RELATIV",
+  "grade": "G12",
+  "grade_label": "고3",
+  "band": "H",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G12-SCI-I01",
+  "folder": "물리심화",
+  "sequence": 6,
+  "units": [
+   "6.2.3",
+   "6.2.5",
+   "6.2.8"
+  ],
+  "title": "특수 상대성 이론",
+  "objective": "광속 불변 원리와 빛 시계 사고 실험으로 시간 팽창과 길이 수축을 설명하고 관찰자에 따라 달라지는 시간과 길이를 구한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G11-SCI-ACCEL-L01",
+   "KR22-G11-SCI-WAVE-L01"
+  ],
+  "file_stem": "고3_과학_물리심화_06_특수상대성이론",
+  "source": "lessons/G12_고3/SCI_과학/물리심화/KR22-G12-SCI-RELATIV-L01.json",
   "status": "제작 완료"
  },
  {
@@ -12158,6 +13100,34 @@
   ],
   "file_stem": "고3_과학_생명과학심화_05_생명공학의쟁점",
   "source": "lessons/G12_고3/SCI_과학/생명과학심화/KR22-G12-SCI-BIOETHIC-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G12-SCI-PHYLO-L01",
+  "concept_id": "SCI-PHYLO",
+  "grade": "G12",
+  "grade_label": "고3",
+  "band": "H",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G12-SCI-I03",
+  "folder": "생명과학심화",
+  "sequence": 6,
+  "units": [
+   "6.4.6",
+   "6.4.7",
+   "6.4.9"
+  ],
+  "title": "분류군과 계통수",
+  "objective": "동물과 식물 분류군의 특징을 문 수준에서 비교하고 형질 자료로 계통수를 그려 생물의 유연관계를 읽는다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G07-SCI-CLASSIFY-L01",
+   "KR22-G12-SCI-EVOEVID-L01"
+  ],
+  "file_stem": "고3_과학_생명과학심화_06_분류군과계통수",
+  "source": "lessons/G12_고3/SCI_과학/생명과학심화/KR22-G12-SCI-PHYLO-L01.json",
   "status": "제작 완료"
  },
  {

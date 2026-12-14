@@ -25,7 +25,14 @@
     ],
     "standard_code": null,
     "link_status": "부분 확인",
-    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다."
+    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다.",
+    "standards": [
+      {
+        "code": "12미적Ⅱ-03-03",
+        "text": "부분적분법을 이해하고, 이를 활용할 수 있다.",
+        "fit": "핵심"
+      }
+    ]
   },
   "prerequisites": [
     {
@@ -1890,5 +1897,12 @@
     ]
   },
   "break_after": "S06",
-  "split_default": true
+  "split_default": true,
+  "sources": [
+    {
+      "title": "OpenStax 미적분 2권: 3.1 부분적분법(영어)",
+      "url": "https://openstax.org/books/calculus-volume-2/pages/3-1-integration-by-parts",
+      "note": "부분적분 공식 ∫u dv = uv − ∫v du(이 차시의 ∫fg′ dx = fg − ∫f′g dx와 같은 식)의 유도, u와 dv를 고르는 요령, 예제와 연습문제를 영어로 볼 수 있습니다. Rice 대학의 공개 교재입니다."
+    }
+  ]
 }

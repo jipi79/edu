@@ -840,5 +840,12 @@
     "주소는 말로만 연습하고 활동지에 쓰지 않습니다.",
     "응급 처치는 아이에게 맡기지 않습니다. 위급할 때 아이가 할 일은 어른을 부르고 119에 알리는 것입니다."
   ],
-  "break_after": "S06"
+  "break_after": "S06",
+  "sources": [
+    {
+      "title": "질병관리청 국가건강정보포털: 손씻기",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/helthEdcRecsroom/helthEdcRecsroomView.do?phledu_recsroom_sn=1710",
+      "note": "비누와 흐르는 물로 30초 이상 손 씻는 방법과 손을 씻어야 하는 때"
+    }
+  ]
 }

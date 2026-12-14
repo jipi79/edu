@@ -25,7 +25,14 @@
     ],
     "standard_code": null,
     "link_status": "부분 확인",
-    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다."
+    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다.",
+    "standards": [
+      {
+        "code": "10통과1-03-02",
+        "text": "지권의 변화를 판구조론 관점에서 해석하고, 에너지 흐름의 결과로 발생하는 지권의 변화가 지구시스템에 미치는 영향을 추론할 수 있다.",
+        "fit": "핵심"
+      }
+    ]
   },
   "prerequisites": [
     {
@@ -3359,5 +3366,12 @@
     "활동은 책상 위에서 천천히 합니다. 공책 모서리에 손이 베이지 않게 조심합니다."
   ],
   "break_after": "S10",
-  "split_default": true
+  "split_default": true,
+  "sources": [
+    {
+      "title": "NOAA 해양 탐사: 판 경계의 지형(영문)",
+      "url": "https://oceanexplorer.noaa.gov/ocean-fact/tectonic-features/",
+      "note": "발산형·수렴형·보존형 경계에서 생기는 해저 지형을 설명합니다(영어)."
+    }
+  ]
 }

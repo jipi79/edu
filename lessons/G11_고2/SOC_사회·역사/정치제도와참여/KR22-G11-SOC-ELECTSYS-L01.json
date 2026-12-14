@@ -1261,5 +1261,12 @@
     ]
   },
   "break_after": "S08",
-  "split_default": true
+  "split_default": true,
+  "sources": [
+    {
+      "title": "국가법령정보센터 대한민국헌법",
+      "url": "https://www.law.go.kr/법령/대한민국헌법",
+      "note": "제41조(국회의원 선거와 선거구·비례 대표제를 법률로 정함)의 원문을 확인할 수 있습니다. 선거구·의석 수 같은 세부는 공직선거법에서 확인합니다."
+    }
+  ]
 }

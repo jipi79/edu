@@ -2773,5 +2773,12 @@
       "오해: 왕 마음대로(M1) □  창제·반포 바꿈(M2) □  발명품 이름만(M3) □"
     ]
   },
-  "break_after": "S07"
+  "break_after": "S07",
+  "sources": [
+    {
+      "title": "우리역사넷: 훈민정음",
+      "url": "https://contents.history.go.kr/front/km/view.do?levelId=km_037_0070_0020_0010",
+      "note": "훈민정음의 창제(1443년)와 반포(1446년), 창제의 뜻을 국사편찬위원회 해설로 확인할 수 있습니다."
+    }
+  ]
 }

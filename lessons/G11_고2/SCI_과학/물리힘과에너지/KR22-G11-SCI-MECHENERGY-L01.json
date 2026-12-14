@@ -25,7 +25,19 @@
     ],
     "standard_code": null,
     "link_status": "부분 확인",
-    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다."
+    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다.",
+    "standards": [
+      {
+        "code": "12물리01-04",
+        "text": "일과 운동 에너지의 관계를 이해하고, 위치 에너지와 역학적 에너지 보존 법칙을 설명할 수 있다.",
+        "fit": "핵심"
+      },
+      {
+        "code": "12물리01-05",
+        "text": "역학적 에너지가 열의 형태로 전환될 때 에너지 총량이 변하지 않음을 설명할 수 있다.",
+        "fit": "일부"
+      }
+    ]
   },
   "prerequisites": [
     {
@@ -4044,5 +4056,12 @@
     "연필은 부모님이 수평으로 잡아 줍니다."
   ],
   "break_after": "S09",
-  "split_default": true
+  "split_default": true,
+  "sources": [
+    {
+      "title": "OpenStax 물리학: 역학적 에너지와 에너지 보존(영어)",
+      "url": "https://openstax.org/books/physics/pages/9-2-mechanical-energy-and-conservation-of-energy",
+      "note": "라이스 대학교의 무료 교과서로, 위치 에너지·운동 에너지와 역학적 에너지 보존을 예제와 함께 설명합니다."
+    }
+  ]
 }

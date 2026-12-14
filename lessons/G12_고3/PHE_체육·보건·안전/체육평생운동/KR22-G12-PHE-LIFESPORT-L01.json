@@ -25,7 +25,14 @@
     ],
     "standard_code": null,
     "link_status": "부분 확인",
-    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다."
+    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다.",
+    "standards": [
+      {
+        "code": "12체육1-01-02",
+        "text": "생애주기별 건강 관리 방법에 따라 건강을 체계적으로 관리하여 자아 존중감을 높인다.",
+        "fit": "일부"
+      }
+    ]
   },
   "prerequisites": [
     {
@@ -1457,5 +1464,12 @@
     "건강 문제나 최근 부상이 있으면 첫 회 실행은 하지 않고 계획만 세우며, 운동 계획은 의사와 상의합니다."
   ],
   "break_after": "S07",
-  "split_default": true
+  "split_default": true,
+  "sources": [
+    {
+      "title": "세계보건기구(WHO) 유럽 지역 사무소: 신체 활동 안내",
+      "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+      "note": "연령대별 권장 신체 활동량(성인 중강도 유산소 주 150분 이상, 근력 운동 주 2일 이상)"
+    }
+  ]
 }

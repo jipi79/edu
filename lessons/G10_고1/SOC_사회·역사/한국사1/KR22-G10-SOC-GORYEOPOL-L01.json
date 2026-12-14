@@ -24,7 +24,19 @@
     ],
     "standard_code": null,
     "link_status": "부분 확인",
-    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다."
+    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다.",
+    "standards": [
+      {
+        "code": "10한사1-01-02",
+        "text": "고려의 통치 체제와 지배 세력의 변화를 이해한다.",
+        "fit": "핵심"
+      },
+      {
+        "code": "10한사1-02-01",
+        "text": "근대 이전 국제 관계와 대외 교류의 시대적 특징을 비교한다.",
+        "fit": "일부"
+      }
+    ]
   },
   "prerequisites": [
     {
@@ -929,5 +941,17 @@
     ]
   },
   "break_after": "S07",
-  "split_default": true
+  "split_default": true,
+  "sources": [
+    {
+      "title": "국사편찬위원회 우리역사넷: 고려의 정치 체제",
+      "url": "https://contents.history.go.kr/front/ta/view.do?levelId=ta_h61_0050_0020_0010",
+      "note": "광종·성종 때 국가 체제를 정비한 과정"
+    },
+    {
+      "title": "국사편찬위원회 우리역사넷: 강동 6주",
+      "url": "https://contents.history.go.kr/front/tg/view.do?levelId=tg_002_1060",
+      "note": "993년 거란과의 협상으로 강동 6주를 얻은 일과 그 뒤의 충돌"
+    }
+  ]
 }

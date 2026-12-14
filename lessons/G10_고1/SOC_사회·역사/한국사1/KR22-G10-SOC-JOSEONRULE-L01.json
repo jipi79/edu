@@ -24,7 +24,14 @@
     ],
     "standard_code": null,
     "link_status": "부분 확인",
-    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다."
+    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다.",
+    "standards": [
+      {
+        "code": "10한사1-01-03",
+        "text": "조선의 성립과 정치 운영의 변화를 파악한다.",
+        "fit": "일부"
+      }
+    ]
   },
   "prerequisites": [
     {
@@ -1195,5 +1202,12 @@
     ]
   },
   "break_after": "S08",
-  "split_default": true
+  "split_default": true,
+  "sources": [
+    {
+      "title": "국사편찬위원회 신편 한국사: 조선의 통치 기구",
+      "url": "https://contents.history.go.kr/front/nh/view.do?levelId=nh_023_0020_0020_0020",
+      "note": "의정부·6조의 기능과 시기에 따라 달라진 운영 방식"
+    }
+  ]
 }

@@ -784,5 +784,12 @@
       "S11 혼자 해 보기: ① 여섯 곳 □  ② 마음과 까닭 □  ③ 할 일 세 가지와 어른 두 명 □"
     ]
   },
-  "break_after": "S07"
+  "break_after": "S07",
+  "sources": [
+    {
+      "title": "질병관리청 국가건강정보포털: 손씻기",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6545",
+      "note": "비누와 흐르는 물로 손 전체를 문지르는 올바른 손 씻기 방법과 손을 씻어야 할 때"
+    }
+  ]
 }

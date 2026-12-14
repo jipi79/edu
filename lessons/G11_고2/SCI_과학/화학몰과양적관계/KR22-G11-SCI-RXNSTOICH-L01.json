@@ -24,7 +24,14 @@
     ],
     "standard_code": null,
     "link_status": "부분 확인",
-    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다."
+    "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다.",
+    "standards": [
+      {
+        "code": "12화학01-03",
+        "text": "여러 가지 반응을 화학 반응식으로 나타내고, 화학 반응에서 물질의 양적 관계를 설명할 수 있다.",
+        "fit": "핵심"
+      }
+    ]
   },
   "prerequisites": [
     {
@@ -2149,5 +2156,12 @@
     "거품이 넘치지 않게 큰 그릇에 베이킹 소다를 조금씩 넣습니다. 끝난 용액은 물과 함께 싱크대에 버리고 손을 씻습니다."
   ],
   "break_after": "S07",
-  "split_default": true
+  "split_default": true,
+  "sources": [
+    {
+      "title": "OpenStax 화학 2판: 반응의 양적 관계(영문)",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry",
+      "note": "반응식의 계수비로 반응물·생성물의 몰수와 질량을 구하는 예제를 볼 수 있습니다(영어)."
+    }
+  ]
 }

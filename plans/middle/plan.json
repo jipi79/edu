@@ -240,6 +240,34 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G07-KOR-EXPWRITE-L01",
+  "concept_id": "KOR-EXPWRITE",
+  "grade": "G07",
+  "grade_label": "중1",
+  "band": "M",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G07-KOR-I02",
+  "folder": "말하기와쓰기",
+  "sequence": 4,
+  "units": [
+   "1.2.3",
+   "1.4.2"
+  ],
+  "title": "경험을 담은 글 쓰기",
+  "objective": "겪은 일 하나를 장면이 보이게 쓰고 그 일로 달라진 생각과 마음을 진솔하게 이어 쓴 뒤 독자의 반응을 듣고 고쳐 쓴다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G07-KOR-REWRITE-L01",
+   "KR22-G07-KOR-PLANWRITE-L01",
+   "KR22-G07-KOR-GENRE-L01"
+  ],
+  "file_stem": "중1_국어_말하기와쓰기_04_경험을담은글쓰기",
+  "source": "lessons/G07_중1/KOR_국어/말하기와쓰기/KR22-G07-KOR-EXPWRITE-L01.json",
+  "status": "제작 완료"
+ },
+ {
   "id": "KR22-G07-KOR-POS-L01",
   "concept_id": "KOR-POS",
   "grade": "G07",
@@ -1750,6 +1778,87 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G07-SOC-EUROPE-L01",
+  "concept_id": "SOC-EUROPE",
+  "grade": "G07",
+  "grade_label": "중1",
+  "band": "M",
+  "strand": "SOC",
+  "strand_label": "사회·역사",
+  "grade_item": "KR22-G07-SOC-I01",
+  "folder": "지역과공간",
+  "sequence": 7,
+  "units": [
+   "4.2.2",
+   "4.2.3"
+  ],
+  "title": "유럽의 통합과 분리",
+  "objective": "유럽과 유럽연합의 범위를 지도에서 구별하고 국경을 넘는 협력의 이익과 과제가 지역과 주민에 따라 다르게 나타남을 사례로 설명한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G07-SOC-LATLONG-L01",
+   "KR22-G07-SOC-CLIMZONE-L01"
+  ],
+  "file_stem": "중1_사회·역사_지역과공간_07_유럽의통합과분리",
+  "source": "lessons/G07_중1/SOC_사회·역사/지역과공간/KR22-G07-SOC-EUROPE-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G07-SOC-AMERICA-L01",
+  "concept_id": "SOC-AMERICA",
+  "grade": "G07",
+  "grade_label": "중1",
+  "band": "M",
+  "strand": "SOC",
+  "strand_label": "사회·역사",
+  "grade_item": "KR22-G07-SOC-I01",
+  "folder": "지역과공간",
+  "sequence": 8,
+  "units": [
+   "4.2.2",
+   "4.2.3"
+  ],
+  "title": "아메리카의 인구와 문화",
+  "objective": "이주의 역사로 아메리카 인구가 여러 집단으로 이루어진 과정을 설명하고 음식·음악·축제 사례로 문화 혼종성을 설명한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G07-SOC-CULTURE-L01",
+   "KR22-G07-SOC-CLIMLIFE-L01"
+  ],
+  "file_stem": "중1_사회·역사_지역과공간_08_아메리카의인구와문화",
+  "source": "lessons/G07_중1/SOC_사회·역사/지역과공간/KR22-G07-SOC-AMERICA-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G07-SOC-PACIFIC-L01",
+  "concept_id": "SOC-PACIFIC",
+  "grade": "G07",
+  "grade_label": "중1",
+  "band": "M",
+  "strand": "SOC",
+  "strand_label": "사회·역사",
+  "grade_item": "KR22-G07-SOC-I01",
+  "folder": "지역과공간",
+  "sequence": 9,
+  "units": [
+   "4.2.2",
+   "4.2.3"
+  ],
+  "title": "태평양 섬과 극지의 환경",
+  "objective": "태평양 섬 지역이 겪는 환경 문제와 극지방의 지리적 중요성을 자료로 설명하고 극지 개발을 둘러싼 여러 입장의 근거를 비교한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G07-SOC-CLIMZONE-L01",
+   "KR22-G07-SOC-RESOURCE-L01"
+  ],
+  "file_stem": "중1_사회·역사_지역과공간_09_태평양섬과극지의환경",
+  "source": "lessons/G07_중1/SOC_사회·역사/지역과공간/KR22-G07-SOC-PACIFIC-L01.json",
+  "status": "제작 완료"
+ },
+ {
   "id": "KR22-G07-SOC-SOCIALIZE-L01",
   "concept_id": "SOC-SOCIALIZE",
   "grade": "G07",
@@ -2565,6 +2674,33 @@
   ],
   "file_stem": "중1_과학_힘과기체_05_기체의온도와부피",
   "source": "lessons/G07_중1/SCI_과학/힘과기체/KR22-G07-SCI-GASTEMP-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G07-SCI-FORCEBAL-L01",
+  "concept_id": "SCI-FORCEBAL",
+  "grade": "G07",
+  "grade_label": "중1",
+  "band": "M",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G07-SCI-I03",
+  "folder": "힘과기체",
+  "sequence": 6,
+  "units": [
+   "6.2.3",
+   "6.3.3"
+  ],
+  "title": "합력과 힘의 평형",
+  "objective": "한 직선 위에서 작용하는 두 힘의 합력을 화살표로 구하고 정지한 물체에 작용하는 힘이 평형을 이루는 조건을 설명한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G07-SCI-FORCE-L01",
+   "KR22-G07-SCI-ELASFRIC-L01"
+  ],
+  "file_stem": "중1_과학_힘과기체_06_합력과힘의평형",
+  "source": "lessons/G07_중1/SCI_과학/힘과기체/KR22-G07-SCI-FORCEBAL-L01.json",
   "status": "제작 완료"
  },
  {
@@ -3473,6 +3609,32 @@
   ],
   "file_stem": "중2_국어_추론과비판_05_인과와설명방법고르기",
   "source": "lessons/G08_중2/KOR_국어/추론과비판/KR22-G08-KOR-CAUSAL-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G08-KOR-INFERREAD-L01",
+  "concept_id": "KOR-INFERREAD",
+  "grade": "G08",
+  "grade_label": "중2",
+  "band": "M",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G08-KOR-I01",
+  "folder": "추론과비판",
+  "sequence": 6,
+  "units": [
+   "1.3.2"
+  ],
+  "title": "단서로 숨은 의미 추론하기",
+  "objective": "글의 단서와 배경지식을 이어 드러나지 않은 의도나 관점을 추론하고 글에 쓰인 사실과 근거 없는 짐작을 구별한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G05-KOR-INFER-L01",
+   "KR22-G08-KOR-VIEWCOMP-L01"
+  ],
+  "file_stem": "중2_국어_추론과비판_06_단서로숨은의미추론하기",
+  "source": "lessons/G08_중2/KOR_국어/추론과비판/KR22-G08-KOR-INFERREAD-L01.json",
   "status": "제작 완료"
  },
  {
@@ -5119,6 +5281,108 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G08-SOC-GREEKROME-L01",
+  "concept_id": "SOC-GREEKROME",
+  "grade": "G08",
+  "grade_label": "중2",
+  "band": "M",
+  "strand": "SOC",
+  "strand_label": "사회·역사",
+  "grade_item": "KR22-G08-SOC-I01",
+  "folder": "세계사",
+  "sequence": 10,
+  "units": [
+   "4.1.5"
+  ],
+  "title": "서아시아와 지중해 세계",
+  "objective": "페르시아·그리스 폴리스·로마의 정치 체제를 비교표로 정리하고 그리스·로마 문화와 크리스트교가 지중해 세계에 퍼진 과정을 설명한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G08-SOC-CIVILIZE-L01"
+  ],
+  "file_stem": "중2_사회·역사_세계사_10_서아시아와지중해세계",
+  "source": "lessons/G08_중2/SOC_사회·역사/세계사/KR22-G08-SOC-GREEKROME-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G08-SOC-QINHAN-L01",
+  "concept_id": "SOC-QINHAN",
+  "grade": "G08",
+  "grade_label": "중2",
+  "band": "M",
+  "strand": "SOC",
+  "strand_label": "사회·역사",
+  "grade_item": "KR22-G08-SOC-I01",
+  "folder": "세계사",
+  "sequence": 11,
+  "units": [
+   "4.1.5"
+  ],
+  "title": "진·한 제국과 불교의 성립",
+  "objective": "진·한의 통일 정책과 유교 통치 이념, 인도에서 불교가 성립해 퍼진 과정을 연표와 지도로 정리한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G08-SOC-CIVILIZE-L01"
+  ],
+  "file_stem": "중2_사회·역사_세계사_11_진·한제국과불교의성립",
+  "source": "lessons/G08_중2/SOC_사회·역사/세계사/KR22-G08-SOC-QINHAN-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G08-SOC-SUITANG-L01",
+  "concept_id": "SOC-SUITANG",
+  "grade": "G08",
+  "grade_label": "중2",
+  "band": "M",
+  "strand": "SOC",
+  "strand_label": "사회·역사",
+  "grade_item": "KR22-G08-SOC-I01",
+  "folder": "세계사",
+  "sequence": 12,
+  "units": [
+   "4.1.5"
+  ],
+  "title": "수·당과 동아시아 문화권",
+  "objective": "수·당 시기 조공·책봉 관계와 율령 체제를 알고 한자·유교·불교·율령이 동아시아 문화권의 공통 요소가 된 과정을 신라·발해·일본의 예로 설명한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G08-SOC-QINHAN-L01",
+   "KR22-G08-SOC-SILKROAD-L01"
+  ],
+  "file_stem": "중2_사회·역사_세계사_12_수·당과동아시아문화권",
+  "source": "lessons/G08_중2/SOC_사회·역사/세계사/KR22-G08-SOC-SUITANG-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G08-SOC-MONGOL-L01",
+  "concept_id": "SOC-MONGOL",
+  "grade": "G08",
+  "grade_label": "중2",
+  "band": "M",
+  "strand": "SOC",
+  "strand_label": "사회·역사",
+  "grade_item": "KR22-G08-SOC-I01",
+  "folder": "세계사",
+  "sequence": 13,
+  "units": [
+   "4.1.5"
+  ],
+  "title": "송·몽골 제국과 교역",
+  "objective": "송의 경제 발달과 몽골 제국의 교통망으로 유라시아·인도양 교역권이 커진 과정을 지도와 교역품 자료로 설명한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G08-SOC-SUITANG-L01",
+   "KR22-G08-SOC-SILKROAD-L01"
+  ],
+  "file_stem": "중2_사회·역사_세계사_13_송·몽골제국과교역",
+  "source": "lessons/G08_중2/SOC_사회·역사/세계사/KR22-G08-SOC-MONGOL-L01.json",
+  "status": "제작 완료"
+ },
+ {
   "id": "KR22-G08-SOC-POPULATION-L01",
   "concept_id": "SOC-POPULATION",
   "grade": "G08",
@@ -6013,6 +6277,33 @@
   ],
   "file_stem": "중2_과학_전기와자기_03_전류의자기작용",
   "source": "lessons/G08_중2/SCI_과학/전기와자기/KR22-G08-SCI-MAGNET-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G08-SCI-STATIC-L01",
+  "concept_id": "SCI-STATIC",
+  "grade": "G08",
+  "grade_label": "중2",
+  "band": "M",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G08-SCI-I04",
+  "folder": "전기와자기",
+  "sequence": 4,
+  "units": [
+   "6.2.5",
+   "6.2.6"
+  ],
+  "title": "마찰 전기와 정전기 유도",
+  "objective": "마찰할 때 전자가 이동해 물체가 대전되는 과정과 정전기 유도를 원자 모형과 전기력으로 설명한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G08-SCI-ATOM-L01",
+   "KR22-G08-SCI-ION-L01"
+  ],
+  "file_stem": "중2_과학_전기와자기_04_마찰전기와정전기유도",
+  "source": "lessons/G08_중2/SCI_과학/전기와자기/KR22-G08-SCI-STATIC-L01.json",
   "status": "제작 완료"
  },
  {
@@ -7103,6 +7394,62 @@
   ],
   "file_stem": "중3_국어_문장문학매체_07_매체의의미해석",
   "source": "lessons/G09_중3/KOR_국어/문장문학매체/KR22-G09-KOR-MEDIAMEAN-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G09-KOR-POEMSPEAKER-L01",
+  "concept_id": "KOR-POEMSPEAKER",
+  "grade": "G09",
+  "grade_label": "중3",
+  "band": "M",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G09-KOR-I03",
+  "folder": "문장문학매체",
+  "sequence": 8,
+  "units": [
+   "1.5.3",
+   "1.6.2",
+   "1.7.2"
+  ],
+  "title": "시의 화자와 정서·태도",
+  "objective": "시의 화자를 시인과 구별해 찾고 시어와 표현을 근거로 화자의 상황과 정서·태도를 해석한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G08-KOR-POEMEXP-L01",
+   "KR22-G07-KOR-SYMBOL-L01"
+  ],
+  "file_stem": "중3_국어_문장문학매체_08_시의화자와정서·태도",
+  "source": "lessons/G09_중3/KOR_국어/문장문학매체/KR22-G09-KOR-POEMSPEAKER-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G09-KOR-CONFLICT-L01",
+  "concept_id": "KOR-CONFLICT",
+  "grade": "G09",
+  "grade_label": "중3",
+  "band": "M",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G09-KOR-I03",
+  "folder": "문장문학매체",
+  "sequence": 9,
+  "units": [
+   "1.5.3",
+   "1.6.2",
+   "1.7.2"
+  ],
+  "title": "소설의 갈등과 해결",
+  "objective": "소설의 내적·외적 갈등을 찾아 갈등이 생기고 깊어지고 풀리는 과정을 정리하고 해결 방식이 주는 의미를 설명한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G08-KOR-NOVELEXP-L01",
+   "KR22-G05-KOR-STORYELEM-L01"
+  ],
+  "file_stem": "중3_국어_문장문학매체_09_소설의갈등과해결",
+  "source": "lessons/G09_중3/KOR_국어/문장문학매체/KR22-G09-KOR-CONFLICT-L01.json",
   "status": "제작 완료"
  },
  {
@@ -8999,6 +9346,34 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G09-SCI-GASRXN-L01",
+  "concept_id": "SCI-GASRXN",
+  "grade": "G09",
+  "grade_label": "중3",
+  "band": "M",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G09-SCI-I01",
+  "folder": "우주와화학",
+  "sequence": 7,
+  "units": [
+   "6.5.6",
+   "6.5.7",
+   "6.3.3"
+  ],
+  "title": "기체 반응 법칙",
+  "objective": "기체끼리 반응할 때 부피 사이에 간단한 정수비가 성립함을 자료로 확인하고 부피비가 화학 반응식의 계수비와 같음을 입자 모형으로 설명한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G09-SCI-CONSTRATIO-L01",
+   "KR22-G09-SCI-RXNEQ-L01"
+  ],
+  "file_stem": "중3_과학_우주와화학_07_기체반응법칙",
+  "source": "lessons/G09_중3/SCI_과학/우주와화학/KR22-G09-SCI-GASRXN-L01.json",
+  "status": "제작 완료"
+ },
+ {
   "id": "KR22-G09-SCI-HUMIDITY-L01",
   "concept_id": "SCI-HUMIDITY",
   "grade": "G09",
@@ -9104,6 +9479,60 @@
   ],
   "file_stem": "중3_과학_날씨와기후_04_기후변화와해양",
   "source": "lessons/G09_중3/SCI_과학/날씨와기후/KR22-G09-SCI-CLIMCHG-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G09-SCI-ATMOS-L01",
+  "concept_id": "SCI-ATMOS",
+  "grade": "G09",
+  "grade_label": "중3",
+  "band": "M",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G09-SCI-I02",
+  "folder": "날씨와기후",
+  "sequence": 5,
+  "units": [
+   "6.5.4",
+   "6.5.5"
+  ],
+  "title": "대기권의 층상 구조",
+  "objective": "높이에 따른 기온 변화 그래프로 대기권을 대류권·성층권·중간권·열권으로 나누고 각 층의 특징을 설명한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G07-SCI-HEATFLOW-L01",
+   "KR22-G05-SCI-WEATHER-L01"
+  ],
+  "file_stem": "중3_과학_날씨와기후_05_대기권의층상구조",
+  "source": "lessons/G09_중3/SCI_과학/날씨와기후/KR22-G09-SCI-ATMOS-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G09-SCI-GLOBCIRC-L01",
+  "concept_id": "SCI-GLOBCIRC",
+  "grade": "G09",
+  "grade_label": "중3",
+  "band": "M",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G09-SCI-I02",
+  "folder": "날씨와기후",
+  "sequence": 6,
+  "units": [
+   "6.5.4",
+   "6.5.5"
+  ],
+  "title": "대기 대순환과 표층 해류",
+  "objective": "위도에 따른 에너지 차이로 생기는 대기 대순환과 표층 해류의 관계를 지도로 설명하고 해류가 기후에 주는 영향을 말한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G09-SCI-ATMOS-L01",
+   "KR22-G09-SCI-PRESSWIND-L01"
+  ],
+  "file_stem": "중3_과학_날씨와기후_06_대기대순환과표층해류",
+  "source": "lessons/G09_중3/SCI_과학/날씨와기후/KR22-G09-SCI-GLOBCIRC-L01.json",
   "status": "제작 완료"
  },
  {

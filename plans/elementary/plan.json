@@ -1727,6 +1727,33 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G02-KOR-INTRO-L01",
+  "concept_id": "KOR-INTRO",
+  "grade": "G02",
+  "grade_label": "초2",
+  "band": "E12",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G02-KOR-I02",
+  "folder": "이야기와쓰기",
+  "sequence": 4,
+  "units": [
+   "1.4.1",
+   "1.6.1"
+  ],
+  "title": "소개하는 글 쓰기",
+  "objective": "주변 물건의 생김새와 쓰임을 살펴 무엇인지 알 수 있게 소개하는 글을 세 문장으로 쓴다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G02-KOR-WRITE-L01",
+   "KR22-G01-KOR-SENTENCE-L01"
+  ],
+  "file_stem": "초2_국어_이야기와쓰기_04_소개하는글쓰기",
+  "source": "lessons/G02_초2/KOR_국어/이야기와쓰기/KR22-G02-KOR-INTRO-L01.json",
+  "status": "제작 완료"
+ },
+ {
   "id": "KR22-G02-KOR-ASK-L01",
   "concept_id": "KOR-ASK",
   "grade": "G02",
@@ -1800,6 +1827,33 @@
   ],
   "file_stem": "초2_국어_대화와매체_03_바르고고운말",
   "source": "lessons/G02_초2/KOR_국어/대화와매체/KR22-G02-KOR-POLITE-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G02-KOR-REASON-L01",
+  "concept_id": "KOR-REASON",
+  "grade": "G02",
+  "grade_label": "초2",
+  "band": "E12",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G02-KOR-I03",
+  "folder": "대화와매체",
+  "sequence": 4,
+  "units": [
+   "1.2.1",
+   "1.7.1"
+  ],
+  "title": "까닭을 붙여 말하기",
+  "objective": "내 생각에 까닭을 붙여 바른 자세로 말하고 상대의 다른 생각을 끝까지 듣고 되말한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G02-KOR-ASK-L01",
+   "KR22-G01-KOR-LISTEN-L01"
+  ],
+  "file_stem": "초2_국어_대화와매체_04_까닭을붙여말하기",
+  "source": "lessons/G02_초2/KOR_국어/대화와매체/KR22-G02-KOR-REASON-L01.json",
   "status": "제작 완료"
  },
  {
@@ -2089,6 +2143,34 @@
   ],
   "file_stem": "초2_수학_수와계산_11_1과0의곱,곱셈표",
   "source": "lessons/G02_초2/MAT_수학/수와계산/KR22-G02-MAT-TIMES10-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G02-MAT-ADDSUB3-L01",
+  "concept_id": "MAT-ADDSUB3",
+  "grade": "G02",
+  "grade_label": "초2",
+  "band": "E12",
+  "strand": "MAT",
+  "strand_label": "수학",
+  "grade_item": "KR22-G02-MAT-I01",
+  "folder": "수와계산",
+  "sequence": 12,
+  "units": [
+   "2.1.1",
+   "2.2.1"
+  ],
+  "title": "세 수의 덧셈과 뺄셈",
+  "objective": "두 자리 수의 범위에서 세 수의 덧셈과 뺄셈을 앞에서부터 차례로 계산하고 두 단계 이야기를 세 수의 식으로 나타낸다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G02-MAT-ADD2D-L01",
+   "KR22-G02-MAT-SUB2D-L01",
+   "KR22-G01-MAT-ADD3-L01"
+  ],
+  "file_stem": "초2_수학_수와계산_12_세수의덧셈과뺄셈",
+  "source": "lessons/G02_초2/MAT_수학/수와계산/KR22-G02-MAT-ADDSUB3-L01.json",
   "status": "제작 완료"
  },
  {
@@ -4421,6 +4503,32 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G03-SCI-PLANTSORT-L01",
+  "concept_id": "SCI-PLANTSORT",
+  "grade": "G03",
+  "grade_label": "초3",
+  "band": "E34",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G03-SCI-I02",
+  "folder": "생물",
+  "sequence": 4,
+  "units": [
+   "6.4.1"
+  ],
+  "title": "식물을 관찰해 분류하기",
+  "objective": "잎의 모양·가장자리·잎맥을 관찰해 기록하고 누가 해도 같은 결과가 나오는 기준으로 식물을 두 무리로 분류한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G03-SCI-ANIMAL-L01",
+   "KR22-G03-SCI-RECORD-L01"
+  ],
+  "file_stem": "초3_과학_생물_04_식물을관찰해분류하기",
+  "source": "lessons/G03_초3/SCI_과학/생물/KR22-G03-SCI-PLANTSORT-L01.json",
+  "status": "제작 완료"
+ },
+ {
   "id": "KR22-G03-SCI-MATERIAL-L01",
   "concept_id": "SCI-MATERIAL",
   "grade": "G03",
@@ -5850,6 +5958,32 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G04-ENG-CANYOU-L01",
+  "concept_id": "ENG-CANYOU",
+  "grade": "G04",
+  "grade_label": "초4",
+  "band": "E34",
+  "strand": "ENG",
+  "strand_label": "영어",
+  "grade_item": "KR22-G04-ENG-I02",
+  "folder": "이해와상호작용",
+  "sequence": 4,
+  "units": [
+   "3.4.1",
+   "3.2.1"
+  ],
+  "title": "할 수 있는 일 묻고 답하기",
+  "objective": "Can you ~? Yes, I can. / No, I can't. 로 할 수 있는 일을 묻고 답한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G04-ENG-ILIKE-L01"
+  ],
+  "file_stem": "초4_영어_이해와상호작용_04_할수있는일묻고답하기",
+  "source": "lessons/G04_초4/ENG_영어/이해와상호작용/KR22-G04-ENG-CANYOU-L01.json",
+  "status": "제작 완료"
+ },
+ {
   "id": "KR22-G04-ENG-DESCRIBE-L01",
   "concept_id": "ENG-DESCRIBE",
   "grade": "G04",
@@ -6338,6 +6472,59 @@
   ],
   "file_stem": "초4_과학_생물과기체_02_기체의성질",
   "source": "lessons/G04_초4/SCI_과학/생물과기체/KR22-G04-SCI-AIR-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G04-SCI-AIRVOL-L01",
+  "concept_id": "SCI-AIRVOL",
+  "grade": "G04",
+  "grade_label": "초4",
+  "band": "E34",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G04-SCI-I03",
+  "folder": "생물과기체",
+  "sequence": 3,
+  "units": [
+   "6.4.8",
+   "6.3.1"
+  ],
+  "title": "공기의 부피 변화",
+  "objective": "공기를 누르거나 데우고 식힐 때 부피가 달라지는 것을 주사기·풍선 실험으로 관찰하고 생활 속 예를 찾는다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G04-SCI-AIR-L01"
+  ],
+  "file_stem": "초4_과학_생물과기체_03_공기의부피변화",
+  "source": "lessons/G04_초4/SCI_과학/생물과기체/KR22-G04-SCI-AIRVOL-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G04-SCI-MICROBE-L01",
+  "concept_id": "SCI-MICROBE",
+  "grade": "G04",
+  "grade_label": "초4",
+  "band": "E34",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G04-SCI-I03",
+  "folder": "생물과기체",
+  "sequence": 4,
+  "units": [
+   "6.4.8",
+   "6.3.1"
+  ],
+  "title": "균류·원생생물·세균과 생활",
+  "objective": "균류·원생생물·세균의 특징을 사진 자료로 비교하고 우리 생활에 주는 이로운 영향과 해로운 영향을 표로 정리해 발표한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G04-SCI-FOODCHAIN-L01",
+   "KR22-G03-SCI-GERMS-L01"
+  ],
+  "file_stem": "초4_과학_생물과기체_04_균류·원생생물·세균과생활",
+  "source": "lessons/G04_초4/SCI_과학/생물과기체/KR22-G04-SCI-MICROBE-L01.json",
   "status": "제작 완료"
  },
  {
@@ -7111,6 +7298,33 @@
   ],
   "file_stem": "초5_국어_문학문법매체_03_문장표현점검",
   "source": "lessons/G05_초5/KOR_국어/문학문법매체/KR22-G05-KOR-AGREEMENT-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G05-KOR-CHARCHANGE-L01",
+  "concept_id": "KOR-CHARCHANGE",
+  "grade": "G05",
+  "grade_label": "초5",
+  "band": "E56",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G05-KOR-I03",
+  "folder": "문학문법매체",
+  "sequence": 4,
+  "units": [
+   "1.6.1",
+   "1.5.1",
+   "1.7.1"
+  ],
+  "title": "인물의 변화와 감상 나누기",
+  "objective": "인물의 처음과 끝의 말·행동을 견주어 변화와 그 계기가 된 사건을 말하고 인상 깊은 장면을 근거를 들어 나눈다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G05-KOR-STORYELEM-L01"
+  ],
+  "file_stem": "초5_국어_문학문법매체_04_인물의변화와감상나누기",
+  "source": "lessons/G05_초5/KOR_국어/문학문법매체/KR22-G05-KOR-CHARCHANGE-L01.json",
   "status": "제작 완료"
  },
  {
@@ -9335,6 +9549,33 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G06-KOR-POEMWRITE-L01",
+  "concept_id": "KOR-POEMWRITE",
+  "grade": "G06",
+  "grade_label": "초6",
+  "band": "E56",
+  "strand": "KOR",
+  "strand_label": "국어",
+  "grade_item": "KR22-G06-KOR-I03",
+  "folder": "문학과매체",
+  "sequence": 4,
+  "units": [
+   "1.6.1",
+   "1.7.1"
+  ],
+  "title": "경험을 시로 쓰기",
+  "objective": "자기 경험의 장면과 느낌을 비유나 되풀이를 넣어 짧은 시로 쓰고 표현을 바꾸어 느낌을 비교한다.",
+  "format": "ppt",
+  "priority": 1,
+  "pre": [
+   "KR22-G06-KOR-INTERPRET-L01",
+   "KR22-G04-KOR-EXPRESS-L01"
+  ],
+  "file_stem": "초6_국어_문학과매체_04_경험을시로쓰기",
+  "source": "lessons/G06_초6/KOR_국어/문학과매체/KR22-G06-KOR-POEMWRITE-L01.json",
+  "status": "제작 완료"
+ },
+ {
   "id": "KR22-G06-MAT-FRACDIV-L01",
   "concept_id": "MAT-FRACDIV",
   "grade": "G06",
@@ -10173,6 +10414,33 @@
   "status": "제작 완료"
  },
  {
+  "id": "KR22-G06-SOC-TRADE-L01",
+  "concept_id": "SOC-TRADE",
+  "grade": "G06",
+  "grade_label": "초6",
+  "band": "E56",
+  "strand": "SOC",
+  "strand_label": "사회·역사",
+  "grade_item": "KR22-G06-SOC-I02",
+  "folder": "민주주의와경제",
+  "sequence": 4,
+  "units": [
+   "4.3.2",
+   "4.5.2"
+  ],
+  "title": "나라 사이의 무역",
+  "objective": "원산지 표시로 수입품과 수출품을 찾고 나라마다 잘 만드는 것이 달라 무역이 생기는 까닭을 설명한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G06-SOC-MARKET-L01",
+   "KR22-G04-SOC-TRADE-L01"
+  ],
+  "file_stem": "초6_사회·역사_민주주의와경제_04_나라사이의무역",
+  "source": "lessons/G06_초6/SOC_사회·역사/민주주의와경제/KR22-G06-SOC-TRADE-L01.json",
+  "status": "제작 완료"
+ },
+ {
   "id": "KR22-G06-SOC-WORLDMAP-L01",
   "concept_id": "SOC-WORLDMAP",
   "grade": "G06",
@@ -10533,6 +10801,31 @@
   ],
   "file_stem": "초6_과학_지구와계절_02_공전과계절",
   "source": "lessons/G06_초6/SCI_과학/지구와계절/KR22-G06-SCI-SEASONS-L01.json",
+  "status": "제작 완료"
+ },
+ {
+  "id": "KR22-G06-SCI-CONSTELL-L01",
+  "concept_id": "SCI-CONSTELL",
+  "grade": "G06",
+  "grade_label": "초6",
+  "band": "E56",
+  "strand": "SCI",
+  "strand_label": "과학",
+  "grade_item": "KR22-G06-SCI-I03",
+  "folder": "지구와계절",
+  "sequence": 3,
+  "units": [
+   "6.5.2"
+  ],
+  "title": "계절에 따라 달라지는 별자리",
+  "objective": "지구의 공전으로 계절마다 저녁 하늘에 보이는 별자리가 달라짐을 모형으로 설명하고 같은 시각의 별자리를 관찰해 기록한다.",
+  "format": "ppt",
+  "priority": 2,
+  "pre": [
+   "KR22-G06-SCI-SEASONS-L01"
+  ],
+  "file_stem": "초6_과학_지구와계절_03_계절에따라달라지는별자리",
+  "source": "lessons/G06_초6/SCI_과학/지구와계절/KR22-G06-SCI-CONSTELL-L01.json",
   "status": "제작 완료"
  },
  {
