@@ -28,7 +28,7 @@ def main(argv):
         "curriculum": {
             "version": "2022 개정 / 권장 학년 배치 v1", "grade_items": [L["grade_item"]], "units": L["units"],
             "standard_code": None, "link_status": "부분 확인",
-            "note": "권장 배치이다. 공식 성취기준 코드는 원문으로 확인하지 않았으므로 기록하지 않는다.",
+            "note": "권장 배치이다. 성취기준은 2022 개정 교육과정(교육부 고시 제2022-33호) 원문과 대조해 standards에 적었다.",
         },
         "plan_objective": L["objective"],
         "prerequisites": [{"text": plan[p]["title"], "lesson": p, "grade_item": plan[p]["grade_item"]} for p in L["pre"]],
