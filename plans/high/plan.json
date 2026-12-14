@@ -4056,7 +4056,7 @@
   ],
   "file_stem": "고1_과학_과학탐구실험_06_얼음오래지키기와열이동",
   "source": "lessons/G10_고1/SCI_과학/과학탐구실험/KR22-G10-SCI-ICEKEEP-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G10-TEC-LIFEPLAN-L01",
@@ -4453,7 +4453,7 @@
   ],
   "file_stem": "고1_음악·미술_미술주제와표현_03_시각전달디자인",
   "source": "lessons/G10_고1/ART_음악·미술/미술주제와표현/KR22-G10-ART-VISCOMM-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G10-ART-ARTROLE-L01",
@@ -9698,7 +9698,7 @@
   ],
   "file_stem": "고2_기술·가정_생활과학탐구_03_지속가능한의생활",
   "source": "lessons/G11_고2/TEC_기술·가정/생활과학탐구/KR22-G11-TEC-SUSTCLOTH-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G11-TEC-ROBOTPROTO-L01",
@@ -9753,7 +9753,7 @@
   ],
   "file_stem": "고2_기술·가정_로봇과공학세계_02_제조공정과품질관리",
   "source": "lessons/G11_고2/TEC_기술·가정/로봇과공학세계/KR22-G11-TEC-QUALITY-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G11-INF-LISTDICT-L01",
@@ -9969,7 +9969,7 @@
   ],
   "file_stem": "고2_음악·미술_음악연주와비평_03_주요3화음과가락짓기",
   "source": "lessons/G11_고2/ART_음악·미술/음악연주와비평/KR22-G11-ART-HARMONY-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G11-ART-ARTPROJECT-L01",
@@ -10262,7 +10262,7 @@
   ],
   "file_stem": "고2_철학·논리·심리·교육·종교_논리학연역귀납_03_지식과정당화",
   "source": "lessons/G11_고2/HUM_철학·논리·심리·교육·종교/논리학연역귀납/KR22-G11-HUM-KNOWJUST-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G11-HUM-SELFFREE-L01",
@@ -10289,7 +10289,7 @@
   ],
   "file_stem": "고2_철학·논리·심리·교육·종교_논리학연역귀납_04_자아와자유·책임",
   "source": "lessons/G11_고2/HUM_철학·논리·심리·교육·종교/논리학연역귀납/KR22-G11-HUM-SELFFREE-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G11-HUM-MEMORY-L01",
@@ -10584,7 +10584,7 @@
   ],
   "file_stem": "고2_환경·생태_생태와환경체계_03_전과정으로제품견주기",
   "source": "lessons/G11_고2/ENV_환경·생태/생태와환경체계/KR22-G11-ENV-LCACOMP-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G11-ENV-ENVJUSTICE-L01",
@@ -10665,7 +10665,7 @@
   ],
   "file_stem": "고2_환경·생태_환경정의와정책_03_기후미래시나리오와경로선택",
   "source": "lessons/G11_고2/ENV_환경·생태/환경정의와정책/KR22-G11-ENV-CLIMSCEN-L01.json",
-  "status": "계획"
+  "status": "제작 완료"
  },
  {
   "id": "KR22-G11-ENV-STAKEHOLDER-L01",
