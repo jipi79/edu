@@ -681,9 +681,13 @@ function coords(deck, slide, sid, fig, box) {
       const size = q.size === "tiny" ? tiny : q.size === "tinier" ? tinier : q.size === "small" ? Math.round(pt * 0.8) : /^[\u3131-\u318E]+$/.test(String(q.text)) ? Math.round(pt * 1.35) : pt;
       const lines = String(q.text).split("\n");
       // 그림 속 글은 줄을 직접(\n) 나눈다. 상자 폭은 한글·한영 간격까지 재고, 어림이 조금 모자라도 줄이 바뀌지 않게 wrap을 끈다.
-      const w = Math.max(...lines.map((l) => labelWidthIn(l, size, q.bold !== false))) + 0.12;
+      let w = Math.max(...lines.map((l) => labelWidthIn(l, size, q.bold !== false))) + 0.12;
       const h = (size * 1.25 * lines.length) / 72;
       const [cx0, cy] = map(q.at);
+      // 넉넉하게 잰 상자가 슬라이드 밖으로 나가지 않게 줄인다(줄바꿈을 껐으므로 글은 그대로 한 줄로 그려진다).
+      const SLIDE_W = 13.333, EDGE = 0.05;
+      if (q.anchor === "left") w = Math.min(w, SLIDE_W - EDGE - cx0);
+      else w = Math.min(w, 2 * (cx0 - EDGE), 2 * (SLIDE_W - EDGE - cx0));
       // anchor "left": 점에서 오른쪽으로 쓴다(범례 글자 등)
       const cx = q.anchor === "left" ? cx0 + w / 2 : cx0;
       if (q.bg) slide.addShape(deck.pres.shapes.RECTANGLE, { x: cx - (w - 0.1) / 2, y: cy - (h * 0.8) / 2, w: w - 0.1, h: h * 0.8, fill: { color: P.lt1 }, line: { type: "none" }, objectName: deck.name(sid, "labelbg") });

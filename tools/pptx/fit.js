@@ -28,7 +28,7 @@ function widthIn(text, pt) {
 }
 
 // 한 줄짜리 이름표(geo 글자 등)의 폭. 본문 어림(widthIn)보다 꼼꼼하게 잰다: 한글(전각)은 굵게 1 em, 그 밖의 글자는 굵기만큼 넓게,
-// 한글과 숫자·영어가 붙어 바뀌는 자리마다(LibreOffice·PowerPoint가 넣는 한·영 사이 간격) 0.2 em, 표에 없는 기호(∞ 등)는 0.9 em.
+// 한글과 숫자·영문자가 붙어 바뀌는 자리마다(LibreOffice·PowerPoint가 넣는 한·영 사이 간격) 0.2 em, 표에 없는 기호(∞ 등)는 0.9 em.
 function labelWidthIn(text, pt, bold = true) {
   let em = 0;
   let prev = null;
@@ -37,9 +37,10 @@ function labelWidthIn(text, pt, bold = true) {
     if (han) em += bold ? 1.0 : 0.98;
     else if (ch.codePointAt(0) > 0x2000 && charEm(ch) === 0.42) em += 0.9;
     else em += charEm(ch) * (bold ? 1.06 : 1);
-    if (ch === " " || ch === "\u00a0") { prev = null; continue; }
-    if (prev !== null && prev !== han) em += 0.2;
-    prev = han;
+    // 한영 사이 간격은 한글과 숫자·영문자가 바로 붙을 때만 생긴다(문장 부호·공백 옆에서는 생기지 않는다).
+    const kind = han ? "h" : /[A-Za-z0-9]/.test(ch) ? "a" : null;
+    if (kind && prev && prev !== kind) em += 0.2;
+    prev = kind;
   }
   return (em * pt) / 72;
 }
