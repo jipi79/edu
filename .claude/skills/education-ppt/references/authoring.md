@@ -77,7 +77,7 @@ tools/build.sh <원본>                                # 검사 + PPTX + 활동�
 | `cover` | `question`, `goals`[2], `figure`? | 어두운 표지. 오른쪽 위 그림(선택) |
 | `concept` | `text`?, `figure`/`figures`, `points`[1~3]?, `key`? | 넓은 그림(막대·수직선·표·흐름 등)이면 그림 위 + 카드 행 아래, 그 밖엔 그림 왼쪽 + 카드 오른쪽 |
 | `steps` | `text`?, `problem`?(`{text}` 또는 `{eq}`), `steps`[2~5](문자열 또는 `{text, eq}`), `figure`?, `key`? | 번호 단계 왼쪽, 그림 오른쪽 |
-| `practice` / `check` | `text`?, `problems`[1~6] (`{text}`·`{eq}`·`{figure}`), `figure`?(도움 그림), `aidTitle`?, `hint`? | 3개 이하는 한 줄씩, 4~6개는 두 열. 도움 그림이 있으면 오른쪽 |
+| `practice` / `check` | `text`?, `problems`[1~6] (`{text}`·`{eq}`·`{figure}`), `figure`?(도움 그림), `aidTitle`?, `hint`? | 3개 이하는 한 줄씩, 4~6개는 두 열. 도움 그림이 있으면 오른쪽(기본 절반 폭, 문제 칸 한 줄 약 13자). 글자 문제는 한 장 안에서 모두 같은 크기다. 본문 크기에 안 들어가면 빌드가 그림 칸을 45%·40%로 줄여 문제 칸을 넓히고(scale을 준 그림·표·7자 이상 글자를 놓은 geo는 줄이지 않음, `figureRatio`(그림 칸 비율)로 직접 줄 수도 있음), 그래도 안 되면 모든 글자 문제를 보조 크기로 함께 줄이고 `알림 … 문제 글이 …pt로 함께 줄였다`를 찍는다(실패는 아님 — 문장이나 문제 수를 줄이면 본문 크기로 보인다) |
 | `choice` | `text`?, `options`[2~4] (`{figure}` 또는 `{text}`), `question`? | 가·나·다·라 이름표 자동. 한 차시 안에서 같은 기호가 다른 것을 가리키게 되면 보기에 `label`(예: "아")을 주어 이름표를 바꾼다. 정답 자리는 차시마다 고르게 섞는다 |
 | `compare` | `claim`?, `left`/`right` (`{title, figure|eq|text, text?, mark?: "o"|"x"}`), `question`? | 두 칸 비교. mark를 쓰면 ○/× 표시(정답을 보여 주는 설명 장에서만). 맞는 쪽이 늘 오른쪽(나·곰)이 되지 않게 차시마다 왼쪽·오른쪽을 섞는다 |
 | `passage` | `text`?, `passage` (`{title?, paragraphs[], numbered?}`; 문단은 문자열 또는 `{text, align: "right"}`), `question`?, `figure`? | 읽기 지문 상자. 넘치면 지문을 줄이거나 두 장으로. 편지의 날짜·서명은 오른쪽 정렬 |
@@ -110,8 +110,8 @@ tools/build.sh <원본>                                # 검사 + PPTX + 활동�
 | `clock` | `h`, `m`(시곗바늘 없이 그리려면 h 생략) | 시각 |
 | `shapes` | `items`[ {shape, label?, shaded?} ] — circle·triangle·rtriangle·square·rect·pentagon·hexagon·parallelogram·trapezoid·rhombus·cube·cuboid·cylinder·sphere·cone | 평면·입체 도형 |
 | `angle` | `deg`, `label`? | 각도 |
-| `geo` | `points`{이름:[x,y]} (y는 위가 +, `_`로 시작하는 이름은 표시 안 함), `polygons`[ {pts, fill?(tint·accent·good·info·yellow·none), dash?, open?, sides?[ {label?, ticks?} 또는 null — 변 순서 pts[i]→pts[i+1]] } ], `segments`[ {from, to, extend?(end·start·both: 반직선·직선), arrow?(end·start·both, true는 end), dash?, label?, ticks?} ], `circles`[ {center, r, fill?, order?("below"면 다각형 아래에 그림, 기본은 위)} ], `ellipses`[ {center, rx, ry, fill?, from?, to?(도, 주면 그 호만), dash?} ](원기둥·원뿔 밑면), `angles`[ {at, from, to, label?} ], `rights`[[A,B,C]](B에 직각 표시), `dots`?(true·[이름]), `texts`[ {at, text, size?("label"·"small"·"tiny"), anchor?("left": 점에서 오른쪽으로), bg?(흰 바탕)} ], `grid`?("square" 모눈·"dot" 점판), `grid_margin`?(정수, 기본 1칸), `name_dir`?{이름: up·down·left·right·ul·ur·dl·dr}, `names`?(false면 점 이름 숨김), `ws_unit`?(활동지 1칸 mm, 기본 10), `ws_max_h`?(활동지 그림 최대 높이 mm, 기본 80 — 실제 1 cm 모눈이 필요하면 키운다) | 선분·반직선·직선, 각, 직각, 삼각형·사각형·다각형, 원(중심·반지름·지름), 수직·평행, 대각선, 모눈 위 넓이·이동·대칭, 합동. 좌표가 곧 모양이므로 길이·각·평행·직각이 실제로 맞게 좌표를 고른다(이름표의 길이·각도와 모양이 어긋나지 않게) |
-| (geo 공통 선택) | `scale`(슬라이드 1단위의 인치를 정확히 — 같은 도형을 여러 장·여러 그림에서 같은 크기로 그릴 때. 자리에 안 들어가면 빌드 실패), `max_unit`(1단위의 최대 인치), `angles`의 `r`(부채꼴 반지름)·`label_dist`, 다각형의 `width`(0이면 테두리 없이 색만)·`color`·`dash`, 변 `sides[i].side`(1·-1: 이름표를 놓을 쪽), 선분의 `color`·`width`·`label_side`, 색은 팔레트 이름 또는 6자리 hex | |
+| `geo` | `points`{이름:[x,y]} (y는 위가 +, `_`로 시작하는 이름은 표시 안 함), `polygons`[ {pts, fill?(tint·accent·good·info·yellow·none), dash?, open?, sides?[ {label?, ticks?} 또는 null — 변 순서 pts[i]→pts[i+1]] } ], `segments`[ {from, to, extend?(end·start·both: 반직선·직선), arrow?(end·start·both, true는 end), dash?, label?, ticks?} ], `circles`[ {center, r, fill?, order?("below"면 다각형 아래에 그림, 기본은 위 — 다각형 안의 원·내접원·외접원이 다각형 색에 가리지 않게 일부러 위에 그린다. 원을 바탕으로 깔 때만 "below")} ], `ellipses`[ {center, rx, ry, fill?, from?, to?(도, 주면 그 호만), dash?} ](원기둥·원뿔 밑면), `angles`[ {at, from, to, label?} ], `rights`[[A,B,C]](B에 직각 표시), `dots`?(true·[이름]), `texts`[ {at, text, size?("label"·"small"·"tiny"), anchor?("left": 점에서 오른쪽으로), bg?(흰 바탕)} ](줄은 `\n` 으로만 바뀐다 — 빌드가 한글 전각 폭·한영 사이 간격까지 재고 자동 줄바꿈을 끄므로 줄바꿈 없는 공백으로 폭을 늘리지 않는다. 슬라이드의 "tiny"는 9 pt로 고정이다(화면에서 읽을 수 있는 최소 크기, 각도기 눈금 숫자만 반지름에 따라 9~15 pt). 활동지 그림에서는 5.5~8 pt), `grid`?("square" 모눈·"dot" 점판), `grid_margin`?(정수, 기본 1칸), `name_dir`?{이름: up·down·left·right·ul·ur·dl·dr}, `names`?(false면 점 이름 숨김), `ws_unit`?(활동지 1칸 mm, 기본 10), `ws_max_h`?(활동지 그림 최대 높이 mm, 기본 80 — 실제 1 cm 모눈이 필요하면 키운다) | 선분·반직선·직선, 각, 직각, 삼각형·사각형·다각형, 원(중심·반지름·지름), 수직·평행, 대각선, 모눈 위 넓이·이동·대칭, 합동. 좌표가 곧 모양이므로 길이·각·평행·직각이 실제로 맞게 좌표를 고른다(이름표의 길이·각도와 모양이 어긋나지 않게) |
+| (geo 공통 선택) | `scale`(슬라이드 1단위의 인치를 정확히 — 같은 도형을 여러 장·여러 그림에서 같은 크기로 그릴 때. 같은 크기라는 약속을 지키려고 자리에 안 들어가도 몰래 줄이지 않고 빌드가 실패하며, 그 자리에 들어가는 가장 큰 값을 알려 준다. 같은 크기가 필요 없으면 `scale` 을 빼면 자리에 맞춰 그려진다), `max_unit`(1단위의 최대 인치), `angles`의 `r`(부채꼴 반지름)·`label_dist`, 다각형의 `width`(0이면 테두리 없이 색만)·`color`·`dash`, 변 `sides[i].side`(1·-1: 이름표를 놓을 쪽), 선분의 `color`·`width`·`label_side`, 색은 팔레트 이름 또는 6자리 hex | |
 | `ruler` | `cm`(길이), `mm`?(false면 5 mm 눈금까지만), `start`?(첫 눈금 수), `objects`[ {from, to, label?} ](cm 단위, 자 위에 막대로) | 길이 재기(cm·mm). 활동지에서는 실제 크기(1 cm = 10 mm)로 인쇄된다 |
 | `protractor` | `deg`?(잴 각), `base`?(밑변 방향, 기본 0), `scales`?(both·inner·outer), `step`?, `ray`?(변 길이, 기본 1.2), `mark`?(false면 각 표시 없음), `ws_radius`?(활동지 반지름 mm, 기본 45 — 두 개를 나란히 두려면 33) | 각도기로 각 재기. 안쪽(주황) 눈금은 오른쪽 0°, 바깥(파랑) 눈금은 왼쪽 0°. 넓은 자리(점 카드 없는 concept, `wide` 연습)에 두어야 10°마다 숫자가 나온다 |
 | `chart` | `chart`, `labels`, `values`, `title`?, `valueTitle`?, `max`?, `min`?, `step`?(눈금 한 칸) | 그래프. 눈금 한 칸을 말하는 차시는 `step`을 꼭 준다. 물결선·칸 단위 그림이 필요하면 `geo`로 그린다 |
@@ -126,7 +126,7 @@ tools/build.sh <원본>                                # 검사 + PPTX + 활동�
 
 중·고등학교 수식 표기: 거듭제곱은 유니코드 위첨자(2³, x², 10⁴)로, 화학식의 원자 수는 유니코드 아래 첨자(H₂O, CO₂, NH₃)로, 이온의 전하는 위첨자(Na⁺, O²⁻)로 쓴다. 수열·순열·행렬의 글자 첨자도 유니코드 아래 첨자로 쓴다(aₙ, ₙPᵣ, ₙCᵣ, aᵢⱼ; 쓸 수 있는 글자는 a e o x h k l m n p s t i r j). 여집합은 위첨자 ᶜ 로 쓴다(Aᶜ). 위첨자로 쓸 수 있는 글자는 숫자, + − ( ), 그리고 q를 뺀 영어 소문자 전부(ᵃ ᵇ ᶜ ᵈ ᵉ ᶠ ᵍ ʰ ⁱ ʲ ᵏ ˡ ᵐ ⁿ ᵒ ᵖ ʳ ˢ ᵗ ᵘ ᵛ ʷ ˣ ʸ ᶻ)이고, 분수 지수는 위첨자 숫자 사이에 `ᐟ`(U+141F)를 넣어 쓴다(8²ᐟ³ → 8의 2/3 제곱, 위첨자 "2/3"으로 보인다). 아래 첨자에는 `₌ ₍ ₎` 도 쓸 수 있어 합의 기호를 한 줄로 쓸 수 있다(Σₖ₌₁¹⁰ k²).
 
-수와 단위·세는 말(52 도, 3 명, 10 cm, 15 %) 사이의 공백은 빌드가 줄바꿈 없는 공백으로 바꾸므로 따로 손대지 않는다.
+수와 단위·세는 말(52 도, 3 명, 10 cm, 15 %, 1 t, 2 mA, 0.1 M) 사이의 공백과 비(1 : 3)의 앞뒤 공백은 빌드가 줄바꿈 없는 공백으로 바꾸므로(슬라이드·활동지·안내서가 `tools/pptx/fit.js` 의 같은 단위 목록을 쓴다) 따로 손대지 않는다. LibreOffice는 숫자 뒤 줄바꿈 없는 공백 + 한글을 지키지 않으므로(PowerPoint는 지킨다) 미리보기(`tools/preview.py`, 안내서의 장 그림)는 그 공백만 숫자 폭 공백으로 바꾼 사본으로 그린다 — 미리보기에서 "3,100 원"의 공백이 조금 넓어 보이는 것은 정상이다. 공백 없이 붙여 쓴 "7마리"는 PowerPoint에서는 갈라지지 않지만 LibreOffice 미리보기에서만 갈라질 수 있다.
 
 밑줄: 글 속 어느 부분이든 `⟦ ⟧`(U+27E6, U+27E7)로 감싸면 슬라이드·활동지·안내서·`geo` 글자에서 밑줄이 그어지고 괄호는 지워진다(예: "My room is ⟦a zoo⟧."). 영어 '밑줄 친 표현', 국어 지문의 밑줄 문항에 쓴다. 발표자 노트에서는 괄호만 지워진다. 빌드가 슬라이드에서는 위·아래 첨자 서식의 보통 글자로, 활동지·안내서에서는 `<sup>`·`<sub>`로, 활동지 `geo` 그림에서는 올리고 내린 글자로 바꾸므로 글꼴과 상관없이 같은 크기로 보인다. 음수는 진짜 빼기 기호 `−`(U+2212)로 쓰고, 문장 속에서는 괄호에 넣는다(예: "(−3)+(+5)", 제목에는 쓰지 않는다). `checks` 의 `blank`·`compare`·`equiv` 는 `−` 와 음수 답을 읽는다. 거듭제곱은 검산식에서 곱셈으로 풀어 쓴다(2 × 2 × 2).
 
@@ -178,7 +178,7 @@ tools/build.sh <원본>                                # 검사 + PPTX + 활동�
 |---|---|
 | `eq` / `eqs` | 식(빈칸 있는 분수 포함) 하나 / 여러 개 |
 | `bars` | 분수 막대 [ {parts, shaded, label?} ] |
-| `clock`, `numberline`, `grid`, `array`, `pie`, `table`(`size`? pt), `tenframe`, `bond`, `geo`, `ruler`, `protractor` | 그림(시계는 h 없이 주면 아이가 바늘을 그린다, bond의 null은 빈 동그라미, geo·ruler·protractor는 슬라이드와 같은 필드이며 `type`은 쓰지 않는다. 그리기 문제는 `geo`에 `grid`와 `grid_range`[x0,y0,x1,y1]만 주어 빈 모눈·점판을 준다) |
+| `clock`, `numberline`, `grid`, `array`, `pie`, `table`(`size`? pt, `widths`?(열 너비 비율, 합 1 — 표 폭 160 mm를 그 비율로 나눈다. 열이 많아도 지켜지며, 낱말 하나가 칸보다 길 때만 그 열이 넓어진다)), `tenframe`, `bond`, `geo`, `ruler`, `protractor` | 그림(시계는 h 없이 주면 아이가 바늘을 그린다, bond의 null은 빈 동그라미, geo·ruler·protractor는 슬라이드와 같은 필드이며 `type`은 쓰지 않는다. 그리기 문제는 `geo`에 `grid`와 `grid_range`[x0,y0,x1,y1]만 주어 빈 모눈·점판을 준다) |
 | `read` | 읽을 글(상자) |
 | `choices`, `choices_size`?(pt, 기본 12) | 고르기 보기(☐). 영어 낱말 읽기는 16 이상 |
 | `big`, `big_size`?, `big_spacing`?(mm) | 큰 글자(따라 쓰기 낱말 등, 기본 26pt). 한글은 글자 사이를 4 mm 띄우고 영어는 붙여 쓴다. 한글 낱말 사이는 전각 공백(　)으로 띄운다 |
@@ -187,7 +187,7 @@ tools/build.sh <원본>                                # 검사 + PPTX + 활동�
 | `box` | 그리기 칸 높이(mm) |
 | `new_page`, `heading` | 새 쪽에서 시작, 쪽 제목(예: "다음 수업을 시작할 때") |
 
-**다음 수업 첫머리 복습은 한 벌이다.** 정리 장(summary)의 `review` 와 활동지 마지막 쪽 ‘다음 수업을 시작할 때’ 문항은 **같은 문제, 같은 답**이다(정리 장은 문제를 보여 주고, 아이는 다음 수업 첫머리에 활동지에 푼다). 정리 장 노트에는 “활동지 마지막 쪽에 같은 문제가 있습니다. 다음 수업을 시작할 때 활동지에 풉니다.”를 적는다. 다음 차시의 ‘배운 것 기억하기’(role: prior) 장은 그 차시에 필요한 선수 학습을 확인하는 장이라 목적이 다르다. 다음 차시를 시작할 때는 활동지 복습 → 배운 것 기억하기 순서로 한다.
+**다음 수업 첫머리 복습은 한 벌이다.** `check_lesson.py` 가 정리 장 노트의 `정답`(①②③)과 활동지 ‘다음 수업을 시작할 때’ 문항의 `answer` 를 견준다: 답의 본문(첫 괄호 앞 또는 첫 문장, 괄호로 시작하면 그 괄호 안이나 말머리 뒤)에 든 수는 모두 온전한 수로, 글은 그대로 활동지 답에 있어야 한다. 복습 문제 수와 활동지 문항 수가 같으면 k번 답은 k번 문항의 답과만 견준다. 정리 장(summary)의 `review` 와 활동지 마지막 쪽 ‘다음 수업을 시작할 때’ 문항은 **같은 문제, 같은 답**이다(정리 장은 문제를 보여 주고, 아이는 다음 수업 첫머리에 활동지에 푼다). 정리 장 노트에는 “활동지 마지막 쪽에 같은 문제가 있습니다. 다음 수업을 시작할 때 활동지에 풉니다.”를 적는다. 다음 차시의 ‘배운 것 기억하기’(role: prior) 장은 그 차시에 필요한 선수 학습을 확인하는 장이라 목적이 다르다. 다음 차시를 시작할 때는 활동지 복습 → 배운 것 기억하기 순서로 한다.
 
 
 `record`: 부모용 안내 끝의 기록표 문장(예: "S10 혼자 해 보기: 모두 맞힘 □ 도움을 받아 해결 □").

@@ -17,7 +17,9 @@ node tools/pptx/build_lesson.js "$LESSON"
 read -r OUT STEM < <(python3 -I -c 'import json,sys; L=json.load(open(sys.argv[1],encoding="utf-8")); print("/".join(["dist",L["grade_label"],L["strand_label"],L["unit_folder"]]), L["file_stem"])' "$LESSON")
 THUMBS=$(mktemp -d)
 trap 'rm -rf "$THUMBS"' EXIT
-if $SOFFICE --headless --convert-to pdf --outdir "$THUMBS" "$OUT/$STEM.pptx" >/dev/null 2>&1; then
+# LibreOffice로 그릴 사본(숫자와 한글 단위 사이 공백만 LibreOffice가 지키는 공백으로 바꿈, tools/preview.py 참고)
+python3 -I tools/preview.py --lo-copy "$OUT/$STEM.pptx" "$THUMBS/$STEM.pptx"
+if $SOFFICE --headless --convert-to pdf --outdir "$THUMBS" "$THUMBS/$STEM.pptx" >/dev/null 2>&1; then
   pdftoppm -jpeg -r 60 "$THUMBS/$STEM.pdf" "$THUMBS/slide"
 else
   echo "LibreOffice가 없어 안내서 미리보기를 건너뜁니다." >&2

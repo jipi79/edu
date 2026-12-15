@@ -273,7 +273,7 @@ function layout(fig, box, labelSize, maxUnit) {
   if (s <= 0) throw new Error(`${fig.type}: 그림 상자가 너무 작습니다`);
   const ox = box.x + (box.w - spanX * s) / 2 - e[0] * s;
   const oy = box.y + (box.h - spanY * s) / 2 + e[3] * s;
-  return { s, tooBig: fig.scale ? fig.scale > fitS + 1e-6 : false, prims: K.prims(fig, labelSize / s), map: (p) => [ox + p[0] * s, oy - p[1] * s], used: { w: spanX * s + 2 * pad, h: spanY * s + 2 * pad } };
+  return { s, fitS, tooBig: fig.scale ? fig.scale > fitS + 1e-6 : false, prims: K.prims(fig, labelSize / s), map: (p) => [ox + p[0] * s, oy - p[1] * s], used: { w: spanX * s + 2 * pad, h: spanY * s + 2 * pad } };
 }
 
 // 활동지용 SVG. 1단위 = unitMm mm(자는 실제 cm 크기 그대로).
