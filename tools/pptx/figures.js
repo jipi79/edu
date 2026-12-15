@@ -1,7 +1,7 @@
 // 교육용 그림 라이브러리. 모든 그림은 PowerPoint 도형·표·차트로 그려 수량이 정확하고 고칠 수 있다.
 // 각 함수는 주어진 상자 box={x,y,w,h} 안에 들어가도록 크기를 정하고 가운데에 놓는다.
 const { P, TINT, textOpts, colorOf } = require("./style");
-const { widthIn, countLines } = require("./fit");
+const { widthIn, labelWidthIn, countLines } = require("./fit");
 
 const INK = P.dk1;
 
@@ -22,7 +22,7 @@ function segment(deck, slide, sid, x1, y1, x2, y2, line, name) {
 function label(deck, slide, sid, text, x, y, w, h, pt, extra = {}) {
   slide.addText(String(text), textOpts({
     x, y, w, h, fontSize: pt, color: colorOf(extra.color), bold: extra.bold !== false, align: extra.align || "center",
-    valign: extra.valign || "middle", margin: 0, objectName: deck.name(sid, "label"),
+    valign: extra.valign || "middle", margin: 0, objectName: deck.name(sid, "label"), ...(extra.wrap === false ? { wrap: false } : {}),
   }));
 }
 
@@ -632,11 +632,13 @@ const GEO_FILL = { tint: TINT.accent, accent: P.accent1, good: P.accent2, info: 
 const GEO_LINE = { ink: INK, grid: "B8C2CC", accent: P.accent1, info: P.accent4, good: P.accent2, onFill: INK };
 function coords(deck, slide, sid, fig, box) {
   const pt = deck.style.small;
-  const { s, prims, map, tooBig } = GEO.layout(fig, box, pt / 72, fig.max_unit);
-  if (tooBig) deck.problems.push(`${sid}: ${fig.type} 그림이 scale ${fig.scale}in로는 자리에 들어가지 않는다(scale을 줄이거나 자리를 넓힌다)`);
-  // 각도기 숫자는 반지름에 맞춘다(10°마다 숫자가 겹치지 않는 크기).
+  const { s, fitS, prims, map, tooBig } = GEO.layout(fig, box, pt / 72, fig.max_unit);
+  // scale은 여러 장의 그림을 같은 크기로 그리겠다는 약속이므로 몰래 줄이지 않고 알린다. 들어가는 가장 큰 값을 함께 알려 준다.
+  if (tooBig) deck.problems.push(`${sid}: ${fig.type} 그림이 scale ${fig.scale}in로는 자리에 들어가지 않는다(이 자리에서는 ${Math.floor(fitS * 100) / 100}in까지 들어간다. scale을 줄이거나, 같은 크기가 필요 없으면 scale을 빼서 자리에 맞추거나, 자리를 넓힌다)`);
+  // 각도기 숫자는 반지름에 맞춘다(10°마다 숫자가 겹치지 않는 크기, 9~15 pt).
   // 안쪽 눈금 숫자(tinier)는 원둘레가 짧으므로 조금 더 작게 쓴다.
-  const tiny = Math.max(9, Math.min(15, Math.round(s * 4.6)));
+  // geo·자의 "tiny" 글자는 9 pt로 고정이다(화면에서 읽을 수 있는 최소 크기. 그림 축척에 따라 커지지 않는다).
+  const tiny = fig.type === "protractor" ? Math.max(9, Math.min(15, Math.round(s * 4.6))) : 9;
   const tinier = Math.max(8, Math.round(tiny * 0.88));
   const lineOf = (q) => ({ color: GEO_LINE[q.color] || q.color || INK, width: q.w || 1.5, ...(q.dash ? { dashType: "dash" } : {}) });
   let main = null;
@@ -678,13 +680,18 @@ function coords(deck, slide, sid, fig, box) {
       // 낱자(ㄱ, ㄴ)로 된 점 이름은 글꼴에서 작게 그려지므로 크게 쓴다.
       const size = q.size === "tiny" ? tiny : q.size === "tinier" ? tinier : q.size === "small" ? Math.round(pt * 0.8) : /^[\u3131-\u318E]+$/.test(String(q.text)) ? Math.round(pt * 1.35) : pt;
       const lines = String(q.text).split("\n");
-      const w = Math.max(...lines.map((l) => widthIn(l, size))) + 0.12;
+      // 그림 속 글은 줄을 직접(\n) 나눈다. 상자 폭은 한글·한영 간격까지 재고, 어림이 조금 모자라도 줄이 바뀌지 않게 wrap을 끈다.
+      let w = Math.max(...lines.map((l) => labelWidthIn(l, size, q.bold !== false))) + 0.12;
       const h = (size * 1.25 * lines.length) / 72;
       const [cx0, cy] = map(q.at);
+      // 넉넉하게 잰 상자가 슬라이드 밖으로 나가지 않게 줄인다(줄바꿈을 껐으므로 글은 그대로 한 줄로 그려진다).
+      const SLIDE_W = 13.333, EDGE = 0.05;
+      if (q.anchor === "left") w = Math.min(w, SLIDE_W - EDGE - cx0);
+      else w = Math.min(w, 2 * (cx0 - EDGE), 2 * (SLIDE_W - EDGE - cx0));
       // anchor "left": 점에서 오른쪽으로 쓴다(범례 글자 등)
       const cx = q.anchor === "left" ? cx0 + w / 2 : cx0;
       if (q.bg) slide.addShape(deck.pres.shapes.RECTANGLE, { x: cx - (w - 0.1) / 2, y: cy - (h * 0.8) / 2, w: w - 0.1, h: h * 0.8, fill: { color: P.lt1 }, line: { type: "none" }, objectName: deck.name(sid, "labelbg") });
-      label(deck, slide, sid, q.text, cx - w / 2, cy - h / 2, w, h, size, { color: q.color === "onFill" ? "ink" : q.color, bold: q.bold, align: q.anchor === "left" ? "left" : "center" });
+      label(deck, slide, sid, q.text, cx - w / 2, cy - h / 2, w, h, size, { color: q.color === "onFill" ? "ink" : q.color, bold: q.bold, align: q.anchor === "left" ? "left" : "center", wrap: false });
     }
   }
   if (main) deck.alt.set(main, fig.alt || { geo: "도형", ruler: "자", protractor: "각도기" }[fig.type]);

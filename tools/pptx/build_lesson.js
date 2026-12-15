@@ -43,6 +43,7 @@ class Deck {
     this.font = FONT;
     this.alt = new Map(); // objectName → 대체 설명
     this.problems = [];
+    this.notices = []; // 빌드는 되지만 원고를 고치면 나아지는 것(문제 글을 함께 줄임 등). 수업용을 만들 때 알린다.
     this.pres = new pptxgen();
     this.pres.layout = "LAYOUT_WIDE";
     this.pres.theme = { headFontFace: FONT, bodyFontFace: FONT };
@@ -608,6 +609,7 @@ async function main() {
     if (deck.problems.length) {
       throw new Error(`배치 문제 ${deck.problems.length}건 (${lesson.id}):\n  ` + [...new Set(deck.problems)].join("\n  "));
     }
+    if (variant === "teacher") for (const n of new Set(deck.notices)) console.error(`알림 ${lesson.id} ${n}`);
     const file = path.join(outDir, `${lesson.file_stem}${suffix}.pptx`);
     await deck.pres.writeFile({ fileName: file });
     await finalize(file, deck.alt);

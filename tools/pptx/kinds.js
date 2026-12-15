@@ -64,7 +64,7 @@ function figureOf(spec) {
 }
 
 // 문제 하나(식·글·그림)를 상자 안에 그린다
-function problem(deck, slide, sid, p, box, label) {
+function problem(deck, slide, sid, p, box, label, textPt) {
   const chip = 0.62;
   deck.chip(slide, sid, { x: box.x, y: box.y + (box.h - chip) / 2, w: chip, h: chip, text: p.label || label, tone: "label", size: "small" });
   const inner = { x: box.x + chip + 0.25, y: box.y, w: box.w - chip - 0.25, h: box.h };
@@ -72,9 +72,12 @@ function problem(deck, slide, sid, p, box, label) {
   else if (p.figure) drawFigures(deck, slide, sid, p.figure, { ...inner, w: Math.min(inner.w, p.wide ? inner.w : 6) });
   if (p.text) {
     if (p.eq || p.figure) deck.problems.push(`${sid}: 문제에는 eq·figure·text 중 하나만 쓴다`);
-    deck.para(slide, sid, p.text, inner, { sizes: [deck.style.body, deck.style.small], valign: "middle" });
+    deck.para(slide, sid, p.text, inner, { sizes: textPt ? [textPt, deck.style.small] : [deck.style.body, deck.style.small], valign: "middle" });
   }
 }
+
+// 문제 칸의 글자 문제 안쪽 상자(번호 칩 0.62in + 간격 0.25in를 뺀 폭, 글·식 문제는 1.6in까지만 쓰는 높이)
+const PROBLEM_CHIP = 0.87;
 
 const KINDS = {
   cover(deck, slide, spec) {
@@ -153,28 +156,50 @@ const KINDS = {
   practice(deck, slide, spec) {
     let r = takeTop(deck, slide, spec.id, spec.text, area());
     r = takeBottom(deck, slide, spec.id, spec.hint, r, "info");
+    const probs = spec.problems;
+    const fig = figureOf(spec);
+    const cols = fig || probs.length <= 3 ? 1 : 2;
+    const rows = Math.ceil(probs.length / cols);
+    const cellOf = (b) => ({ cw: (b.w - 0.4 * (cols - 1)) / cols, rh: (b.h - 0.2 * (rows - 1)) / rows });
+    // 글자 문제는 한 장 안에서 모두 같은 크기로 쓴다(하나만 작아져 눈에 띄지 않게). 본문 크기에 들어가지 않는 문제가 있으면
+    // 보조 크기로 함께 줄이고, 빌드가 그 사실을 알린다(실패는 아님).
+    const texts = probs.filter((p) => p.text && !p.eq && !p.figure);
+    const sizes = [deck.style.body, deck.style.small];
+    // slack: 폭 여유(비율). 그림 칸을 줄여 문제 칸을 넓힐지 정할 때는 어림이 빠듯하게 맞는 경우를 피하려고 5% 여유를 둔다.
+    const ptFor = (b, slack = 0) => {
+      const { cw, rh } = cellOf(b);
+      const fits = (pt) => texts.every((p) => deck.textH(p.text, (cw - PROBLEM_CHIP) * (1 - slack), pt) <= Math.min(rh, 1.6) + 0.02);
+      return sizes.find(fits) || sizes[sizes.length - 1];
+    };
     let box = r;
-    if (figureOf(spec)) {
-      const [l, right] = split(r, 0.5);
+    if (fig) {
+      // 도움 그림 옆의 문제 칸은 기본으로 절반 폭(한 줄 약 13자)이다. 글자 문제가 본문 크기로 들어가지 않으면 그림 칸을
+      // 45%·40%로 줄여 문제 칸을 넓힌다. 줄이면 망가지는 그림(scale을 준 그림, 표, 긴 글자(7자 이상의 texts)를 좌표에 놓은
+      // geo — 글자 크기는 그대로라 겹친다)은 줄이지 않는다. figureRatio(그림 칸의 비율)로 직접 줄 수도 있다.
+      const longText = (f) => f.type === "geo" && (f.texts || []).some((t) => [...String(t.text)].length > 6);
+      const fixed = [].concat(fig).some((f) => f.scale || ["table", "placevalue"].includes(f.type) || longText(f));
+      const shares = spec.figureRatio ? [spec.figureRatio] : fixed || !texts.length ? [0.5] : [0.5, 0.45, 0.4];
+      const share = shares.find((sh) => ptFor(split(r, 1 - sh)[0], sh === shares[0] ? 0 : 0.05) === deck.style.body) || shares[0];
+      const [l, right] = split(r, 1 - share);
       box = l;
       if (spec.aidTitle) {
         const t = { tone: "tint", title: spec.aidTitle };
         deck.cardFit(slide, spec.id, right, t);
-        drawFigures(deck, slide, spec.id, figureOf(spec), { x: right.x + 0.3, y: right.y + 0.75, w: right.w - 0.6, h: right.h - 0.95 });
+        drawFigures(deck, slide, spec.id, fig, { x: right.x + 0.3, y: right.y + 0.75, w: right.w - 0.6, h: right.h - 0.95 });
       } else {
-        drawFigures(deck, slide, spec.id, figureOf(spec), right);
+        drawFigures(deck, slide, spec.id, fig, right);
       }
     }
-    const probs = spec.problems;
-    const cols = figureOf(spec) || probs.length <= 3 ? 1 : 2;
-    const rows = Math.ceil(probs.length / cols);
-    const cw = (box.w - 0.4 * (cols - 1)) / cols;
-    const rh = (box.h - 0.2 * (rows - 1)) / rows;
+    const textPt = texts.length ? ptFor(box) : null;
+    if (textPt && textPt < deck.style.body) {
+      deck.notices.push(`${spec.id}: 문제 글이 본문 ${deck.style.body}pt에 들어가지 않아 ${textPt}pt로 함께 줄였다(문제 칸 ${(cellOf(box).cw - PROBLEM_CHIP).toFixed(2)}in × ${Math.min(cellOf(box).rh, 1.6).toFixed(2)}in). 문장을 줄이거나 문제 수를 줄이면 본문 크기로 보인다`);
+    }
+    const { cw, rh } = cellOf(box);
     probs.forEach((p, i) => {
       const c = cols === 1 ? 0 : i % cols;
       const row = cols === 1 ? i : Math.floor(i / cols);
       // 그림 문제는 칸 높이를 다 쓰고, 글·식 문제는 1.6in까지만 쓴다
-      problem(deck, slide, spec.id, p, { x: box.x + c * (cw + 0.4), y: box.y + row * (rh + 0.2), w: cw, h: p.figure ? rh : Math.min(rh, 1.6) }, LABELS[i]);
+      problem(deck, slide, spec.id, p, { x: box.x + c * (cw + 0.4), y: box.y + row * (rh + 0.2), w: cw, h: p.figure ? rh : Math.min(rh, 1.6) }, LABELS[i], textPt);
     });
   },
 

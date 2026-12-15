@@ -337,20 +337,29 @@ def check(path):
     start = next((i for i, it in enumerate(w_items) if "다음 수업" in it.get("heading", "")), None)
     if summ and start is not None:
         flat = lambda t: re.sub(r"[\s·,.?!…~\-–—()\[\]“”‘’\"/:;]", "", str(t))
-        ws_ans = flat(" ".join(str(it.get("answer", "")) for it in w_items[start:]))
+        unthousand = lambda t: re.sub(r"(?<=\d),(?=\d{3})", "", str(t))
+        ws_items = w_items[start:]
         raw = " ".join(summ[-1].get("notes", {}).get("정답", []))
         parts = [p for p in re.split(r"[①②③④⑤⑥]", raw) if p.strip()] if re.search(r"[①②③]", raw) else [raw]
+        # 복습 문제 수와 활동지 문항 수가 같으면 k번 답을 k번 문항의 답과만 견준다(다른 문항의 답에 우연히 있는 수로 통과하지 않게).
+        paired = len(parts) == len(ws_items)
         for k, part in enumerate(parts):
+            # 답의 본문만 견준다: 첫 괄호(풀이·까닭) 앞, 또는 첫 문장.
             main = re.split(r"\(|(?<=[^0-9])\.\s", part.strip())[0]
-            fm = flat(main)
-            if re.fullmatch(r"[\d\s,.…/:+−×÷=-]+", main.strip()):  # 수로 된 답: 수마다 활동지 답에 온전한 수로 있는지
-                ws_raw = re.sub(r"(?<=\d),(?=\d{3})", "", " ".join(str(it.get("answer", "")) for it in w_items[start:]))
-                nums = re.findall(r"\d+(?:\.\d+)?", re.sub(r"(?<=\d),(?=\d{3})", "", main))
-                hit = all(re.search(rf"(?<![\d.]){re.escape(n)}(?![\d.]|\.\d)", ws_raw) for n in nums)
-            else:
-                hit = fm in ws_ans
+            lead = re.match(r"\s*\(([^)]*)\)\s*(.*)", part)
+            if not main.strip() and lead:
+                # 괄호로 시작하는 답: ‘(−1, −2). …’ 처럼 괄호가 답이면 괄호 안을, ‘(왜냐하면) …’ 처럼 말머리면 그 뒤의 첫 문장을 견준다.
+                rest = lead.group(2)
+                main = lead.group(1) if not rest or rest[0] in ".,;" else re.split(r"\(|(?<=[^0-9])\.\s", rest)[0]
+            target = [ws_items[k]] if paired else ws_items
+            ws_raw = unthousand(" ".join(str(it.get("answer", "")) for it in target))
+            # 답에 든 수는 모두 활동지 답에 온전한 수로 있어야 한다(12가 112·1.2의 일부로 맞지 않게).
+            nums = re.findall(r"\d+(?:\.\d+)?", unthousand(main))
+            hit = all(re.search(rf"(?<![\d.]){re.escape(n)}(?![\d]|\.\d)", ws_raw) for n in nums)
+            if not re.fullmatch(r"[\d\s,.…/:+−×÷=-]+", main.strip()):  # 글이 든 답: 글도 그대로 있어야 한다
+                hit = hit and flat(main) in flat(ws_raw)
             if main.strip() and not hit:
-                msg = f"{summ[-1]['id']}: 복습 {k + 1}번 답 ‘{main.strip()[:30]}’이 활동지 ‘다음 수업을 시작할 때’ 답에 없다(한 벌이 아님)"
+                msg = f"{summ[-1]['id']}: 복습 {k + 1}번 답 ‘{main.strip()[:30]}’이 활동지 ‘다음 수업을 시작할 때’ {f'{k + 1}번 문항 ' if paired else ''}답에 없다(한 벌이 아님)"
                 errors.append(msg)
 
     # 중·고: 화면 이름을 옮긴 부모용 글이 화면과 맞는지(말투 변환 뒤 해요체 이름이 남지 않게)

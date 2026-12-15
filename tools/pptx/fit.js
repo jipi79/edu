@@ -27,11 +27,41 @@ function widthIn(text, pt) {
   return (em * pt) / 72;
 }
 
-// 수와 단위·세는 말(52 도, 3 명, 10 cm) 사이에서는 줄을 바꾸지 않는다. 빌드가 이 공백을 줄바꿈 없는 공백으로 바꾸므로
-// 글 맞춤 계산도 같은 규칙으로 어절을 묶는다.
-const KEEP_UNIT = /(\d) (?=(?:개국|개월|개|명|원|도|분|초|번째|번|권|장|쪽|살|년|월|일|시간|시|배|점|회|층|마리|대|칸|줄|쌍|가지|단계|종|곳|가구|군데|그루|송이|켤레|자루|벌|채|잔|병|주|kg|mg|g|mL|L|km|cm|mm|m|°C|℃|%|kJ|J|N|V|A|W|Ω|hPa|kcal|cal)(?![A-Za-z]))/g;
+// 한 줄짜리 이름표(geo 글자 등)의 폭. 본문 어림(widthIn)보다 꼼꼼하게 잰다: 한글(전각)은 굵게 1 em, 그 밖의 글자는 굵기만큼 넓게,
+// 한글과 숫자·영문자가 붙어 바뀌는 자리마다(LibreOffice·PowerPoint가 넣는 한·영 사이 간격) 0.2 em, 표에 없는 기호(∞ 등)는 0.9 em.
+function labelWidthIn(text, pt, bold = true) {
+  let em = 0;
+  let prev = null;
+  for (const ch of String(text)) {
+    const han = HANGUL.test(ch);
+    if (han) em += bold ? 1.0 : 0.98;
+    else if (ch.codePointAt(0) > 0x2000 && charEm(ch) === 0.42) em += 0.9;
+    else em += charEm(ch) * (bold ? 1.06 : 1);
+    // 한영 사이 간격은 한글과 숫자·영문자가 바로 붙을 때만 생긴다(문장 부호·공백 옆에서는 생기지 않는다).
+    const kind = han ? "h" : /[A-Za-z0-9]/.test(ch) ? "a" : null;
+    if (kind && prev && prev !== kind) em += 0.2;
+    prev = kind;
+  }
+  return (em * pt) / 72;
+}
+
+// 수와 단위·세는 말(52 도, 3 명, 10 cm, 1 t, 0.1 M) 사이와 비(1 : 8)의 앞뒤에서는 줄을 바꾸지 않는다. 빌드가 이 공백을
+// 줄바꿈 없는 공백으로 바꾸므로(슬라이드·활동지·안내서 모두 이 목록을 쓴다) 글 맞춤 계산도 같은 규칙으로 어절을 묶는다.
+const UNITS = [
+  // 세는 말·한글 단위
+  "개국", "개월", "개", "명", "원", "도", "분", "초", "번째", "번", "권", "장", "쪽", "살", "세", "년", "월", "일", "시간", "시", "배", "점",
+  "회", "층", "마리", "대", "칸", "줄", "쌍", "가지", "단계", "종", "곳", "가구", "군데", "그루", "송이", "켤레", "자루", "벌", "채", "잔",
+  "병", "주", "인", "등", "위", "학년", "조각", "묶음", "상자", "봉지", "바퀴", "걸음", "글자", "문장", "문항", "모둠", "차시", "박자",
+  "달러", "퍼센트", "킬로미터", "센티미터", "밀리미터", "미터", "킬로그램", "그램", "밀리리터", "리터", "제곱", "세제곱",
+  // 기호 단위
+  "kg", "mg", "g", "mL", "dL", "kL", "L", "km", "cm", "mm", "μm", "nm", "m", "t", "ha", "°C", "℃", "°F", "°", "%", "‰",
+  "kJ", "J", "kN", "N", "mA", "A", "mV", "kV", "V", "kWh", "kW", "W", "Ω", "kPa", "hPa", "Pa", "atm", "kcal", "cal", "mol", "M", "K",
+  "Hz", "kHz", "dB", "min", "ms", "s", "h", "GB", "MB", "KB", "TB",
+];
+const KEEP_UNIT = new RegExp(`(\\d) (?=(?:${UNITS.join("|")})(?![A-Za-z]))`, "g");
+const KEEP_RATIO = /(\d) : (?=\d)/g;
 function joinUnits(text) {
-  return String(text).replace(KEEP_UNIT, "$1\u00a0");
+  return String(text).replace(KEEP_UNIT, "$1\u00a0").replace(KEEP_RATIO, "$1\u00a0:\u00a0");
 }
 
 // 어절 단위로 줄을 채운다. 한 어절이 줄보다 길면 글자 단위로 나눈다.
@@ -76,4 +106,4 @@ function heightOf(paras, w, gapPt = 6) {
   return h;
 }
 
-module.exports = { widthIn, countLines, lineH, heightOf, joinUnits };
+module.exports = { widthIn, labelWidthIn, countLines, lineH, heightOf, joinUnits };
